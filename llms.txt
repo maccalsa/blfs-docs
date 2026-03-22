@@ -1,0 +1,1729 @@
+# Beyond Linux From Scratch Docs
+
+> Static documentation site prepared for AI-assisted ingestion and browsing.
+
+## Core pages
+
+- [7zip-26.00](https://maccalsa.github.io/blfs-docs/7zip.html): System Utilities
+- [AAlib-1.4rc5](https://maccalsa.github.io/blfs-docs/aalib.html): Graphics and Font Libraries
+- [About Logical Volume Management (LVM)](https://maccalsa.github.io/blfs-docs/aboutlvm.html): LVM2-2.03.38
+- [Abseil-cpp-20260107.1](https://maccalsa.github.io/blfs-docs/abseil-cpp.html): General Libraries
+- [AccountsService-23.13.9](https://maccalsa.github.io/blfs-docs/accountsservice.html): 7zip-26.00
+- [acpid-2.0.34](https://maccalsa.github.io/blfs-docs/acpid.html): AccountsService-23.13.9
+- [Further KDE packages](https://maccalsa.github.io/blfs-docs/add-pkgs.html): k3b-25.12.2
+- [Advanced Network Setup](https://maccalsa.github.io/blfs-docs/advanced-network.html): Connecting to a Network
+- [adwaita-icon-theme-49.0](https://maccalsa.github.io/blfs-docs/adwaita-icon-theme.html): Icons
+- [alsa-firmware-1.2.4](https://maccalsa.github.io/blfs-docs/alsa-firmware.html): alsa-tools-1.2.15
+- [ALSA](https://maccalsa.github.io/blfs-docs/alsa.html): Multimedia Libraries and Drivers
+- [alsa-lib-1.2.15.3](https://maccalsa.github.io/blfs-docs/alsa-lib.html): ALSA
+- [alsa-plugins-1.2.12](https://maccalsa.github.io/blfs-docs/alsa-plugins.html): alsa-lib-1.2.15.3
+- [alsa-tools-1.2.15](https://maccalsa.github.io/blfs-docs/alsa-tools.html): alsa-utils-1.2.15.2
+- [alsa-utils-1.2.15.2](https://maccalsa.github.io/blfs-docs/alsa-utils.html): alsa-plugins-1.2.12
+- [apache-ant-1.10.15](https://maccalsa.github.io/blfs-docs/apache-ant.html): Configuring the Java environment
+- [Apache-2.4.66](https://maccalsa.github.io/blfs-docs/apache.html): Major Servers
+- [Appendix&nbsp;A.&nbsp;Creative Commons License](https://maccalsa.github.io/blfs-docs/appendices/creat-comm.html): xindy-2.5.1
+- [Glossary](https://maccalsa.github.io/blfs-docs/appendices/glossary.html): The MIT License
+- [Chapter&nbsp;34.&nbsp;GNOME Applications](https://maccalsa.github.io/blfs-docs/applications.html): Yelp-49.0
+- [appstream-glib-0.8.3](https://maccalsa.github.io/blfs-docs/appstream-glib.html): AppStream-1.1.2
+- [AppStream-1.1.2](https://maccalsa.github.io/blfs-docs/appstream.html): Abseil-cpp-20260107.1
+- [Apr-1.7.6](https://maccalsa.github.io/blfs-docs/apr.html): appstream-glib-0.8.3
+- [Apr-Util-1.6.3](https://maccalsa.github.io/blfs-docs/apr-util.html): Apr-1.7.6
+- [ark-25.12.2](https://maccalsa.github.io/blfs-docs/ark.html): KDE Frameworks 6 Based Applications
+- [Asciidoctor-2.0.26](https://maccalsa.github.io/blfs-docs/asciidoctor.html): General Utilities
+- [Asking for Help and the FAQ](https://maccalsa.github.io/blfs-docs/askhelp.html): Editor Notes
+- [Aspell-0.60.8.2](https://maccalsa.github.io/blfs-docs/aspell.html): Apr-Util-1.6.3
+- [asymptote-3.09](https://maccalsa.github.io/blfs-docs/asymptote.html): texlive-20250308-source
+- [at-3.2.5](https://maccalsa.github.io/blfs-docs/at.html): acpid-2.0.34
+- [Atkmm-2.28.4](https://maccalsa.github.io/blfs-docs/atkmm.html): Graphical Environment Libraries
+- [at-spi2-core-2.58.3](https://maccalsa.github.io/blfs-docs/at-spi2-core.html): Atkmm-2.28.4
+- [Audacious-4.5.1](https://maccalsa.github.io/blfs-docs/audacious.html): Audio Utilities
+- [AudioFile-0.3.6](https://maccalsa.github.io/blfs-docs/audiofile.html): alsa-firmware-1.2.4
+- [Chapter&nbsp;43.&nbsp;Audio Utilities](https://maccalsa.github.io/blfs-docs/audioutils.html): XviD-1.3.7
+- [autofs-5.1.9](https://maccalsa.github.io/blfs-docs/autofs.html): at-3.2.5
+- [Avahi-0.8](https://maccalsa.github.io/blfs-docs/avahi.html): Networking Utilities
+- [babl-0.1.122](https://maccalsa.github.io/blfs-docs/babl.html): AAlib-1.4rc5
+- [Balsa-2.6.5](https://maccalsa.github.io/blfs-docs/balsa.html): Other X-based Programs
+- [Baobab-49.1](https://maccalsa.github.io/blfs-docs/baobab.html): GNOME Applications
+- [Advanced Network Setup](https://maccalsa.github.io/blfs-docs/basicnet/advanced-network.html): Connecting to a Network
+- [Avahi-0.8](https://maccalsa.github.io/blfs-docs/basicnet/avahi.html): Networking Utilities
+- [Part&nbsp;IV.&nbsp;Networking](https://maccalsa.github.io/blfs-docs/basicnet/basicnet.html): apache-ant-1.10.15
+- [BIND Utilities-9.20.19](https://maccalsa.github.io/blfs-docs/basicnet/bind-utils.html): Avahi-0.8
+- [c-ares-1.34.6](https://maccalsa.github.io/blfs-docs/basicnet/c-ares.html): Networking Libraries
+- [cifs-utils-7.5](https://maccalsa.github.io/blfs-docs/basicnet/cifsutils.html): Networking Programs
+- [Chapter&nbsp;14.&nbsp;Connecting to a Network](https://maccalsa.github.io/blfs-docs/basicnet/connect.html): Networking
+- [cURL-8.18.0](https://maccalsa.github.io/blfs-docs/basicnet/curl.html): c-ares-1.34.6
+- [Fetchmail-6.6.2](https://maccalsa.github.io/blfs-docs/basicnet/fetchmail.html): Mail/News Clients
+- [GeoClue-2.8.0](https://maccalsa.github.io/blfs-docs/basicnet/geoclue2.html): cURL-8.18.0
+- [glib-networking-2.80.1](https://maccalsa.github.io/blfs-docs/basicnet/glib-networking.html): GeoClue-2.8.0
+- [Part&nbsp;IV.&nbsp;Networking](https://maccalsa.github.io/blfs-docs/basicnet.html): apache-ant-1.10.15
+- [iw-6.17](https://maccalsa.github.io/blfs-docs/basicnet/iw.html): Configuring the Linux Kernel for Wireless
+- [kdsoap-2.2.0](https://maccalsa.github.io/blfs-docs/basicnet/kdsoap.html): glib-networking-2.80.1
+- [kdsoap-ws-discovery-client-0.4.0](https://maccalsa.github.io/blfs-docs/basicnet/kdsoap-ws-discovery-client.html): kdsoap-2.2.0
+- [ldns-1.9.0](https://maccalsa.github.io/blfs-docs/basicnet/ldns.html): kdsoap-ws-discovery-client-0.4.0
+- [libevent-2.1.12](https://maccalsa.github.io/blfs-docs/basicnet/libevent.html): ldns-1.9.0
+- [libmnl-1.0.5](https://maccalsa.github.io/blfs-docs/basicnet/libmnl.html): libevent-2.1.12
+- [libndp-1.9](https://maccalsa.github.io/blfs-docs/basicnet/libndp.html): libmnl-1.0.5
+- [libnl-3.12.0](https://maccalsa.github.io/blfs-docs/basicnet/libnl.html): libndp-1.9
+- [libnma-1.10.6](https://maccalsa.github.io/blfs-docs/basicnet/libnma.html): libnl-3.12.0
+- [libnsl-2.0.1](https://maccalsa.github.io/blfs-docs/basicnet/libnsl.html): libnma-1.10.6
+- [libpcap-1.10.6](https://maccalsa.github.io/blfs-docs/basicnet/libpcap.html): libnsl-2.0.1
+- [libpsl-0.21.5](https://maccalsa.github.io/blfs-docs/basicnet/libpsl.html): libpcap-1.10.6
+- [libslirp-4.9.1](https://maccalsa.github.io/blfs-docs/basicnet/libslirp.html): libpsl-0.21.5
+- [libsoup-3.6.6](https://maccalsa.github.io/blfs-docs/basicnet/libsoup3.html): libslirp-4.9.1
+- [libtirpc-1.3.7](https://maccalsa.github.io/blfs-docs/basicnet/libtirpc.html): libsoup-3.6.6
+- [Links-2.30](https://maccalsa.github.io/blfs-docs/basicnet/links.html): Text Web Browsers
+- [Lynx-2.9.2](https://maccalsa.github.io/blfs-docs/basicnet/lynx.html): Links-2.30
+- [Chapter&nbsp;19.&nbsp;Mail/News Clients](https://maccalsa.github.io/blfs-docs/basicnet/mailnews.html): Lynx-2.9.2
+- [mailx-12.5](https://maccalsa.github.io/blfs-docs/basicnet/mailx.html): Fetchmail-6.6.2
+- [Mutt-2.3.0](https://maccalsa.github.io/blfs-docs/basicnet/mutt.html): mailx-12.5
+- [NcFTP-3.3.0](https://maccalsa.github.io/blfs-docs/basicnet/ncftp.html): cifs-utils-7.5
+- [neon-0.36.0](https://maccalsa.github.io/blfs-docs/basicnet/neon.html): libtirpc-1.3.7
+- [Chapter&nbsp;17.&nbsp;Networking Libraries](https://maccalsa.github.io/blfs-docs/basicnet/netlibs.html): Wireshark-4.6.3
+- [Chapter&nbsp;15.&nbsp;Networking Programs](https://maccalsa.github.io/blfs-docs/basicnet/netprogs.html): Advanced Network Setup
+- [Net-tools-2.10](https://maccalsa.github.io/blfs-docs/basicnet/net-tools.html): NcFTP-3.3.0
+- [Chapter&nbsp;16.&nbsp;Networking Utilities](https://maccalsa.github.io/blfs-docs/basicnet/netutils.html): wpa_supplicant-2.11
+- [network-manager-applet-1.34.0](https://maccalsa.github.io/blfs-docs/basicnet/network-manager-applet.html): NetworkManager-1.56.0
+- [NetworkManager-1.56.0](https://maccalsa.github.io/blfs-docs/basicnet/networkmanager.html): BIND Utilities-9.20.19
+- [NFS-Utils-2.8.5](https://maccalsa.github.io/blfs-docs/basicnet/nfs-utils.html): Net-tools-2.10
+- [nghttp2-1.68.0](https://maccalsa.github.io/blfs-docs/basicnet/nghttp2.html): neon-0.36.0
+- [Nmap-7.98](https://maccalsa.github.io/blfs-docs/basicnet/nmap.html): network-manager-applet-1.34.0
+- [ntp-4.2.8p18](https://maccalsa.github.io/blfs-docs/basicnet/ntp.html): NFS-Utils-2.8.5
+- [Other Mail and News Programs](https://maccalsa.github.io/blfs-docs/basicnet/othermn.html): Procmail-3.24
+- [Procmail-3.24](https://maccalsa.github.io/blfs-docs/basicnet/procmail.html): Mutt-2.3.0
+- [rpcbind-1.2.8](https://maccalsa.github.io/blfs-docs/basicnet/rpcbind.html): ntp-4.2.8p18
+- [rpcsvc-proto-1.4.4](https://maccalsa.github.io/blfs-docs/basicnet/rpcsvc-proto.html): nghttp2-1.68.0
+- [rsync-3.4.1](https://maccalsa.github.io/blfs-docs/basicnet/rsync.html): rpcbind-1.2.8
+- [Samba-4.23.5](https://maccalsa.github.io/blfs-docs/basicnet/samba.html): rsync-3.4.1
+- [Serf-1.3.10](https://maccalsa.github.io/blfs-docs/basicnet/serf.html): rpcsvc-proto-1.4.4
+- [Chapter&nbsp;18.&nbsp;Text Web Browsers](https://maccalsa.github.io/blfs-docs/basicnet/textweb.html): Serf-1.3.10
+- [Traceroute-2.1.6](https://maccalsa.github.io/blfs-docs/basicnet/traceroute.html): Nmap-7.98
+- [Wget-1.25.0](https://maccalsa.github.io/blfs-docs/basicnet/wget.html): Samba-4.23.5
+- [Whois-5.6.6](https://maccalsa.github.io/blfs-docs/basicnet/whois.html): Traceroute-2.1.6
+- [Configuring the Linux Kernel for Wireless](https://maccalsa.github.io/blfs-docs/basicnet/wireless-kernel.html): Wget-1.25.0
+- [Wireless Tools-29](https://maccalsa.github.io/blfs-docs/basicnet/wireless_tools.html): iw-6.17
+- [Wireshark-4.6.3](https://maccalsa.github.io/blfs-docs/basicnet/wireshark.html): Whois-5.6.6
+- [wpa_supplicant-2.11](https://maccalsa.github.io/blfs-docs/basicnet/wpa_supplicant.html): Wireless Tools-29
+- [Going Beyond BLFS](https://maccalsa.github.io/blfs-docs/beyond.html): Locale Related Issues
+- [biber-2.21](https://maccalsa.github.io/blfs-docs/biber.html): asymptote-3.09
+- [BIND-9.20.19](https://maccalsa.github.io/blfs-docs/bind.html): Apache-2.4.66
+- [BIND Utilities-9.20.19](https://maccalsa.github.io/blfs-docs/bind-utils.html): Avahi-0.8
+- [Bluefish-2.4.0](https://maccalsa.github.io/blfs-docs/bluefish.html): Text Editors
+- [BlueZ-5.86](https://maccalsa.github.io/blfs-docs/bluez.html): autofs-5.1.9
+- [Bogofilter-1.2.5](https://maccalsa.github.io/blfs-docs/bogofilter.html): Asciidoctor-2.0.26
+- [boost-1.90.0](https://maccalsa.github.io/blfs-docs/boost.html): Aspell-0.60.8.2
+- [Creating a Custom Boot Device](https://maccalsa.github.io/blfs-docs/bootdisk.html): After LFS Configuration Issues
+- [Brasero-3.12.3](https://maccalsa.github.io/blfs-docs/brasero.html): Baobab-49.1
+- [breeze-icons-6.23.0](https://maccalsa.github.io/blfs-docs/breeze-icons.html): adwaita-icon-theme-49.0
+- [brotli-1.2.0](https://maccalsa.github.io/blfs-docs/brotli.html): boost-1.90.0
+- [btrfs-progs-6.17.1](https://maccalsa.github.io/blfs-docs/btrfs-progs.html): About initramfs
+- [Bubblewrap-0.11.0](https://maccalsa.github.io/blfs-docs/bubblewrap.html): BlueZ-5.86
+- [Cairo-1.18.4](https://maccalsa.github.io/blfs-docs/cairo.html): at-spi2-core-2.58.3
+- [libcairomm-1.0 (cairomm-1.14.5)](https://maccalsa.github.io/blfs-docs/cairomm-1.0.html): Cairo-1.18.4
+- [libcairomm-1.16 (cairomm-1.18.0)](https://maccalsa.github.io/blfs-docs/cairomm-1.16.html): libcairomm-1.0 (cairomm-1.14.5)
+- [c-ares-1.34.6](https://maccalsa.github.io/blfs-docs/c-ares.html): Networking Libraries
+- [cargo-c-0.10.20](https://maccalsa.github.io/blfs-docs/cargo-c.html): Programming
+- [Cbindgen-0.29.2](https://maccalsa.github.io/blfs-docs/cbindgen.html): cargo-c-0.10.20
+- [CDParanoia-III-10.2](https://maccalsa.github.io/blfs-docs/cdparanoia.html): Audacious-4.5.1
+- [Cdrdao-1.2.6](https://maccalsa.github.io/blfs-docs/cdrdao.html): CD/DVD-Writing Utilities
+- [Cdrtools-3.02a09](https://maccalsa.github.io/blfs-docs/cdrtools.html): Cdrdao-1.2.6
+- [Chapter&nbsp;45.&nbsp;CD/DVD-Writing Utilities](https://maccalsa.github.io/blfs-docs/cdwriteutils.html): xine-ui-0.99.14
+- [Change Log](https://maccalsa.github.io/blfs-docs/changelog.html): Getting the Source Packages
+- [cifs-utils-7.5](https://maccalsa.github.io/blfs-docs/cifsutils.html): Networking Programs
+- [Clisp-2.49.95](https://maccalsa.github.io/blfs-docs/clisp.html): Cbindgen-0.29.2
+- [CLucene-2.3.3.4](https://maccalsa.github.io/blfs-docs/clucene.html): brotli-1.2.0
+- [CMake-4.2.3](https://maccalsa.github.io/blfs-docs/cmake.html): Clisp-2.49.95
+- [colord-gtk-0.3.1](https://maccalsa.github.io/blfs-docs/colord-gtk.html): libcairomm-1.16 (cairomm-1.18.0)
+- [Colord-1.4.8](https://maccalsa.github.io/blfs-docs/colord.html): Bubblewrap-0.11.0
+- [Compface-1.5.2](https://maccalsa.github.io/blfs-docs/compface.html): Bogofilter-1.2.5
+- [Chapter&nbsp;3.&nbsp;After LFS Configuration Issues](https://maccalsa.github.io/blfs-docs/config.html): Post LFS Configuration and Extra Software
+- [Chapter&nbsp;14.&nbsp;Connecting to a Network](https://maccalsa.github.io/blfs-docs/connect.html): Networking
+- [About Console Fonts](https://maccalsa.github.io/blfs-docs/console-fonts.html): Creating a Custom Boot Device
+- [Contact Information](https://maccalsa.github.io/blfs-docs/contactinfo.html): Credits
+- [Conventions Used in this Book](https://maccalsa.github.io/blfs-docs/conventions.html): Which Sections of the Book Do I Want?
+- [Chapter&nbsp;33.&nbsp;GNOME Libraries and Desktop](https://maccalsa.github.io/blfs-docs/core.html): GNOME
+- [cpio-2.15](https://maccalsa.github.io/blfs-docs/cpio.html): Colord-1.4.8
+- [CrackLib-2.10.3](https://maccalsa.github.io/blfs-docs/cracklib.html): make-ca-1.16.1
+- [Appendix&nbsp;A.&nbsp;Creative Commons License](https://maccalsa.github.io/blfs-docs/creat-comm.html): xindy-2.5.1
+- [Credits](https://maccalsa.github.io/blfs-docs/credits.html): Asking for Help and the FAQ
+- [cryptsetup-2.8.4](https://maccalsa.github.io/blfs-docs/cryptsetup.html): CrackLib-2.10.3
+- [cups-browsed-2.1.1](https://maccalsa.github.io/blfs-docs/cups-browsed.html): Cups-2.4.16
+- [cups-filters-2.0.1](https://maccalsa.github.io/blfs-docs/cups-filters.html): cups-browsed-2.1.1
+- [Cups-2.4.16](https://maccalsa.github.io/blfs-docs/cups.html): Printing
+- [cups-pk-helper-0.2.7](https://maccalsa.github.io/blfs-docs/cups-pk-helper.html): cpio-2.15
+- [cURL-8.18.0](https://maccalsa.github.io/blfs-docs/curl.html): c-ares-1.34.6
+- [Cyrus SASL-2.1.28](https://maccalsa.github.io/blfs-docs/cyrus-sasl.html): cryptsetup-2.8.4
+- [Dash-0.5.13.1](https://maccalsa.github.io/blfs-docs/dash.html): Shells
+- [Chapter&nbsp;22.&nbsp;Databases](https://maccalsa.github.io/blfs-docs/databases.html): Postfix-3.10.8
+- [dav1d-1.5.3](https://maccalsa.github.io/blfs-docs/dav1d.html): AudioFile-0.3.6
+- [dbus-glib-0.114](https://maccalsa.github.io/blfs-docs/dbus-glib.html): CLucene-2.3.3.4
+- [dbus-1.16.2](https://maccalsa.github.io/blfs-docs/dbus.html): cups-pk-helper-0.2.7
+- [DConf-0.49.0 / DConf-Editor-49.0](https://maccalsa.github.io/blfs-docs/dconf.html): xdg-desktop-portal-gnome-49.0
+- [desktop-file-utils-0.28](https://maccalsa.github.io/blfs-docs/desktop-file-utils.html): Compface-1.5.2
+- [About Devices](https://maccalsa.github.io/blfs-docs/devices.html): About Firmware
+- [Chapter&nbsp;26.&nbsp;Display Managers](https://maccalsa.github.io/blfs-docs/dm.html): xdg-desktop-portal-gtk-1.15.3
+- [docbook-3.1-dtd](https://maccalsa.github.io/blfs-docs/docbook-3.1-dtd.html): sgml-common-0.6.3
+- [docbook-4.5-dtd](https://maccalsa.github.io/blfs-docs/docbook-4.5-dtd.html): docbook-3.1-dtd
+- [docbook-xml-5.0](https://maccalsa.github.io/blfs-docs/docbook5.html): docbook-xml-4.5
+- [docbook-dsssl-1.79](https://maccalsa.github.io/blfs-docs/docbook-dsssl.html): OpenJade-1.3.2
+- [docbook-xml-4.5](https://maccalsa.github.io/blfs-docs/docbook.html): Extensible Markup Language (XML)
+- [DocBook-utils-0.6.14](https://maccalsa.github.io/blfs-docs/docbook-utils.html): docbook-dsssl-1.79
+- [docbook-xsl-nons-1.79.2](https://maccalsa.github.io/blfs-docs/docbook-xsl.html): docbook-xml-5.0
+- [docbook-xsl-ns-1.79.2](https://maccalsa.github.io/blfs-docs/docbook-xsl-ns.html): docbook-xsl-nons-1.79.2
+- [dolphin-25.12.2](https://maccalsa.github.io/blfs-docs/dolphin.html): ark-25.12.2
+- [dolphin-plugins-25.12.2](https://maccalsa.github.io/blfs-docs/dolphin-plugins.html): dolphin-25.12.2
+- [dos2unix-7.5.4](https://maccalsa.github.io/blfs-docs/dos2unix.html): desktop-file-utils-0.28
+- [dosfstools-4.2](https://maccalsa.github.io/blfs-docs/dosfstools.html): btrfs-progs-6.17.1
+- [Double-conversion-3.4.0](https://maccalsa.github.io/blfs-docs/double-conversion.html): dbus-glib-0.114
+- [Dovecot-2.4.2](https://maccalsa.github.io/blfs-docs/dovecot.html): Mail Server Software
+- [Doxygen-1.16.1](https://maccalsa.github.io/blfs-docs/doxygen.html): CMake-4.2.3
+- [dtc-1.7.2](https://maccalsa.github.io/blfs-docs/dtc.html): Doxygen-1.16.1
+- [duktape-2.7.0](https://maccalsa.github.io/blfs-docs/duktape.html): Double-conversion-3.4.0
+- [dvd+rw-tools-7.1](https://maccalsa.github.io/blfs-docs/dvd-rw-tools.html): Cdrtools-3.02a09
+- [dvisvgm-3.6](https://maccalsa.github.io/blfs-docs/dvisvgm.html): biber-2.21
+- [Ed-1.22.5](https://maccalsa.github.io/blfs-docs/ed.html): Bluefish-2.4.0
+- [Chapter&nbsp;6.&nbsp;Text Editors](https://maccalsa.github.io/blfs-docs/editors.html): Using GRUB to Set Up the Boot Process with UEFI
+- [efibootmgr-18](https://maccalsa.github.io/blfs-docs/efibootmgr.html): efivar-39
+- [efivar-39](https://maccalsa.github.io/blfs-docs/efivar.html): xfsprogs-6.18.0
+- [Emacs-30.2](https://maccalsa.github.io/blfs-docs/emacs.html): Ed-1.22.5
+- [enchant-2.8.15](https://maccalsa.github.io/blfs-docs/enchant.html): duktape-2.7.0
+- [Enscript-1.6.6](https://maccalsa.github.io/blfs-docs/enscript.html): PostScript
+- [ePDFView-gtk3-20200814](https://maccalsa.github.io/blfs-docs/epdfview.html): Enscript-1.6.6
+- [Epiphany-49.2](https://maccalsa.github.io/blfs-docs/epiphany.html): Graphical Web Browsers
+- [Evince-48.1](https://maccalsa.github.io/blfs-docs/evince.html): Brasero-3.12.3
+- [evolution-data-server-3.58.3](https://maccalsa.github.io/blfs-docs/evolution-data-server.html): libshumate-1.5.3
+- [Evolution-3.58.3](https://maccalsa.github.io/blfs-docs/evolution.html): Evince-48.1
+- [Exempi-2.6.6](https://maccalsa.github.io/blfs-docs/exempi.html): enchant-2.8.15
+- [Exim-4.99.1](https://maccalsa.github.io/blfs-docs/exim.html): Dovecot-2.4.2
+- [Exiv2-0.28.7](https://maccalsa.github.io/blfs-docs/exiv2.html): babl-0.1.122
+- [Exo-4.20.0](https://maccalsa.github.io/blfs-docs/exo.html): libxfce4ui-4.20.2
+- [Extra-CMake-Modules-6.23.0](https://maccalsa.github.io/blfs-docs/extra-cmake-modules.html): KDE Preliminaries
+- [faac-1.31.1](https://maccalsa.github.io/blfs-docs/faac.html): dav1d-1.5.3
+- [FAAD2-2.11.2](https://maccalsa.github.io/blfs-docs/faad2.html): faac-1.31.1
+- [falkon-25.12.2](https://maccalsa.github.io/blfs-docs/falkon.html): Epiphany-49.2
+- [fast_float-8.2.3](https://maccalsa.github.io/blfs-docs/fast_float.html): Exempi-2.6.6
+- [Fcron-3.4.0](https://maccalsa.github.io/blfs-docs/fcron.html): dbus-1.16.2
+- [fdk-aac-2.0.3](https://maccalsa.github.io/blfs-docs/fdk-aac.html): FAAD2-2.11.2
+- [feh-3.11.3](https://maccalsa.github.io/blfs-docs/feh.html): Balsa-2.6.5
+- [Fetchmail-6.6.2](https://maccalsa.github.io/blfs-docs/fetchmail.html): Mail/News Clients
+- [FFmpeg-8.0.1](https://maccalsa.github.io/blfs-docs/ffmpeg.html): Video Utilities
+- [fftw-3.3.10](https://maccalsa.github.io/blfs-docs/fftw.html): fast_float-8.2.3
+- [File-Roller-44.6](https://maccalsa.github.io/blfs-docs/file-roller.html): Evolution-3.58.3
+- [Chapter&nbsp;5.&nbsp;File Systems and Disk Management](https://maccalsa.github.io/blfs-docs/filesystems.html): Tripwire-2.4.3.7
+- [Firefox-140.8.0esr](https://maccalsa.github.io/blfs-docs/firefox.html): falkon-25.12.2
+- [Setting Up a Network Firewall](https://maccalsa.github.io/blfs-docs/firewall.html): iptables-1.8.12
+- [About Firmware](https://maccalsa.github.io/blfs-docs/firmware.html): About Console Fonts
+- [FLAC-1.5.0](https://maccalsa.github.io/blfs-docs/flac.html): fdk-aac-2.0.3
+- [FLTK-1.4.4](https://maccalsa.github.io/blfs-docs/fltk.html): colord-gtk-0.3.1
+- [Fluxbox-1.3.7](https://maccalsa.github.io/blfs-docs/fluxbox.html): Window Managers
+- [fmt-12.1.0](https://maccalsa.github.io/blfs-docs/fmt.html): fftw-3.3.10
+- [Fontconfig-2.17.1](https://maccalsa.github.io/blfs-docs/fontconfig.html): FreeType-2.14.1
+- [FontForge-20251009](https://maccalsa.github.io/blfs-docs/fontforge.html): feh-3.11.3
+- [fop-2.11](https://maccalsa.github.io/blfs-docs/fop.html): ePDFView-gtk3-20200814
+- [Foreword](https://maccalsa.github.io/blfs-docs/foreword.html): Preface
+- [Building KDE Frameworks 6.23.0 (KF6)](https://maccalsa.github.io/blfs-docs/frameworks6.html): KDE Frameworks 6 Pre-installation Configuration
+- [Freeglut-3.8.0](https://maccalsa.github.io/blfs-docs/freeglut.html): FLTK-1.4.4
+- [FreeRDP-3.22.0](https://maccalsa.github.io/blfs-docs/freerdp.html): FontForge-20251009
+- [FreeType-2.14.1](https://maccalsa.github.io/blfs-docs/freetype2.html): Exiv2-0.28.7
+- [frei0r-2.5.1](https://maccalsa.github.io/blfs-docs/frei0r.html): FLAC-1.5.0
+- [FriBidi-1.0.16](https://maccalsa.github.io/blfs-docs/fribidi.html): Fontconfig-2.17.1
+- [Fuse-3.18.1](https://maccalsa.github.io/blfs-docs/fuse.html): dosfstools-4.2
+- [Garcon-4.20.0](https://maccalsa.github.io/blfs-docs/garcon.html): Exo-4.20.0
+- [gavl-1.4.0](https://maccalsa.github.io/blfs-docs/gavl.html): frei0r-2.5.1
+- [GCC-15.2.0](https://maccalsa.github.io/blfs-docs/gcc.html): dtc-1.7.2
+- [GC-8.2.12](https://maccalsa.github.io/blfs-docs/gc.html): GCC-15.2.0
+- [Gcr-4.4.0.1](https://maccalsa.github.io/blfs-docs/gcr4.html): Gcr-3.41.2
+- [Gcr-3.41.2](https://maccalsa.github.io/blfs-docs/gcr.html): GNOME Libraries and Desktop
+- [GDB-17.1](https://maccalsa.github.io/blfs-docs/gdb.html): GC-8.2.12
+- [gdk-pixbuf-2.44.5](https://maccalsa.github.io/blfs-docs/gdk-pixbuf.html): Freeglut-3.8.0
+- [GDM-49.2](https://maccalsa.github.io/blfs-docs/gdm.html): Display Managers
+- [Gedit-48.1](https://maccalsa.github.io/blfs-docs/gedit.html): Emacs-30.2
+- [gegl-0.4.66](https://maccalsa.github.io/blfs-docs/gegl.html): FriBidi-1.0.16
+- [7zip-26.00](https://maccalsa.github.io/blfs-docs/general/7zip.html): System Utilities
+- [AAlib-1.4rc5](https://maccalsa.github.io/blfs-docs/general/aalib.html): Graphics and Font Libraries
+- [Abseil-cpp-20260107.1](https://maccalsa.github.io/blfs-docs/general/abseil-cpp.html): General Libraries
+- [AccountsService-23.13.9](https://maccalsa.github.io/blfs-docs/general/accountsservice.html): 7zip-26.00
+- [acpid-2.0.34](https://maccalsa.github.io/blfs-docs/general/acpid.html): AccountsService-23.13.9
+- [apache-ant-1.10.15](https://maccalsa.github.io/blfs-docs/general/apache-ant.html): Configuring the Java environment
+- [appstream-glib-0.8.3](https://maccalsa.github.io/blfs-docs/general/appstream-glib.html): AppStream-1.1.2
+- [AppStream-1.1.2](https://maccalsa.github.io/blfs-docs/general/appstream.html): Abseil-cpp-20260107.1
+- [Apr-1.7.6](https://maccalsa.github.io/blfs-docs/general/apr.html): appstream-glib-0.8.3
+- [Apr-Util-1.6.3](https://maccalsa.github.io/blfs-docs/general/apr-util.html): Apr-1.7.6
+- [Asciidoctor-2.0.26](https://maccalsa.github.io/blfs-docs/general/asciidoctor.html): General Utilities
+- [Aspell-0.60.8.2](https://maccalsa.github.io/blfs-docs/general/aspell.html): Apr-Util-1.6.3
+- [at-3.2.5](https://maccalsa.github.io/blfs-docs/general/at.html): acpid-2.0.34
+- [autofs-5.1.9](https://maccalsa.github.io/blfs-docs/general/autofs.html): at-3.2.5
+- [babl-0.1.122](https://maccalsa.github.io/blfs-docs/general/babl.html): AAlib-1.4rc5
+- [BlueZ-5.86](https://maccalsa.github.io/blfs-docs/general/bluez.html): autofs-5.1.9
+- [Bogofilter-1.2.5](https://maccalsa.github.io/blfs-docs/general/bogofilter.html): Asciidoctor-2.0.26
+- [boost-1.90.0](https://maccalsa.github.io/blfs-docs/general/boost.html): Aspell-0.60.8.2
+- [brotli-1.2.0](https://maccalsa.github.io/blfs-docs/general/brotli.html): boost-1.90.0
+- [Bubblewrap-0.11.0](https://maccalsa.github.io/blfs-docs/general/bubblewrap.html): BlueZ-5.86
+- [cargo-c-0.10.20](https://maccalsa.github.io/blfs-docs/general/cargo-c.html): Programming
+- [Cbindgen-0.29.2](https://maccalsa.github.io/blfs-docs/general/cbindgen.html): cargo-c-0.10.20
+- [Clisp-2.49.95](https://maccalsa.github.io/blfs-docs/general/clisp.html): Cbindgen-0.29.2
+- [CLucene-2.3.3.4](https://maccalsa.github.io/blfs-docs/general/clucene.html): brotli-1.2.0
+- [CMake-4.2.3](https://maccalsa.github.io/blfs-docs/general/cmake.html): Clisp-2.49.95
+- [Colord-1.4.8](https://maccalsa.github.io/blfs-docs/general/colord.html): Bubblewrap-0.11.0
+- [Compface-1.5.2](https://maccalsa.github.io/blfs-docs/general/compface.html): Bogofilter-1.2.5
+- [cpio-2.15](https://maccalsa.github.io/blfs-docs/general/cpio.html): Colord-1.4.8
+- [cups-pk-helper-0.2.7](https://maccalsa.github.io/blfs-docs/general/cups-pk-helper.html): cpio-2.15
+- [dbus-glib-0.114](https://maccalsa.github.io/blfs-docs/general/dbus-glib.html): CLucene-2.3.3.4
+- [dbus-1.16.2](https://maccalsa.github.io/blfs-docs/general/dbus.html): cups-pk-helper-0.2.7
+- [desktop-file-utils-0.28](https://maccalsa.github.io/blfs-docs/general/desktop-file-utils.html): Compface-1.5.2
+- [dos2unix-7.5.4](https://maccalsa.github.io/blfs-docs/general/dos2unix.html): desktop-file-utils-0.28
+- [Double-conversion-3.4.0](https://maccalsa.github.io/blfs-docs/general/double-conversion.html): dbus-glib-0.114
+- [Doxygen-1.16.1](https://maccalsa.github.io/blfs-docs/general/doxygen.html): CMake-4.2.3
+- [dtc-1.7.2](https://maccalsa.github.io/blfs-docs/general/dtc.html): Doxygen-1.16.1
+- [duktape-2.7.0](https://maccalsa.github.io/blfs-docs/general/duktape.html): Double-conversion-3.4.0
+- [enchant-2.8.15](https://maccalsa.github.io/blfs-docs/general/enchant.html): duktape-2.7.0
+- [Exempi-2.6.6](https://maccalsa.github.io/blfs-docs/general/exempi.html): enchant-2.8.15
+- [Exiv2-0.28.7](https://maccalsa.github.io/blfs-docs/general/exiv2.html): babl-0.1.122
+- [fast_float-8.2.3](https://maccalsa.github.io/blfs-docs/general/fast_float.html): Exempi-2.6.6
+- [Fcron-3.4.0](https://maccalsa.github.io/blfs-docs/general/fcron.html): dbus-1.16.2
+- [fftw-3.3.10](https://maccalsa.github.io/blfs-docs/general/fftw.html): fast_float-8.2.3
+- [fmt-12.1.0](https://maccalsa.github.io/blfs-docs/general/fmt.html): fftw-3.3.10
+- [Fontconfig-2.17.1](https://maccalsa.github.io/blfs-docs/general/fontconfig.html): FreeType-2.14.1
+- [FreeType-2.14.1](https://maccalsa.github.io/blfs-docs/general/freetype2.html): Exiv2-0.28.7
+- [FriBidi-1.0.16](https://maccalsa.github.io/blfs-docs/general/fribidi.html): Fontconfig-2.17.1
+- [GCC-15.2.0](https://maccalsa.github.io/blfs-docs/general/gcc.html): dtc-1.7.2
+- [GC-8.2.12](https://maccalsa.github.io/blfs-docs/general/gc.html): GCC-15.2.0
+- [GDB-17.1](https://maccalsa.github.io/blfs-docs/general/gdb.html): GC-8.2.12
+- [gegl-0.4.66](https://maccalsa.github.io/blfs-docs/general/gegl.html): FriBidi-1.0.16
+- [Part&nbsp;III.&nbsp;General Libraries and Utilities](https://maccalsa.github.io/blfs-docs/general/general.html): qemu-10.2.1
+- [Chapter&nbsp;9.&nbsp;General Libraries](https://maccalsa.github.io/blfs-docs/general/genlib.html): General Libraries and Utilities
+- [Chapter&nbsp;11.&nbsp;General Utilities](https://maccalsa.github.io/blfs-docs/general/genutils.html): zxing-cpp-3.0.2
+- [giflib-5.2.2](https://maccalsa.github.io/blfs-docs/general/giflib.html): gegl-0.4.66
+- [Git-2.53.0](https://maccalsa.github.io/blfs-docs/general/git.html): GDB-17.1
+- [Running a Git Server](https://maccalsa.github.io/blfs-docs/general/gitserver.html): Git-2.53.0
+- [Glad-2.0.8](https://maccalsa.github.io/blfs-docs/general/glad.html): giflib-5.2.2
+- [GLib-2.86.4](https://maccalsa.github.io/blfs-docs/general/glib2.html): fmt-12.1.0
+- [GLibmm-2.86.0](https://maccalsa.github.io/blfs-docs/general/glibmm2.html): GLibmm-2.66.8
+- [GLibmm-2.66.8](https://maccalsa.github.io/blfs-docs/general/glibmm.html): GLib-2.86.4
+- [GLM-1.0.3](https://maccalsa.github.io/blfs-docs/general/glm.html): Glad-2.0.8
+- [glslc from shaderc-2026.1](https://maccalsa.github.io/blfs-docs/general/glslc.html): dos2unix-7.5.4
+- [glycin-2.0.8](https://maccalsa.github.io/blfs-docs/general/glycin.html): GLM-1.0.3
+- [GMime-3.2.15](https://maccalsa.github.io/blfs-docs/general/gmime3.html): GLibmm-2.86.0
+- [gmmlib-22.8.2](https://maccalsa.github.io/blfs-docs/general/gmmlib.html): GMime-3.2.15
+- [GPM-1.20.7](https://maccalsa.github.io/blfs-docs/general/gpm.html): Fcron-3.4.0
+- [Graphite2-1.3.14](https://maccalsa.github.io/blfs-docs/general/graphite2.html): glycin-2.0.8
+- [Chapter&nbsp;10.&nbsp;Graphics and Font Libraries](https://maccalsa.github.io/blfs-docs/general/graphlib.html): Xapian-1.4.30
+- [Graphviz-14.1.2](https://maccalsa.github.io/blfs-docs/general/graphviz.html): glslc from shaderc-2026.1
+- [gsl-2.8](https://maccalsa.github.io/blfs-docs/general/gsl.html): gmmlib-22.8.2
+- [gspell-1.14.2](https://maccalsa.github.io/blfs-docs/general/gspell.html): gsl-2.8
+- [GTK-Doc-1.35.1](https://maccalsa.github.io/blfs-docs/general/gtk-doc.html): Graphviz-14.1.2
+- [Guile-3.0.11](https://maccalsa.github.io/blfs-docs/general/guile.html): Running a Git Server
+- [harfBuzz-12.3.2](https://maccalsa.github.io/blfs-docs/general/harfbuzz.html): Graphite2-1.3.14
+- [Hdparm-9.65](https://maccalsa.github.io/blfs-docs/general/hdparm.html): Zip-3.0
+- [Highlight-4.18](https://maccalsa.github.io/blfs-docs/general/highlight.html): GTK-Doc-1.35.1
+- [highway-1.3.0](https://maccalsa.github.io/blfs-docs/general/highway.html): gspell-1.14.2
+- [Part&nbsp;III.&nbsp;General Libraries and Utilities](https://maccalsa.github.io/blfs-docs/general.html): qemu-10.2.1
+- [hwdata-0.404](https://maccalsa.github.io/blfs-docs/general/hwdata.html): GPM-1.20.7
+- [ibus-1.5.33](https://maccalsa.github.io/blfs-docs/general/ibus.html): Highlight-4.18
+- [icu-78.2](https://maccalsa.github.io/blfs-docs/general/icu.html): highway-1.3.0
+- [ImageMagick-7.1.2-13](https://maccalsa.github.io/blfs-docs/general/imagemagick.html): ibus-1.5.33
+- [inih-62](https://maccalsa.github.io/blfs-docs/general/inih.html): icu-78.2
+- [ISO Codes-4.20.1](https://maccalsa.github.io/blfs-docs/general/iso-codes.html): ImageMagick-7.1.2-13
+- [Jansson-2.15.0](https://maccalsa.github.io/blfs-docs/general/jansson.html): inih-62
+- [jasper-4.2.8](https://maccalsa.github.io/blfs-docs/general/jasper.html): harfBuzz-12.3.2
+- [Java-21.0.10](https://maccalsa.github.io/blfs-docs/general/java.html): yasm-1.3.0
+- [JSON-C-0.18](https://maccalsa.github.io/blfs-docs/general/json-c.html): Jansson-2.15.0
+- [JSON-GLib-1.10.8](https://maccalsa.github.io/blfs-docs/general/json-glib.html): JSON-C-0.18
+- [keyutils-1.6.3](https://maccalsa.github.io/blfs-docs/general/keyutils.html): JSON-GLib-1.10.8
+- [Little CMS-2.18](https://maccalsa.github.io/blfs-docs/general/lcms2.html): jasper-4.2.8
+- [libaio-0.3.113](https://maccalsa.github.io/blfs-docs/general/libaio.html): keyutils-1.6.3
+- [libarchive-3.8.5](https://maccalsa.github.io/blfs-docs/general/libarchive.html): libaio-0.3.113
+- [libassuan-3.0.2](https://maccalsa.github.io/blfs-docs/general/libassuan.html): libarchive-3.8.5
+- [libatasmart-0.19](https://maccalsa.github.io/blfs-docs/general/libatasmart.html): libassuan-3.0.2
+- [libatomic_ops-7.10.0](https://maccalsa.github.io/blfs-docs/general/libatomic_ops.html): libatasmart-0.19
+- [libavif-1.3.0](https://maccalsa.github.io/blfs-docs/general/libavif.html): Little CMS-2.18
+- [libblockdev-3.4.0](https://maccalsa.github.io/blfs-docs/general/libblockdev.html): libatomic_ops-7.10.0
+- [libbytesize-2.12](https://maccalsa.github.io/blfs-docs/general/libbytesize.html): libblockdev-3.4.0
+- [libclc-21.1.8](https://maccalsa.github.io/blfs-docs/general/libclc.html): libbytesize-2.12
+- [libcloudproviders-0.3.6](https://maccalsa.github.io/blfs-docs/general/libcloudproviders.html): libclc-21.1.8
+- [libdaemon-0.14](https://maccalsa.github.io/blfs-docs/general/libdaemon.html): libcloudproviders-0.3.6
+- [libdisplay-info-0.3.0](https://maccalsa.github.io/blfs-docs/general/libdisplay-info.html): libdaemon-0.14
+- [libexif-0.6.25](https://maccalsa.github.io/blfs-docs/general/libexif.html): libavif-1.3.0
+- [libfyaml-0.9.4](https://maccalsa.github.io/blfs-docs/general/libfyaml.html): libyaml-0.2.5
+- [libgcrypt-1.12.0](https://maccalsa.github.io/blfs-docs/general/libgcrypt.html): libdisplay-info-0.3.0
+- [libgpg-error-1.59](https://maccalsa.github.io/blfs-docs/general/libgpg-error.html): libgcrypt-1.12.0
+- [libgsf-1.14.55](https://maccalsa.github.io/blfs-docs/general/libgsf.html): libgpg-error-1.59
+- [libgudev-238](https://maccalsa.github.io/blfs-docs/general/libgudev.html): libgsf-1.14.55
+- [libgusb-0.4.9](https://maccalsa.github.io/blfs-docs/general/libgusb.html): libgudev-238
+- [libgxps-0.3.2](https://maccalsa.github.io/blfs-docs/general/libgxps.html): libexif-0.6.25
+- [libheif-1.21.2](https://maccalsa.github.io/blfs-docs/general/libheif.html): libgxps-0.3.2
+- [libical-3.0.20](https://maccalsa.github.io/blfs-docs/general/libical.html): libgusb-0.4.9
+- [libidn2-2.3.8](https://maccalsa.github.io/blfs-docs/general/libidn2.html): libidn-1.43
+- [libidn-1.43](https://maccalsa.github.io/blfs-docs/general/libidn.html): libical-3.0.20
+- [libjpeg-turbo-3.1.3](https://maccalsa.github.io/blfs-docs/general/libjpeg.html): libheif-1.21.2
+- [libjxl-0.11.2](https://maccalsa.github.io/blfs-docs/general/libjxl.html): libjpeg-turbo-3.1.3
+- [libksba-1.6.7](https://maccalsa.github.io/blfs-docs/general/libksba.html): libidn2-2.3.8
+- [liblinear-250](https://maccalsa.github.io/blfs-docs/general/liblinear.html): libksba-1.6.7
+- [libmbim-1.34.0](https://maccalsa.github.io/blfs-docs/general/libmbim.html): liblinear-250
+- [libmng-2.0.3](https://maccalsa.github.io/blfs-docs/general/libmng.html): libjxl-0.11.2
+- [libmypaint-1.6.1](https://maccalsa.github.io/blfs-docs/general/libmypaint.html): libmng-2.0.3
+- [libnvme-1.16.1](https://maccalsa.github.io/blfs-docs/general/libnvme.html): libmbim-1.34.0
+- [libpaper-2.2.7](https://maccalsa.github.io/blfs-docs/general/libpaper.html): libnvme-1.16.1
+- [libpng-1.6.55](https://maccalsa.github.io/blfs-docs/general/libpng.html): libmypaint-1.6.1
+- [libportal-0.9.1](https://maccalsa.github.io/blfs-docs/general/libportal.html): libpaper-2.2.7
+- [libproxy-0.5.12](https://maccalsa.github.io/blfs-docs/general/libproxy.html): libportal-0.9.1
+- [libptytty-2.0](https://maccalsa.github.io/blfs-docs/general/libptytty.html): libproxy-0.5.12
+- [libqalculate-5.9.0](https://maccalsa.github.io/blfs-docs/general/libqalculate.html): libptytty-2.0
+- [libqmi-1.38.0](https://maccalsa.github.io/blfs-docs/general/libqmi.html): libqalculate-5.9.0
+- [libqrencode-4.1.1](https://maccalsa.github.io/blfs-docs/general/libqrencode.html): libpng-1.6.55
+- [libraw-0.22.0](https://maccalsa.github.io/blfs-docs/general/libraw.html): libqrencode-4.1.1
+- [librsvg-2.61.4](https://maccalsa.github.io/blfs-docs/general/librsvg.html): libraw-0.22.0
+- [libseccomp-2.6.0](https://maccalsa.github.io/blfs-docs/general/libseccomp.html): libqmi-1.38.0
+- [libsigc++-3.6.0](https://maccalsa.github.io/blfs-docs/general/libsigc3.html): libsigc++-2.12.1
+- [libsigc++-2.12.1](https://maccalsa.github.io/blfs-docs/general/libsigc.html): libseccomp-2.6.0
+- [libsigsegv-2.15](https://maccalsa.github.io/blfs-docs/general/libsigsegv.html): libsigc++-3.6.0
+- [Libspiro-20220722](https://maccalsa.github.io/blfs-docs/general/libspiro.html): librsvg-2.61.4
+- [libssh2-1.11.1](https://maccalsa.github.io/blfs-docs/general/libssh2.html): libsigsegv-2.15
+- [libstatgrab-0.92.1](https://maccalsa.github.io/blfs-docs/general/libstatgrab.html): libssh2-1.11.1
+- [libtasn1-4.21.0](https://maccalsa.github.io/blfs-docs/general/libtasn1.html): libstatgrab-0.92.1
+- [libtiff-4.7.1](https://maccalsa.github.io/blfs-docs/general/libtiff.html): Libspiro-20220722
+- [libunistring-1.4.1](https://maccalsa.github.io/blfs-docs/general/libunistring.html): libtasn1-4.21.0
+- [libunwind-1.8.3](https://maccalsa.github.io/blfs-docs/general/libunwind.html): libunistring-1.4.1
+- [liburcu-0.15.6](https://maccalsa.github.io/blfs-docs/general/liburcu.html): libunwind-1.8.3
+- [libusb-1.0.29](https://maccalsa.github.io/blfs-docs/general/libusb.html): liburcu-0.15.6
+- [libuv-1.52.0](https://maccalsa.github.io/blfs-docs/general/libuv.html): libusb-1.0.29
+- [libwacom-2.18.0](https://maccalsa.github.io/blfs-docs/general/libwacom.html): libxslt-1.1.45
+- [libwebp-1.6.0](https://maccalsa.github.io/blfs-docs/general/libwebp.html): libtiff-4.7.1
+- [libxkbcommon-1.13.1](https://maccalsa.github.io/blfs-docs/general/libxkbcommon.html): libuv-1.52.0
+- [libxml2-2.15.1](https://maccalsa.github.io/blfs-docs/general/libxml2.html): libxkbcommon-1.13.1
+- [libxmlb-0.3.25](https://maccalsa.github.io/blfs-docs/general/libxmlb.html): libxml2-2.15.1
+- [libxslt-1.1.45](https://maccalsa.github.io/blfs-docs/general/libxslt.html): libxmlb-0.3.25
+- [libyaml-0.2.5](https://maccalsa.github.io/blfs-docs/general/libyaml.html): libwacom-2.18.0
+- [LLVM-21.1.8](https://maccalsa.github.io/blfs-docs/general/llvm.html): Guile-3.0.11
+- [lm-sensors-3-6-2](https://maccalsa.github.io/blfs-docs/general/lm-sensors.html): Hdparm-9.65
+- [log4cplus-2.1.2](https://maccalsa.github.io/blfs-docs/general/log4cplus.html): libfyaml-0.9.4
+- [Logrotate-3.22.0](https://maccalsa.github.io/blfs-docs/general/logrotate.html): LSB-Tools-0.12
+- [LSB-Tools-0.12](https://maccalsa.github.io/blfs-docs/general/lsb-tools.html): hwdata-0.404
+- [lsof-4.99.5](https://maccalsa.github.io/blfs-docs/general/lsof.html): ISO Codes-4.20.1
+- [Lua-5.4.8](https://maccalsa.github.io/blfs-docs/general/lua.html): LLVM-21.1.8
+- [luajit-20260213](https://maccalsa.github.io/blfs-docs/general/luajit.html): Lua-5.4.8
+- [LZO-2.10](https://maccalsa.github.io/blfs-docs/general/lzo.html): log4cplus-2.1.2
+- [MC-4.8.33](https://maccalsa.github.io/blfs-docs/general/mc.html): Logrotate-3.22.0
+- [Mercurial-7.2](https://maccalsa.github.io/blfs-docs/general/mercurial.html): luajit-20260213
+- [ModemManager-1.24.2](https://maccalsa.github.io/blfs-docs/general/ModemManager.html): MC-4.8.33
+- [mtdev-1.1.7](https://maccalsa.github.io/blfs-docs/general/mtdev.html): LZO-2.10
+- [mypaint-brushes-1.3.1](https://maccalsa.github.io/blfs-docs/general/mypaint-brushes.html): libwebp-1.6.0
+- [NASM-3.01](https://maccalsa.github.io/blfs-docs/general/nasm.html): Mercurial-7.2
+- [newt-0.52.25](https://maccalsa.github.io/blfs-docs/general/newt.html): mypaint-brushes-1.3.1
+- [Node.js-22.22.0](https://maccalsa.github.io/blfs-docs/general/nodejs.html): mtdev-1.1.7
+- [notification-daemon-3.20.0](https://maccalsa.github.io/blfs-docs/general/notification-daemon.html): ModemManager-1.24.2
+- [npth-1.8](https://maccalsa.github.io/blfs-docs/general/npth.html): Node.js-22.22.0
+- [NSPR-4.38.2](https://maccalsa.github.io/blfs-docs/general/nspr.html): npth-1.8
+- [Configuring the Java environment](https://maccalsa.github.io/blfs-docs/general/ojdk-conf.html): OpenJDK-21.0.10
+- [opencv-4.13.0](https://maccalsa.github.io/blfs-docs/general/opencv.html): newt-0.52.25
+- [OpenJDK-21.0.10](https://maccalsa.github.io/blfs-docs/general/openjdk.html): Java-21.0.10
+- [OpenJPEG-2.5.4](https://maccalsa.github.io/blfs-docs/general/openjpeg2.html): opencv-4.13.0
+- [Patchelf-0.18.0](https://maccalsa.github.io/blfs-docs/general/patchelf.html): NASM-3.01
+- [Pax-20240817](https://maccalsa.github.io/blfs-docs/general/pax.html): notification-daemon-3.20.0
+- [pciutils-3.14.0](https://maccalsa.github.io/blfs-docs/general/pciutils.html): lm-sensors-3-6-2
+- [Perl Module Dependencies](https://maccalsa.github.io/blfs-docs/general/perl-deps.html): Perl Modules
+- [Perl Modules](https://maccalsa.github.io/blfs-docs/general/perl-modules.html): Patchelf-0.18.0
+- [PHP-8.5.3](https://maccalsa.github.io/blfs-docs/general/php.html): Perl Module Dependencies
+- [pinentry-1.3.2](https://maccalsa.github.io/blfs-docs/general/pinentry.html): lsof-4.99.5
+- [Pixman-0.46.4](https://maccalsa.github.io/blfs-docs/general/pixman.html): OpenJPEG-2.5.4
+- [pm-utils-1.4.1](https://maccalsa.github.io/blfs-docs/general/pm-utils.html): Pax-20240817
+- [Poppler-26.02.0](https://maccalsa.github.io/blfs-docs/general/poppler.html): Pixman-0.46.4
+- [Popt-1.19](https://maccalsa.github.io/blfs-docs/general/popt.html): NSPR-4.38.2
+- [Potrace-1.16](https://maccalsa.github.io/blfs-docs/general/potrace.html): Poppler-26.02.0
+- [Power-profiles-daemon-0.30](https://maccalsa.github.io/blfs-docs/general/power-profiles-daemon.html): pm-utils-1.4.1
+- [Chapter&nbsp;13.&nbsp;Programming](https://maccalsa.github.io/blfs-docs/general/prog.html): usbutils-019
+- [Protobuf-c-1.5.2](https://maccalsa.github.io/blfs-docs/general/protobuf-c.html): Protobuf-33.5
+- [Protobuf-33.5](https://maccalsa.github.io/blfs-docs/general/protobuf.html): Popt-1.19
+- [Python-3.11.1](https://maccalsa.github.io/blfs-docs/general/python311.html): Python-3.14.3
+- [Python-3.14.3](https://maccalsa.github.io/blfs-docs/general/python3.html): PHP-8.5.3
+- [Python Dependencies](https://maccalsa.github.io/blfs-docs/general/python-dependencies.html): Python Modules
+- [Python Modules](https://maccalsa.github.io/blfs-docs/general/python-modules.html): Python-3.11.1
+- [Qca-2.3.10](https://maccalsa.github.io/blfs-docs/general/qca.html): Protobuf-c-1.5.2
+- [qcoro-0.13.0](https://maccalsa.github.io/blfs-docs/general/qcoro.html): Qca-2.3.10
+- [Qpdf-12.3.2](https://maccalsa.github.io/blfs-docs/general/qpdf.html): Potrace-1.16
+- [Raptor-2.0.16](https://maccalsa.github.io/blfs-docs/general/raptor.html): Power-profiles-daemon-0.30
+- [Rasqal-0.9.33](https://maccalsa.github.io/blfs-docs/general/rasqal.html): Raptor-2.0.16
+- [Redland-1.0.17](https://maccalsa.github.io/blfs-docs/general/redland.html): Rasqal-0.9.33
+- [Ruby-4.0.1](https://maccalsa.github.io/blfs-docs/general/ruby.html): Python Dependencies
+- [rust-bindgen-0.72.1](https://maccalsa.github.io/blfs-docs/general/rust-bindgen.html): Rustc-1.93.1
+- [Rustc-1.93.1](https://maccalsa.github.io/blfs-docs/general/rust.html): Ruby-4.0.1
+- [sassc-3.6.2](https://maccalsa.github.io/blfs-docs/general/sassc.html): Qpdf-12.3.2
+- [SCons-4.10.1](https://maccalsa.github.io/blfs-docs/general/scons.html): rust-bindgen-0.72.1
+- [Screen-5.0.1](https://maccalsa.github.io/blfs-docs/general/screen.html): pinentry-1.3.2
+- [sg3_utils-1.48](https://maccalsa.github.io/blfs-docs/general/sg3_utils.html): pciutils-3.14.0
+- [shared-mime-info-2.4](https://maccalsa.github.io/blfs-docs/general/shared-mime-info.html): Screen-5.0.1
+- [Sharutils-4.15.2](https://maccalsa.github.io/blfs-docs/general/sharutils.html): shared-mime-info-2.4
+- [simdutf-8.0.0](https://maccalsa.github.io/blfs-docs/general/simdutf.html): qcoro-0.13.0
+- [slang-2.3.3](https://maccalsa.github.io/blfs-docs/general/slang.html): SCons-4.10.1
+- [SpiderMonkey from firefox-140.8.0](https://maccalsa.github.io/blfs-docs/general/spidermonkey.html): simdutf-8.0.0
+- [SPIRV-Headers-1.4.341.0](https://maccalsa.github.io/blfs-docs/general/spirv-headers.html): SpiderMonkey from firefox-140.8.0
+- [SPIRV-LLVM-Translator-21.1.4](https://maccalsa.github.io/blfs-docs/general/spirv-llvm-translator.html): SPIRV-Tools-1.4.341.0
+- [SPIRV-Tools-1.4.341.0](https://maccalsa.github.io/blfs-docs/general/spirv-tools.html): SPIRV-Headers-1.4.341.0
+- [Subversion-1.14.5](https://maccalsa.github.io/blfs-docs/general/subversion.html): slang-2.3.3
+- [Running a Subversion Server](https://maccalsa.github.io/blfs-docs/general/svnserver.html): Subversion-1.14.5
+- [SWIG-4.4.1](https://maccalsa.github.io/blfs-docs/general/swig.html): Running a Subversion Server
+- [sysmon3-3.0.1](https://maccalsa.github.io/blfs-docs/general/sysmon3.html): sysmond-1.0.0
+- [sysmond-1.0.0](https://maccalsa.github.io/blfs-docs/general/sysmond.html): sg3_utils-1.48
+- [Sysstat-12.7.9](https://maccalsa.github.io/blfs-docs/general/sysstat.html): Redland-1.0.17
+- [Systemd-259.1](https://maccalsa.github.io/blfs-docs/general/systemd.html): Sysstat-12.7.9
+- [Chapter&nbsp;12.&nbsp;System Utilities](https://maccalsa.github.io/blfs-docs/general/sysutils.html): Xdg-user-dirs-0.19
+- [Talloc-2.4.4](https://maccalsa.github.io/blfs-docs/general/talloc.html): SPIRV-LLVM-Translator-21.1.4
+- [tidy-html5-5.8.0](https://maccalsa.github.io/blfs-docs/general/tidy-html5.html): Sharutils-4.15.2
+- [Time-1.9](https://maccalsa.github.io/blfs-docs/general/time.html): tidy-html5-5.8.0
+- [Tk-8.6.17](https://maccalsa.github.io/blfs-docs/general/tk.html): SWIG-4.4.1
+- [tree-2.3.1](https://maccalsa.github.io/blfs-docs/general/tree.html): Time-1.9
+- [Uchardet-0.0.8](https://maccalsa.github.io/blfs-docs/general/uchardet.html): Talloc-2.4.4
+- [UDisks-2.11.1](https://maccalsa.github.io/blfs-docs/general/udisks2.html): Systemd-259.1
+- [Umockdev-0.19.4](https://maccalsa.github.io/blfs-docs/general/umockdev.html): Uchardet-0.0.8
+- [unifdef-2.12](https://maccalsa.github.io/blfs-docs/general/unifdef.html): Tk-8.6.17
+- [unixODBC-2.3.14](https://maccalsa.github.io/blfs-docs/general/unixodbc.html): tree-2.3.1
+- [UnRar-7.2.4](https://maccalsa.github.io/blfs-docs/general/unrar.html): UDisks-2.11.1
+- [UPower-1.91.1](https://maccalsa.github.io/blfs-docs/general/upower.html): UnRar-7.2.4
+- [usbutils-019](https://maccalsa.github.io/blfs-docs/general/usbutils.html): sysmon3-3.0.1
+- [utfcpp-4.0.9](https://maccalsa.github.io/blfs-docs/general/utfcpp.html): Umockdev-0.19.4
+- [Vala-0.56.18](https://maccalsa.github.io/blfs-docs/general/vala.html): unifdef-2.12
+- [Valgrind-3.26.0](https://maccalsa.github.io/blfs-docs/general/valgrind.html): Vala-0.56.18
+- [Wayland-1.24.0](https://maccalsa.github.io/blfs-docs/general/wayland.html): utfcpp-4.0.9
+- [Wayland-Protocols-1.47](https://maccalsa.github.io/blfs-docs/general/wayland-protocols.html): Wayland-1.24.0
+- [Which-2.23 and Alternatives](https://maccalsa.github.io/blfs-docs/general/which.html): UPower-1.91.1
+- [woff2-1.0.2](https://maccalsa.github.io/blfs-docs/general/woff2.html): sassc-3.6.2
+- [wv-1.2.9](https://maccalsa.github.io/blfs-docs/general/wv.html): Wayland-Protocols-1.47
+- [Xapian-1.4.30](https://maccalsa.github.io/blfs-docs/general/xapian.html): wv-1.2.9
+- [xdg-dbus-proxy-0.1.6](https://maccalsa.github.io/blfs-docs/general/xdg-dbus-proxy.html): unixODBC-2.3.14
+- [Xdg-user-dirs-0.19](https://maccalsa.github.io/blfs-docs/general/xdg-user-dirs.html): xdg-dbus-proxy-0.1.6
+- [xdotool-4.20251130.1](https://maccalsa.github.io/blfs-docs/general/xdotool.html): Which-2.23 and Alternatives
+- [yasm-1.3.0](https://maccalsa.github.io/blfs-docs/general/yasm.html): Valgrind-3.26.0
+- [Zip-3.0](https://maccalsa.github.io/blfs-docs/general/zip.html): xdotool-4.20251130.1
+- [zxing-cpp-3.0.2](https://maccalsa.github.io/blfs-docs/general/zxing-cpp.html): woff2-1.0.2
+- [Chapter&nbsp;9.&nbsp;General Libraries](https://maccalsa.github.io/blfs-docs/genlib.html): General Libraries and Utilities
+- [Chapter&nbsp;11.&nbsp;General Utilities](https://maccalsa.github.io/blfs-docs/genutils.html): zxing-cpp-3.0.2
+- [GeoClue-2.8.0](https://maccalsa.github.io/blfs-docs/geoclue2.html): cURL-8.18.0
+- [geocode-glib-3.26.4](https://maccalsa.github.io/blfs-docs/geocode-glib.html): yelp-xsl-49.0
+- [gexiv2-0.14.6](https://maccalsa.github.io/blfs-docs/gexiv2.html): Gvfs-1.58.2
+- [giflib-5.2.2](https://maccalsa.github.io/blfs-docs/giflib.html): gegl-0.4.66
+- [Gimp-3.0.6](https://maccalsa.github.io/blfs-docs/gimp.html): FreeRDP-3.22.0
+- [Git-2.53.0](https://maccalsa.github.io/blfs-docs/git.html): GDB-17.1
+- [Running a Git Server](https://maccalsa.github.io/blfs-docs/gitserver.html): Git-2.53.0
+- [Gjs-1.86.0](https://maccalsa.github.io/blfs-docs/gjs.html): geocode-glib-3.26.4
+- [Glad-2.0.8](https://maccalsa.github.io/blfs-docs/glad.html): giflib-5.2.2
+- [GLEW-2.3.1](https://maccalsa.github.io/blfs-docs/glew.html): gdk-pixbuf-2.44.5
+- [GLib-2.86.4](https://maccalsa.github.io/blfs-docs/glib2.html): fmt-12.1.0
+- [GLibmm-2.86.0](https://maccalsa.github.io/blfs-docs/glibmm2.html): GLibmm-2.66.8
+- [GLibmm-2.66.8](https://maccalsa.github.io/blfs-docs/glibmm.html): GLib-2.86.4
+- [glib-networking-2.80.1](https://maccalsa.github.io/blfs-docs/glib-networking.html): GeoClue-2.8.0
+- [GLM-1.0.3](https://maccalsa.github.io/blfs-docs/glm.html): Glad-2.0.8
+- [Glossary](https://maccalsa.github.io/blfs-docs/glossary.html): The MIT License
+- [glslang-16.2.0](https://maccalsa.github.io/blfs-docs/glslang.html): GLEW-2.3.1
+- [glslc from shaderc-2026.1](https://maccalsa.github.io/blfs-docs/glslc.html): dos2unix-7.5.4
+- [GLU-9.0.3](https://maccalsa.github.io/blfs-docs/glu.html): glslang-16.2.0
+- [glycin-2.0.8](https://maccalsa.github.io/blfs-docs/glycin.html): GLM-1.0.3
+- [GMime-3.2.15](https://maccalsa.github.io/blfs-docs/gmime3.html): GLibmm-2.86.0
+- [gmmlib-22.8.2](https://maccalsa.github.io/blfs-docs/gmmlib.html): GMime-3.2.15
+- [Chapter&nbsp;34.&nbsp;GNOME Applications](https://maccalsa.github.io/blfs-docs/gnome/applications.html): Yelp-49.0
+- [gnome-autoar-0.4.5](https://maccalsa.github.io/blfs-docs/gnome-autoar.html): Gjs-1.86.0
+- [gnome-backgrounds-49.0](https://maccalsa.github.io/blfs-docs/gnome-backgrounds.html): DConf-0.49.0 / DConf-Editor-49.0
+- [Baobab-49.1](https://maccalsa.github.io/blfs-docs/gnome/baobab.html): GNOME Applications
+- [gnome-bluetooth-47.1](https://maccalsa.github.io/blfs-docs/gnome-bluetooth.html): Nautilus-49.3
+- [Brasero-3.12.3](https://maccalsa.github.io/blfs-docs/gnome/brasero.html): Baobab-49.1
+- [gnome-calculator-49.2](https://maccalsa.github.io/blfs-docs/gnome-calculator.html): File-Roller-44.6
+- [gnome-color-manager-3.36.2](https://maccalsa.github.io/blfs-docs/gnome-color-manager.html): gnome-calculator-49.2
+- [gnome-connections-49.0](https://maccalsa.github.io/blfs-docs/gnome-connections.html): gnome-color-manager-3.36.2
+- [gnome-control-center-49.4](https://maccalsa.github.io/blfs-docs/gnome-control-center.html): Tecla-49.0
+- [Chapter&nbsp;33.&nbsp;GNOME Libraries and Desktop](https://maccalsa.github.io/blfs-docs/gnome/core.html): GNOME
+- [DConf-0.49.0 / DConf-Editor-49.0](https://maccalsa.github.io/blfs-docs/gnome/dconf.html): xdg-desktop-portal-gnome-49.0
+- [gnome-desktop-44.5](https://maccalsa.github.io/blfs-docs/gnome-desktop.html): gnome-autoar-0.4.5
+- [gnome-disk-utility-46.1](https://maccalsa.github.io/blfs-docs/gnome-disk-utility.html): gnome-connections-49.0
+- [Evince-48.1](https://maccalsa.github.io/blfs-docs/gnome/evince.html): Brasero-3.12.3
+- [evolution-data-server-3.58.3](https://maccalsa.github.io/blfs-docs/gnome/evolution-data-server.html): libshumate-1.5.3
+- [Evolution-3.58.3](https://maccalsa.github.io/blfs-docs/gnome/evolution.html): Evince-48.1
+- [File-Roller-44.6](https://maccalsa.github.io/blfs-docs/gnome/file-roller.html): Evolution-3.58.3
+- [Gcr-4.4.0.1](https://maccalsa.github.io/blfs-docs/gnome/gcr4.html): Gcr-3.41.2
+- [Gcr-3.41.2](https://maccalsa.github.io/blfs-docs/gnome/gcr.html): GNOME Libraries and Desktop
+- [geocode-glib-3.26.4](https://maccalsa.github.io/blfs-docs/gnome/geocode-glib.html): yelp-xsl-49.0
+- [gexiv2-0.14.6](https://maccalsa.github.io/blfs-docs/gnome/gexiv2.html): Gvfs-1.58.2
+- [Gjs-1.86.0](https://maccalsa.github.io/blfs-docs/gnome/gjs.html): geocode-glib-3.26.4
+- [gnome-autoar-0.4.5](https://maccalsa.github.io/blfs-docs/gnome/gnome-autoar.html): Gjs-1.86.0
+- [gnome-backgrounds-49.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-backgrounds.html): DConf-0.49.0 / DConf-Editor-49.0
+- [gnome-bluetooth-47.1](https://maccalsa.github.io/blfs-docs/gnome/gnome-bluetooth.html): Nautilus-49.3
+- [gnome-calculator-49.2](https://maccalsa.github.io/blfs-docs/gnome/gnome-calculator.html): File-Roller-44.6
+- [gnome-color-manager-3.36.2](https://maccalsa.github.io/blfs-docs/gnome/gnome-color-manager.html): gnome-calculator-49.2
+- [gnome-connections-49.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-connections.html): gnome-color-manager-3.36.2
+- [gnome-control-center-49.4](https://maccalsa.github.io/blfs-docs/gnome/gnome-control-center.html): Tecla-49.0
+- [gnome-desktop-44.5](https://maccalsa.github.io/blfs-docs/gnome/gnome-desktop.html): gnome-autoar-0.4.5
+- [gnome-disk-utility-46.1](https://maccalsa.github.io/blfs-docs/gnome/gnome-disk-utility.html): gnome-connections-49.0
+- [Part&nbsp;VIII.&nbsp;GNOME](https://maccalsa.github.io/blfs-docs/gnome/gnome.html): Building Plasma
+- [gnome-keyring-48.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-keyring.html): gnome-bluetooth-47.1
+- [gnome-logs-45.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-logs.html): gnome-disk-utility-46.1
+- [gnome-maps-49.4](https://maccalsa.github.io/blfs-docs/gnome/gnome-maps.html): gnome-logs-45.0
+- [gnome-menus-3.38.1](https://maccalsa.github.io/blfs-docs/gnome/gnome-menus.html): gnome-desktop-44.5
+- [gnome-nettool-42.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-nettool.html): gnome-maps-49.4
+- [gnome-online-accounts-3.56.4](https://maccalsa.github.io/blfs-docs/gnome/gnome-online-accounts.html): gnome-menus-3.38.1
+- [gnome-power-manager-43.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-power-manager.html): gnome-nettool-42.0
+- [gnome-screenshot-41.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-screenshot.html): gnome-power-manager-43.0
+- [gnome-session-49.2](https://maccalsa.github.io/blfs-docs/gnome/gnome-session.html): gnome-shell-extensions-49.0
+- [gnome-settings-daemon-49.1](https://maccalsa.github.io/blfs-docs/gnome/gnome-settings-daemon.html): gnome-keyring-48.0
+- [gnome-shell-extensions-49.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-shell-extensions.html): gnome-shell-49.4
+- [gnome-shell-49.4](https://maccalsa.github.io/blfs-docs/gnome/gnome-shell.html): Mutter-49.4
+- [gnome-system-monitor-49.1](https://maccalsa.github.io/blfs-docs/gnome/gnome-system-monitor.html): gnome-screenshot-41.0
+- [gnome-terminal-3.58.1](https://maccalsa.github.io/blfs-docs/gnome/gnome-terminal.html): gnome-system-monitor-49.1
+- [gnome-tweaks-49.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-tweaks.html): gnome-session-49.2
+- [gnome-user-docs-49.4](https://maccalsa.github.io/blfs-docs/gnome/gnome-user-docs.html): gnome-tweaks-49.0
+- [gnome-weather-48.0](https://maccalsa.github.io/blfs-docs/gnome/gnome-weather.html): gnome-terminal-3.58.1
+- [gsettings-desktop-schemas-49.1](https://maccalsa.github.io/blfs-docs/gnome/gsettings-desktop-schemas.html): Gcr-4.4.0.1
+- [GSound-1.0.3](https://maccalsa.github.io/blfs-docs/gnome/gsound.html): localsearch-3.10.2
+- [Gucharmap-17.0.1](https://maccalsa.github.io/blfs-docs/gnome/gucharmap.html): gnome-weather-48.0
+- [Gvfs-1.58.2](https://maccalsa.github.io/blfs-docs/gnome/gvfs.html): gnome-backgrounds-49.0
+- [Part&nbsp;VIII.&nbsp;GNOME](https://maccalsa.github.io/blfs-docs/gnome.html): Building Plasma
+- [gnome-icon-theme-extras-3.12.0](https://maccalsa.github.io/blfs-docs/gnome-icon-theme-extras.html): gnome-icon-theme-3.12.0
+- [gnome-icon-theme-3.12.0](https://maccalsa.github.io/blfs-docs/gnome-icon-theme.html): breeze-icons-6.23.0
+- [gnome-icon-theme-symbolic-3.12.0](https://maccalsa.github.io/blfs-docs/gnome-icon-theme-symbolic.html): gnome-icon-theme-extras-3.12.0
+- [gnome-keyring-48.0](https://maccalsa.github.io/blfs-docs/gnome-keyring.html): gnome-bluetooth-47.1
+- [libgee-0.20.8](https://maccalsa.github.io/blfs-docs/gnome/libgee.html): gnome-online-accounts-3.56.4
+- [libgtop-2.41.3](https://maccalsa.github.io/blfs-docs/gnome/libgtop.html): libgee-0.20.8
+- [libgweather-4.4.4](https://maccalsa.github.io/blfs-docs/gnome/libgweather.html): libgtop-2.41.3
+- [libpeas-1.36.0](https://maccalsa.github.io/blfs-docs/gnome/libpeas.html): libgweather-4.4.4
+- [librest-0.10.2](https://maccalsa.github.io/blfs-docs/gnome/librest.html): libsecret-0.21.7
+- [libsecret-0.21.7](https://maccalsa.github.io/blfs-docs/gnome/libsecret.html): gsettings-desktop-schemas-49.1
+- [libshumate-1.5.3](https://maccalsa.github.io/blfs-docs/gnome/libshumate.html): libpeas-1.36.0
+- [localsearch-3.10.2](https://maccalsa.github.io/blfs-docs/gnome/localsearch.html): tinysparql-3.10.1
+- [gnome-logs-45.0](https://maccalsa.github.io/blfs-docs/gnome-logs.html): gnome-disk-utility-46.1
+- [Loupe-49.2](https://maccalsa.github.io/blfs-docs/gnome/loupe.html): Gucharmap-17.0.1
+- [gnome-maps-49.4](https://maccalsa.github.io/blfs-docs/gnome-maps.html): gnome-logs-45.0
+- [gnome-menus-3.38.1](https://maccalsa.github.io/blfs-docs/gnome-menus.html): gnome-desktop-44.5
+- [Mutter-49.4](https://maccalsa.github.io/blfs-docs/gnome/mutter.html): gnome-control-center-49.4
+- [Nautilus-49.3](https://maccalsa.github.io/blfs-docs/gnome/nautilus.html): gexiv2-0.14.6
+- [gnome-nettool-42.0](https://maccalsa.github.io/blfs-docs/gnome-nettool.html): gnome-maps-49.4
+- [gnome-online-accounts-3.56.4](https://maccalsa.github.io/blfs-docs/gnome-online-accounts.html): gnome-menus-3.38.1
+- [gnome-power-manager-43.0](https://maccalsa.github.io/blfs-docs/gnome-power-manager.html): gnome-nettool-42.0
+- [gnome-screenshot-41.0](https://maccalsa.github.io/blfs-docs/gnome-screenshot.html): gnome-power-manager-43.0
+- [Seahorse-47.0.1](https://maccalsa.github.io/blfs-docs/gnome/seahorse.html): Loupe-49.2
+- [gnome-session-49.2](https://maccalsa.github.io/blfs-docs/gnome-session.html): gnome-shell-extensions-49.0
+- [gnome-settings-daemon-49.1](https://maccalsa.github.io/blfs-docs/gnome-settings-daemon.html): gnome-keyring-48.0
+- [gnome-shell-extensions-49.0](https://maccalsa.github.io/blfs-docs/gnome-shell-extensions.html): gnome-shell-49.4
+- [gnome-shell-49.4](https://maccalsa.github.io/blfs-docs/gnome-shell.html): Mutter-49.4
+- [Showtime-49.1](https://maccalsa.github.io/blfs-docs/gnome/showtime.html): Seahorse-47.0.1
+- [Snapshot-49.1](https://maccalsa.github.io/blfs-docs/gnome/snapshot.html): Showtime-49.1
+- [gnome-system-monitor-49.1](https://maccalsa.github.io/blfs-docs/gnome-system-monitor.html): gnome-screenshot-41.0
+- [Tecla-49.0](https://maccalsa.github.io/blfs-docs/gnome/tecla.html): gnome-settings-daemon-49.1
+- [gnome-terminal-3.58.1](https://maccalsa.github.io/blfs-docs/gnome-terminal.html): gnome-system-monitor-49.1
+- [gnome-themes-extra-3.28](https://maccalsa.github.io/blfs-docs/gnome-themes-extra.html): gnome-icon-theme-symbolic-3.12.0
+- [tinysparql-3.10.1](https://maccalsa.github.io/blfs-docs/gnome/tinysparql.html): evolution-data-server-3.58.3
+- [totem-pl-parser-3.26.6](https://maccalsa.github.io/blfs-docs/gnome/totem-pl-parser.html): librest-0.10.2
+- [gnome-tweaks-49.0](https://maccalsa.github.io/blfs-docs/gnome-tweaks.html): gnome-session-49.2
+- [gnome-user-docs-49.4](https://maccalsa.github.io/blfs-docs/gnome-user-docs.html): gnome-tweaks-49.0
+- [VTE-0.82.3](https://maccalsa.github.io/blfs-docs/gnome/vte.html): totem-pl-parser-3.26.6
+- [gnome-weather-48.0](https://maccalsa.github.io/blfs-docs/gnome-weather.html): gnome-terminal-3.58.1
+- [xdg-desktop-portal-gnome-49.0](https://maccalsa.github.io/blfs-docs/gnome/xdg-desktop-portal-gnome.html): GSound-1.0.3
+- [Yelp-49.0](https://maccalsa.github.io/blfs-docs/gnome/yelp.html): gnome-user-docs-49.4
+- [yelp-xsl-49.0](https://maccalsa.github.io/blfs-docs/gnome/yelp-xsl.html): VTE-0.82.3
+- [Gnumeric-1.12.60](https://maccalsa.github.io/blfs-docs/gnumeric.html): Office Programs
+- [GnuPG-2.5.17](https://maccalsa.github.io/blfs-docs/gnupg.html): Cyrus SASL-2.1.28
+- [GnuTLS-3.8.12](https://maccalsa.github.io/blfs-docs/gnutls.html): GnuPG-2.5.17
+- [GOffice-0.10.60](https://maccalsa.github.io/blfs-docs/goffice010.html): GLU-9.0.3
+- [Gparted-1.8.0](https://maccalsa.github.io/blfs-docs/gparted.html): Gimp-3.0.6
+- [gpgme-2.0.1](https://maccalsa.github.io/blfs-docs/gpgme.html): GnuTLS-3.8.12
+- [gpgmepp-2.0.0](https://maccalsa.github.io/blfs-docs/gpgmepp.html): gpgme-2.0.1
+- [GPM-1.20.7](https://maccalsa.github.io/blfs-docs/gpm.html): Fcron-3.4.0
+- [gptfdisk-1.0.10](https://maccalsa.github.io/blfs-docs/gptfdisk.html): ntfs-3g-2022.10.3
+- [Graphene-1.10.8](https://maccalsa.github.io/blfs-docs/graphene.html): GOffice-0.10.60
+- [Graphite2-1.3.14](https://maccalsa.github.io/blfs-docs/graphite2.html): glycin-2.0.8
+- [Chapter&nbsp;10.&nbsp;Graphics and Font Libraries](https://maccalsa.github.io/blfs-docs/graphlib.html): Xapian-1.4.30
+- [Graphviz-14.1.2](https://maccalsa.github.io/blfs-docs/graphviz.html): glslc from shaderc-2026.1
+- [Chapter&nbsp;40.&nbsp;Graphical Web Browsers](https://maccalsa.github.io/blfs-docs/graphweb.html): LibreOffice-26.2.1
+- [GRUB-2.14 for EFI](https://maccalsa.github.io/blfs-docs/grub-efi.html): efibootmgr-18
+- [Using GRUB to Set Up the Boot Process with UEFI](https://maccalsa.github.io/blfs-docs/grub-setup.html): GRUB-2.14 for EFI
+- [gsettings-desktop-schemas-49.1](https://maccalsa.github.io/blfs-docs/gsettings-desktop-schemas.html): Gcr-4.4.0.1
+- [ghostscript-10.06.0](https://maccalsa.github.io/blfs-docs/gs.html): cups-filters-2.0.1
+- [gsl-2.8](https://maccalsa.github.io/blfs-docs/gsl.html): gmmlib-22.8.2
+- [GSound-1.0.3](https://maccalsa.github.io/blfs-docs/gsound.html): localsearch-3.10.2
+- [gspell-1.14.2](https://maccalsa.github.io/blfs-docs/gspell.html): gsl-2.8
+- [gst-libav-1.28.1](https://maccalsa.github.io/blfs-docs/gst10-libav.html): gst-plugins-rs-1.28.1
+- [gst-plugins-bad-1.28.1](https://maccalsa.github.io/blfs-docs/gst10-plugins-bad.html): gst-plugins-good-1.28.1
+- [gst-plugins-base-1.28.1](https://maccalsa.github.io/blfs-docs/gst10-plugins-base.html): gstreamer-1.28.1
+- [gst-plugins-good-1.28.1](https://maccalsa.github.io/blfs-docs/gst10-plugins-good.html): gst-plugins-base-1.28.1
+- [gst-plugins-ugly-1.28.1](https://maccalsa.github.io/blfs-docs/gst10-plugins-ugly.html): gst-plugins-bad-1.28.1
+- [gst-plugins-rs-1.28.1](https://maccalsa.github.io/blfs-docs/gst-plugins-rs.html): gst-plugins-ugly-1.28.1
+- [gstreamer-1.28.1](https://maccalsa.github.io/blfs-docs/gstreamer10.html): gavl-1.4.0
+- [GTK-3.24.51](https://maccalsa.github.io/blfs-docs/gtk3.html): Graphene-1.10.8
+- [GTK-4.20.3](https://maccalsa.github.io/blfs-docs/gtk4.html): GTK-3.24.51
+- [GTK-Doc-1.35.1](https://maccalsa.github.io/blfs-docs/gtk-doc.html): Graphviz-14.1.2
+- [Gtkmm-3.24.10](https://maccalsa.github.io/blfs-docs/gtkmm3.html): GTK-4.20.3
+- [Gtkmm-4.20.0](https://maccalsa.github.io/blfs-docs/gtkmm4.html): Gtkmm-3.24.10
+- [gtksourceview4-4.8.4](https://maccalsa.github.io/blfs-docs/gtksourceview4.html): gtksourceview-3.24.11
+- [gtksourceview5-5.18.0](https://maccalsa.github.io/blfs-docs/gtksourceview5.html): gtksourceview4-4.8.4
+- [gtksourceview-3.24.11](https://maccalsa.github.io/blfs-docs/gtksourceview.html): gtk-vnc-1.5.0
+- [gtk-vnc-1.5.0](https://maccalsa.github.io/blfs-docs/gtk-vnc.html): Gtkmm-4.20.0
+- [Gucharmap-17.0.1](https://maccalsa.github.io/blfs-docs/gucharmap.html): gnome-weather-48.0
+- [Guile-3.0.11](https://maccalsa.github.io/blfs-docs/guile.html): Running a Git Server
+- [Gutenprint-5.3.5](https://maccalsa.github.io/blfs-docs/gutenprint.html): ghostscript-10.06.0
+- [Gvfs-1.58.2](https://maccalsa.github.io/blfs-docs/gvfs.html): gnome-backgrounds-49.0
+- [gwenview-25.12.2](https://maccalsa.github.io/blfs-docs/gwenview.html): libkdcraw-25.12.2
+- [harfBuzz-12.3.2](https://maccalsa.github.io/blfs-docs/harfbuzz.html): Graphite2-1.3.14
+- [Hdparm-9.65](https://maccalsa.github.io/blfs-docs/hdparm.html): Zip-3.0
+- [hicolor-icon-theme-0.18](https://maccalsa.github.io/blfs-docs/hicolor-icon-theme.html): gnome-themes-extra-3.28
+- [Highlight-4.18](https://maccalsa.github.io/blfs-docs/highlight.html): GTK-Doc-1.35.1
+- [highway-1.3.0](https://maccalsa.github.io/blfs-docs/highway.html): gspell-1.14.2
+- [hwdata-0.404](https://maccalsa.github.io/blfs-docs/hwdata.html): GPM-1.20.7
+- [ibus-1.5.33](https://maccalsa.github.io/blfs-docs/ibus.html): Highlight-4.18
+- [IceWM-4.0.0](https://maccalsa.github.io/blfs-docs/icewm.html): Fluxbox-1.3.7
+- [icon-naming-utils-0.8.90](https://maccalsa.github.io/blfs-docs/icon-naming-utils.html): hicolor-icon-theme-0.18
+- [Chapter&nbsp;28.&nbsp;Icons](https://maccalsa.github.io/blfs-docs/icons.html): openbox-3.6.1
+- [icu-78.2](https://maccalsa.github.io/blfs-docs/icu.html): highway-1.3.0
+- [id3lib-3.8.3](https://maccalsa.github.io/blfs-docs/id3lib.html): gst-libav-1.28.1
+- [ImageMagick-7.1.2-13](https://maccalsa.github.io/blfs-docs/imagemagick.html): ibus-1.5.33
+- [imlib2-1.12.6](https://maccalsa.github.io/blfs-docs/imlib2.html): gtksourceview5-5.18.0
+- [Chapter&nbsp;2.&nbsp;Important Information](https://maccalsa.github.io/blfs-docs/important.html): Contact Information
+- [Beyond Linux® From Scratch (systemd Edition)](https://maccalsa.github.io/blfs-docs/index.html): Copyright © 1999-2026 The BLFS Development Team
+- [inih-62](https://maccalsa.github.io/blfs-docs/inih.html): icu-78.2
+- [About initramfs](https://maccalsa.github.io/blfs-docs/initramfs.html): File Systems and Disk Management
+- [Inkscape-1.4.3](https://maccalsa.github.io/blfs-docs/inkscape.html): Gparted-1.8.0
+- [Chapter&nbsp;24.&nbsp;Graphical Environments](https://maccalsa.github.io/blfs-docs/installing.html): Graphical Components
+- [intel-media-driver-25.3.4](https://maccalsa.github.io/blfs-docs/intel-media-driver.html): id3lib-3.8.3
+- [intel-vaapi-driver-2.4.1](https://maccalsa.github.io/blfs-docs/intel-vaapi-driver.html): intel-media-driver-25.3.4
+- [Asking for Help and the FAQ](https://maccalsa.github.io/blfs-docs/introduction/askhelp.html): Editor Notes
+- [Going Beyond BLFS](https://maccalsa.github.io/blfs-docs/introduction/beyond.html): Locale Related Issues
+- [Change Log](https://maccalsa.github.io/blfs-docs/introduction/changelog.html): Getting the Source Packages
+- [Contact Information](https://maccalsa.github.io/blfs-docs/introduction/contactinfo.html): Credits
+- [Conventions Used in this Book](https://maccalsa.github.io/blfs-docs/introduction/conventions.html): Which Sections of the Book Do I Want?
+- [Credits](https://maccalsa.github.io/blfs-docs/introduction/credits.html): Asking for Help and the FAQ
+- [Chapter&nbsp;29.&nbsp;Introduction to KDE](https://maccalsa.github.io/blfs-docs/introduction.html): KDE
+- [Chapter&nbsp;2.&nbsp;Important Information](https://maccalsa.github.io/blfs-docs/introduction/important.html): Contact Information
+- [Part&nbsp;I.&nbsp;Introduction](https://maccalsa.github.io/blfs-docs/introduction/introduction.html): Organization
+- [About Libtool Archive (.la) files](https://maccalsa.github.io/blfs-docs/introduction/la-files.html): BLFS Systemd Units
+- [Libraries: Static or shared?](https://maccalsa.github.io/blfs-docs/introduction/libraries.html): About Libtool Archive (.la) files
+- [Locale Related Issues](https://maccalsa.github.io/blfs-docs/introduction/locale-issues.html): Libraries: Static or shared?
+- [Mailing Lists](https://maccalsa.github.io/blfs-docs/introduction/maillists.html): Change Log
+- [Mirror Sites](https://maccalsa.github.io/blfs-docs/introduction/mirrors.html): Book Version
+- [Notes on Building Software](https://maccalsa.github.io/blfs-docs/introduction/notes-on-building.html): Important Information
+- [Getting the Source Packages](https://maccalsa.github.io/blfs-docs/introduction/packages.html): Mirror Sites
+- [Optional Patches](https://maccalsa.github.io/blfs-docs/introduction/patches.html): The /usr Versus /usr/local Debate
+- [The /usr Versus /usr/local Debate](https://maccalsa.github.io/blfs-docs/introduction/position.html): Notes on Building Software
+- [BLFS Systemd Units](https://maccalsa.github.io/blfs-docs/introduction/systemd-units.html): Optional Patches
+- [Book Version](https://maccalsa.github.io/blfs-docs/introduction/version.html): Conventions Used in this Book
+- [Chapter&nbsp;1.&nbsp;Welcome to BLFS](https://maccalsa.github.io/blfs-docs/introduction/welcome.html): Introduction
+- [Which Sections of the Book Do I Want?](https://maccalsa.github.io/blfs-docs/introduction/which.html): Welcome to BLFS
+- [Editor Notes](https://maccalsa.github.io/blfs-docs/introduction/wiki.html): Mailing Lists
+- [iptables-1.8.12](https://maccalsa.github.io/blfs-docs/iptables.html): gpgmepp-2.0.0
+- [ISO Codes-4.20.1](https://maccalsa.github.io/blfs-docs/iso-codes.html): ImageMagick-7.1.2-13
+- [itstool-2.0.7](https://maccalsa.github.io/blfs-docs/itstool.html): docbook-xsl-ns-1.79.2
+- [iw-6.17](https://maccalsa.github.io/blfs-docs/iw.html): Configuring the Linux Kernel for Wireless
+- [Jansson-2.15.0](https://maccalsa.github.io/blfs-docs/jansson.html): inih-62
+- [jasper-4.2.8](https://maccalsa.github.io/blfs-docs/jasper.html): harfBuzz-12.3.2
+- [Java-21.0.10](https://maccalsa.github.io/blfs-docs/java.html): yasm-1.3.0
+- [jfsutils-1.1.15](https://maccalsa.github.io/blfs-docs/jfsutils.html): Fuse-3.18.1
+- [JOE-4.6](https://maccalsa.github.io/blfs-docs/joe.html): Gedit-48.1
+- [JSON-C-0.18](https://maccalsa.github.io/blfs-docs/json-c.html): Jansson-2.15.0
+- [JSON-GLib-1.10.8](https://maccalsa.github.io/blfs-docs/json-glib.html): JSON-C-0.18
+- [k3b-25.12.2](https://maccalsa.github.io/blfs-docs/k3b.html): libkcddb-25.12.2
+- [kate-25.12.2](https://maccalsa.github.io/blfs-docs/kate.html): JOE-4.6
+- [kColorPicker-0.3.1](https://maccalsa.github.io/blfs-docs/kcolorpicker.html): imlib2-1.12.6
+- [kddockwidgets-2.4.0](https://maccalsa.github.io/blfs-docs/kddockwidgets.html): dolphin-plugins-25.12.2
+- [Further KDE packages](https://maccalsa.github.io/blfs-docs/kde/add-pkgs.html): k3b-25.12.2
+- [ark-25.12.2](https://maccalsa.github.io/blfs-docs/kde/ark.html): KDE Frameworks 6 Based Applications
+- [dolphin-25.12.2](https://maccalsa.github.io/blfs-docs/kde/dolphin.html): ark-25.12.2
+- [dolphin-plugins-25.12.2](https://maccalsa.github.io/blfs-docs/kde/dolphin-plugins.html): dolphin-25.12.2
+- [Extra-CMake-Modules-6.23.0](https://maccalsa.github.io/blfs-docs/kde/extra-cmake-modules.html): KDE Preliminaries
+- [Building KDE Frameworks 6.23.0 (KF6)](https://maccalsa.github.io/blfs-docs/kde/frameworks6.html): KDE Frameworks 6 Pre-installation Configuration
+- [gwenview-25.12.2](https://maccalsa.github.io/blfs-docs/kde/gwenview.html): libkdcraw-25.12.2
+- [Part&nbsp;VII.&nbsp;KDE](https://maccalsa.github.io/blfs-docs/kde.html): oxygen-icons-6.1.0
+- [Chapter&nbsp;29.&nbsp;Introduction to KDE](https://maccalsa.github.io/blfs-docs/kde/introduction.html): KDE
+- [KDE Preliminaries](https://maccalsa.github.io/blfs-docs/kdeintro.html): Introduction to KDE
+- [k3b-25.12.2](https://maccalsa.github.io/blfs-docs/kde/k3b.html): libkcddb-25.12.2
+- [kddockwidgets-2.4.0](https://maccalsa.github.io/blfs-docs/kde/kddockwidgets.html): dolphin-plugins-25.12.2
+- [Part&nbsp;VII.&nbsp;KDE](https://maccalsa.github.io/blfs-docs/kde/kde.html): oxygen-icons-6.1.0
+- [KDE Preliminaries](https://maccalsa.github.io/blfs-docs/kde/kdeintro.html): Introduction to KDE
+- [kdenlive-25.12.2](https://maccalsa.github.io/blfs-docs/kde/kdenlive.html): kddockwidgets-2.4.0
+- [Chapter&nbsp;30.&nbsp;KDE Frameworks 6](https://maccalsa.github.io/blfs-docs/kde/kf6.html): plasma-wayland-protocols-1.20.0
+- [KDE Frameworks 6 Pre-installation Configuration](https://maccalsa.github.io/blfs-docs/kde/kf6-intro.html): KDE Frameworks 6
+- [Chapter&nbsp;31.&nbsp;KDE Frameworks 6 Based Applications](https://maccalsa.github.io/blfs-docs/kde/kf-apps.html): Building KDE Frameworks 6.23.0 (KF6)
+- [khelpcenter-25.12.2](https://maccalsa.github.io/blfs-docs/kde/khelpcenter.html): KMix-25.12.2
+- [kio-extras-25.12.2](https://maccalsa.github.io/blfs-docs/kde/kio-extras.html): plasma-activities-stats-6.6.1
+- [kirigami-addons-1.10.0](https://maccalsa.github.io/blfs-docs/kde/kirigami-addons.html): KDE Plasma
+- [KMix-25.12.2](https://maccalsa.github.io/blfs-docs/kde/kmix.html): kdenlive-25.12.2
+- [Konsole-25.12.2](https://maccalsa.github.io/blfs-docs/kde/konsole.html): khelpcenter-25.12.2
+- [konversation-25.12.2](https://maccalsa.github.io/blfs-docs/kde/konversation.html): Konsole-25.12.2
+- [kquickimageeditor-0.6.0](https://maccalsa.github.io/blfs-docs/kde/kquickimageeditor.html): qtkeychain-0.15.0
+- [libkcddb-25.12.2](https://maccalsa.github.io/blfs-docs/kde/libkcddb.html): gwenview-25.12.2
+- [libkdcraw-25.12.2](https://maccalsa.github.io/blfs-docs/kde/libkdcraw.html): okular-25.12.2
+- [libkexiv2-25.12.2](https://maccalsa.github.io/blfs-docs/kde/libkexiv2.html): konversation-25.12.2
+- [kdenlive-25.12.2](https://maccalsa.github.io/blfs-docs/kdenlive.html): kddockwidgets-2.4.0
+- [okular-25.12.2](https://maccalsa.github.io/blfs-docs/kde/okular.html): kio-extras-25.12.2
+- [Phonon-backend-vlc-0.12.0](https://maccalsa.github.io/blfs-docs/kde/phonon-backend-vlc.html): Phonon-4.12.0
+- [Phonon-4.12.0](https://maccalsa.github.io/blfs-docs/kde/phonon.html): Extra-CMake-Modules-6.23.0
+- [plasma-activities-6.6.1](https://maccalsa.github.io/blfs-docs/kde/plasma-activities.html): libkexiv2-25.12.2
+- [plasma-activities-stats-6.6.1](https://maccalsa.github.io/blfs-docs/kde/plasma-activities-stats.html): plasma-activities-6.6.1
+- [Building Plasma](https://maccalsa.github.io/blfs-docs/kde/plasma-all.html): kquickimageeditor-0.6.0
+- [Chapter&nbsp;32.&nbsp;KDE Plasma](https://maccalsa.github.io/blfs-docs/kde/plasma.html): Further KDE packages
+- [plasma-wayland-protocols-1.20.0](https://maccalsa.github.io/blfs-docs/kde/plasma-wayland-protocols.html): Polkit-Qt-0.200.0
+- [Polkit-Qt-0.200.0](https://maccalsa.github.io/blfs-docs/kde/polkit-qt.html): Phonon-backend-vlc-0.12.0
+- [pulseaudio-qt-1.7.0](https://maccalsa.github.io/blfs-docs/kde/pulseaudio-qt.html): kirigami-addons-1.10.0
+- [qtkeychain-0.15.0](https://maccalsa.github.io/blfs-docs/kde/qtkeychain.html): pulseaudio-qt-1.7.0
+- [kdsoap-2.2.0](https://maccalsa.github.io/blfs-docs/kdsoap.html): glib-networking-2.80.1
+- [kdsoap-ws-discovery-client-0.4.0](https://maccalsa.github.io/blfs-docs/kdsoap-ws-discovery-client.html): kdsoap-2.2.0
+- [Kea 3.0.2 DHCP Server](https://maccalsa.github.io/blfs-docs/kea.html): BIND-9.20.19
+- [keybinder-3.0-0.3.2](https://maccalsa.github.io/blfs-docs/keybinder-3.html): kImageAnnotator-0.7.2
+- [keyutils-1.6.3](https://maccalsa.github.io/blfs-docs/keyutils.html): JSON-GLib-1.10.8
+- [Chapter&nbsp;30.&nbsp;KDE Frameworks 6](https://maccalsa.github.io/blfs-docs/kf6.html): plasma-wayland-protocols-1.20.0
+- [KDE Frameworks 6 Pre-installation Configuration](https://maccalsa.github.io/blfs-docs/kf6-intro.html): KDE Frameworks 6
+- [Chapter&nbsp;31.&nbsp;KDE Frameworks 6 Based Applications](https://maccalsa.github.io/blfs-docs/kf-apps.html): Building KDE Frameworks 6.23.0 (KF6)
+- [khelpcenter-25.12.2](https://maccalsa.github.io/blfs-docs/khelpcenter.html): KMix-25.12.2
+- [kImageAnnotator-0.7.2](https://maccalsa.github.io/blfs-docs/kimageannotator.html): kColorPicker-0.3.1
+- [kio-extras-25.12.2](https://maccalsa.github.io/blfs-docs/kio-extras.html): plasma-activities-stats-6.6.1
+- [kirigami-addons-1.10.0](https://maccalsa.github.io/blfs-docs/kirigami-addons.html): KDE Plasma
+- [KMix-25.12.2](https://maccalsa.github.io/blfs-docs/kmix.html): kdenlive-25.12.2
+- [Konsole-25.12.2](https://maccalsa.github.io/blfs-docs/konsole.html): khelpcenter-25.12.2
+- [konversation-25.12.2](https://maccalsa.github.io/blfs-docs/konversation.html): Konsole-25.12.2
+- [kquickimageeditor-0.6.0](https://maccalsa.github.io/blfs-docs/kquickimageeditor.html): qtkeychain-0.15.0
+- [kwave-25.12.2](https://maccalsa.github.io/blfs-docs/kwave.html): CDParanoia-III-10.2
+- [About Libtool Archive (.la) files](https://maccalsa.github.io/blfs-docs/la-files.html): BLFS Systemd Units
+- [LAME-3.100](https://maccalsa.github.io/blfs-docs/lame.html): kwave-25.12.2
+- [Little CMS-2.18](https://maccalsa.github.io/blfs-docs/lcms2.html): jasper-4.2.8
+- [ldns-1.9.0](https://maccalsa.github.io/blfs-docs/ldns.html): kdsoap-ws-discovery-client-0.4.0
+- [Legal Notice](https://maccalsa.github.io/blfs-docs/legalnotice.html): Copyright © 1999-2026, The BLFS Development Team
+- [Liba52-0.8.0](https://maccalsa.github.io/blfs-docs/liba52.html): intel-vaapi-driver-2.4.1
+- [libadwaita-1.8.4](https://maccalsa.github.io/blfs-docs/libadwaita.html): keybinder-3.0-0.3.2
+- [libaio-0.3.113](https://maccalsa.github.io/blfs-docs/libaio.html): keyutils-1.6.3
+- [Libao-1.2.0](https://maccalsa.github.io/blfs-docs/libao.html): Liba52-0.8.0
+- [libaom-3.13.1](https://maccalsa.github.io/blfs-docs/libaom.html): Libao-1.2.0
+- [libarchive-3.8.5](https://maccalsa.github.io/blfs-docs/libarchive.html): libaio-0.3.113
+- [libass-0.17.4](https://maccalsa.github.io/blfs-docs/libass.html): libaom-3.13.1
+- [libassuan-3.0.2](https://maccalsa.github.io/blfs-docs/libassuan.html): libarchive-3.8.5
+- [libatasmart-0.19](https://maccalsa.github.io/blfs-docs/libatasmart.html): libassuan-3.0.2
+- [libatomic_ops-7.10.0](https://maccalsa.github.io/blfs-docs/libatomic_ops.html): libatasmart-0.19
+- [libavif-1.3.0](https://maccalsa.github.io/blfs-docs/libavif.html): Little CMS-2.18
+- [libblockdev-3.4.0](https://maccalsa.github.io/blfs-docs/libblockdev.html): libatomic_ops-7.10.0
+- [libburn-1.5.6](https://maccalsa.github.io/blfs-docs/libburn.html): dvd+rw-tools-7.1
+- [libbytesize-2.12](https://maccalsa.github.io/blfs-docs/libbytesize.html): libblockdev-3.4.0
+- [libcanberra-0.30](https://maccalsa.github.io/blfs-docs/libcanberra.html): libass-0.17.4
+- [libcap-2.77 with PAM](https://maccalsa.github.io/blfs-docs/libcap.html): Setting Up a Network Firewall
+- [libcddb-1.3.2](https://maccalsa.github.io/blfs-docs/libcddb.html): libcanberra-0.30
+- [libcdio-2.1.0](https://maccalsa.github.io/blfs-docs/libcdio.html): libcddb-1.3.2
+- [libclc-21.1.8](https://maccalsa.github.io/blfs-docs/libclc.html): libbytesize-2.12
+- [libcloudproviders-0.3.6](https://maccalsa.github.io/blfs-docs/libcloudproviders.html): libclc-21.1.8
+- [libcupsfilters-2.1.1](https://maccalsa.github.io/blfs-docs/libcupsfilters.html): Gutenprint-5.3.5
+- [libdaemon-0.14](https://maccalsa.github.io/blfs-docs/libdaemon.html): libcloudproviders-0.3.6
+- [libdbusmenu-lxqt-0.3.0](https://maccalsa.github.io/blfs-docs/libdbusmenu-lxqt.html): lxqt-build-tools-2.3.0
+- [libde265-1.0.16](https://maccalsa.github.io/blfs-docs/libde265.html): libcdio-2.1.0
+- [libdisplay-info-0.3.0](https://maccalsa.github.io/blfs-docs/libdisplay-info.html): libdaemon-0.14
+- [Chapter&nbsp;42.&nbsp;Multimedia Libraries and Drivers](https://maccalsa.github.io/blfs-docs/libdriv.html): Multimedia
+- [Libdrm-2.4.131](https://maccalsa.github.io/blfs-docs/libdrm.html): libhandy-1.8.3
+- [libdvdcss-1.5.0](https://maccalsa.github.io/blfs-docs/libdvdcss.html): libde265-1.0.16
+- [libdvdnav-7.0.0](https://maccalsa.github.io/blfs-docs/libdvdnav.html): libdvdread-7.0.1
+- [libdvdread-7.0.1](https://maccalsa.github.io/blfs-docs/libdvdread.html): libdvdcss-1.5.0
+- [Libdv-1.0.0](https://maccalsa.github.io/blfs-docs/libdv.html): libdvdnav-7.0.0
+- [libei-1.5.0](https://maccalsa.github.io/blfs-docs/libei.html): libadwaita-1.8.4
+- [libepoxy-1.5.10](https://maccalsa.github.io/blfs-docs/libepoxy.html): Libdrm-2.4.131
+- [libevent-2.1.12](https://maccalsa.github.io/blfs-docs/libevent.html): ldns-1.9.0
+- [libexif-0.6.25](https://maccalsa.github.io/blfs-docs/libexif.html): libavif-1.3.0
+- [libfm-extra-1.3.2](https://maccalsa.github.io/blfs-docs/libfm-extra.html): qtxdg-tools-4.3.0
+- [libfm-qt-2.3.1](https://maccalsa.github.io/blfs-docs/libfm-qt.html): menu-cache-1.1.1
+- [libfyaml-0.9.4](https://maccalsa.github.io/blfs-docs/libfyaml.html): libyaml-0.2.5
+- [libgcrypt-1.12.0](https://maccalsa.github.io/blfs-docs/libgcrypt.html): libdisplay-info-0.3.0
+- [libgee-0.20.8](https://maccalsa.github.io/blfs-docs/libgee.html): gnome-online-accounts-3.56.4
+- [libgpg-error-1.59](https://maccalsa.github.io/blfs-docs/libgpg-error.html): libgcrypt-1.12.0
+- [libgsf-1.14.55](https://maccalsa.github.io/blfs-docs/libgsf.html): libgpg-error-1.59
+- [libgtop-2.41.3](https://maccalsa.github.io/blfs-docs/libgtop.html): libgee-0.20.8
+- [libgudev-238](https://maccalsa.github.io/blfs-docs/libgudev.html): libgsf-1.14.55
+- [libgusb-0.4.9](https://maccalsa.github.io/blfs-docs/libgusb.html): libgudev-238
+- [libgweather-4.4.4](https://maccalsa.github.io/blfs-docs/libgweather.html): libgtop-2.41.3
+- [libgxps-0.3.2](https://maccalsa.github.io/blfs-docs/libgxps.html): libexif-0.6.25
+- [libhandy-1.8.3](https://maccalsa.github.io/blfs-docs/libhandy1.html): libei-1.5.0
+- [libheif-1.21.2](https://maccalsa.github.io/blfs-docs/libheif.html): libgxps-0.3.2
+- [Chapter&nbsp;25.&nbsp;Graphical Environment Libraries](https://maccalsa.github.io/blfs-docs/lib.html): Xorg Legacy
+- [libical-3.0.20](https://maccalsa.github.io/blfs-docs/libical.html): libgusb-0.4.9
+- [libidn2-2.3.8](https://maccalsa.github.io/blfs-docs/libidn2.html): libidn-1.43
+- [libidn-1.43](https://maccalsa.github.io/blfs-docs/libidn.html): libical-3.0.20
+- [libisoburn-1.5.6](https://maccalsa.github.io/blfs-docs/libisoburn.html): libburn-1.5.6
+- [libisofs-1.5.6](https://maccalsa.github.io/blfs-docs/libisofs.html): libisoburn-1.5.6
+- [libjpeg-turbo-3.1.3](https://maccalsa.github.io/blfs-docs/libjpeg.html): libheif-1.21.2
+- [libjxl-0.11.2](https://maccalsa.github.io/blfs-docs/libjxl.html): libjpeg-turbo-3.1.3
+- [libkcddb-25.12.2](https://maccalsa.github.io/blfs-docs/libkcddb.html): gwenview-25.12.2
+- [libkdcraw-25.12.2](https://maccalsa.github.io/blfs-docs/libkdcraw.html): okular-25.12.2
+- [libkexiv2-25.12.2](https://maccalsa.github.io/blfs-docs/libkexiv2.html): konversation-25.12.2
+- [libksba-1.6.7](https://maccalsa.github.io/blfs-docs/libksba.html): libidn2-2.3.8
+- [liblinear-250](https://maccalsa.github.io/blfs-docs/liblinear.html): libksba-1.6.7
+- [liblxqt-2.3.0](https://maccalsa.github.io/blfs-docs/liblxqt.html): lxqt-menu-data-2.3.0
+- [libmad-0.15.1b](https://maccalsa.github.io/blfs-docs/libmad.html): Libdv-1.0.0
+- [libmbim-1.34.0](https://maccalsa.github.io/blfs-docs/libmbim.html): liblinear-250
+- [libmng-2.0.3](https://maccalsa.github.io/blfs-docs/libmng.html): libjxl-0.11.2
+- [libmnl-1.0.5](https://maccalsa.github.io/blfs-docs/libmnl.html): libevent-2.1.12
+- [libmpeg2-0.5.1](https://maccalsa.github.io/blfs-docs/libmpeg2.html): libmad-0.15.1b
+- [libmusicbrainz-5.1.0](https://maccalsa.github.io/blfs-docs/libmusicbrainz5.html): libmpeg2-0.5.1
+- [libmypaint-1.6.1](https://maccalsa.github.io/blfs-docs/libmypaint.html): libmng-2.0.3
+- [libndp-1.9](https://maccalsa.github.io/blfs-docs/libndp.html): libmnl-1.0.5
+- [libnl-3.12.0](https://maccalsa.github.io/blfs-docs/libnl.html): libndp-1.9
+- [libnma-1.10.6](https://maccalsa.github.io/blfs-docs/libnma.html): libnl-3.12.0
+- [libnotify-0.8.8](https://maccalsa.github.io/blfs-docs/libnotify.html): libepoxy-1.5.10
+- [libnsl-2.0.1](https://maccalsa.github.io/blfs-docs/libnsl.html): libnma-1.10.6
+- [libnvme-1.16.1](https://maccalsa.github.io/blfs-docs/libnvme.html): libmbim-1.34.0
+- [liboauth-1.0.3](https://maccalsa.github.io/blfs-docs/liboauth.html): Linux-PAM-1.7.2
+- [libogg-1.3.6](https://maccalsa.github.io/blfs-docs/libogg.html): libmusicbrainz-5.1.0
+- [libpaper-2.2.7](https://maccalsa.github.io/blfs-docs/libpaper.html): libnvme-1.16.1
+- [libpcap-1.10.6](https://maccalsa.github.io/blfs-docs/libpcap.html): libnsl-2.0.1
+- [libpeas-1.36.0](https://maccalsa.github.io/blfs-docs/libpeas.html): libgweather-4.4.4
+- [libplacebo-7.360.0](https://maccalsa.github.io/blfs-docs/libplacebo.html): libogg-1.3.6
+- [libpng-1.6.55](https://maccalsa.github.io/blfs-docs/libpng.html): libmypaint-1.6.1
+- [libportal-0.9.1](https://maccalsa.github.io/blfs-docs/libportal.html): libpaper-2.2.7
+- [libppd-2.1.1](https://maccalsa.github.io/blfs-docs/libppd.html): libcupsfilters-2.1.1
+- [libproxy-0.5.12](https://maccalsa.github.io/blfs-docs/libproxy.html): libportal-0.9.1
+- [libpsl-0.21.5](https://maccalsa.github.io/blfs-docs/libpsl.html): libpcap-1.10.6
+- [libptytty-2.0](https://maccalsa.github.io/blfs-docs/libptytty.html): libproxy-0.5.12
+- [libpwquality-1.4.5](https://maccalsa.github.io/blfs-docs/libpwquality.html): liboauth-1.0.3
+- [libqalculate-5.9.0](https://maccalsa.github.io/blfs-docs/libqalculate.html): libptytty-2.0
+- [libqmi-1.38.0](https://maccalsa.github.io/blfs-docs/libqmi.html): libqalculate-5.9.0
+- [libqrencode-4.1.1](https://maccalsa.github.io/blfs-docs/libqrencode.html): libpng-1.6.55
+- [libqtxdg-4.3.0](https://maccalsa.github.io/blfs-docs/libqtxdg.html): libdbusmenu-lxqt-0.3.0
+- [Libraries: Static or shared?](https://maccalsa.github.io/blfs-docs/libraries.html): About Libtool Archive (.la) files
+- [libraw-0.22.0](https://maccalsa.github.io/blfs-docs/libraw.html): libqrencode-4.1.1
+- [LibreOffice-26.2.1](https://maccalsa.github.io/blfs-docs/libreoffice.html): Gnumeric-1.12.60
+- [librest-0.10.2](https://maccalsa.github.io/blfs-docs/librest.html): libsecret-0.21.7
+- [librsvg-2.61.4](https://maccalsa.github.io/blfs-docs/librsvg.html): libraw-0.22.0
+- [libsamplerate-0.2.2](https://maccalsa.github.io/blfs-docs/libsamplerate.html): libplacebo-7.360.0
+- [libseccomp-2.6.0](https://maccalsa.github.io/blfs-docs/libseccomp.html): libqmi-1.38.0
+- [libsecret-0.21.7](https://maccalsa.github.io/blfs-docs/libsecret.html): gsettings-desktop-schemas-49.1
+- [libshumate-1.5.3](https://maccalsa.github.io/blfs-docs/libshumate.html): libpeas-1.36.0
+- [libsigc++-3.6.0](https://maccalsa.github.io/blfs-docs/libsigc3.html): libsigc++-2.12.1
+- [libsigc++-2.12.1](https://maccalsa.github.io/blfs-docs/libsigc.html): libseccomp-2.6.0
+- [libsigsegv-2.15](https://maccalsa.github.io/blfs-docs/libsigsegv.html): libsigc++-3.6.0
+- [libslirp-4.9.1](https://maccalsa.github.io/blfs-docs/libslirp.html): libpsl-0.21.5
+- [libsndfile-1.2.2](https://maccalsa.github.io/blfs-docs/libsndfile.html): libsamplerate-0.2.2
+- [libsoup-3.6.6](https://maccalsa.github.io/blfs-docs/libsoup3.html): libslirp-4.9.1
+- [Libspiro-20220722](https://maccalsa.github.io/blfs-docs/libspiro.html): librsvg-2.61.4
+- [libssh2-1.11.1](https://maccalsa.github.io/blfs-docs/libssh2.html): libsigsegv-2.15
+- [libstatgrab-0.92.1](https://maccalsa.github.io/blfs-docs/libstatgrab.html): libssh2-1.11.1
+- [libsysstat-1.1.0](https://maccalsa.github.io/blfs-docs/libsysstat.html): liblxqt-2.3.0
+- [libtasn1-4.21.0](https://maccalsa.github.io/blfs-docs/libtasn1.html): libstatgrab-0.92.1
+- [libtiff-4.7.1](https://maccalsa.github.io/blfs-docs/libtiff.html): Libspiro-20220722
+- [libtirpc-1.3.7](https://maccalsa.github.io/blfs-docs/libtirpc.html): libsoup-3.6.6
+- [libunistring-1.4.1](https://maccalsa.github.io/blfs-docs/libunistring.html): libtasn1-4.21.0
+- [libunwind-1.8.3](https://maccalsa.github.io/blfs-docs/libunwind.html): libunistring-1.4.1
+- [liburcu-0.15.6](https://maccalsa.github.io/blfs-docs/liburcu.html): libunwind-1.8.3
+- [libusb-1.0.29](https://maccalsa.github.io/blfs-docs/libusb.html): liburcu-0.15.6
+- [libuv-1.52.0](https://maccalsa.github.io/blfs-docs/libuv.html): libusb-1.0.29
+- [libva-2.23.0](https://maccalsa.github.io/blfs-docs/libva.html): libsndfile-1.2.2
+- [libvorbis-1.3.7](https://maccalsa.github.io/blfs-docs/libvorbis.html): libva-2.23.0
+- [libvpx-1.16.0](https://maccalsa.github.io/blfs-docs/libvpx.html): libvorbis-1.3.7
+- [libwacom-2.18.0](https://maccalsa.github.io/blfs-docs/libwacom.html): libxslt-1.1.45
+- [libwebp-1.6.0](https://maccalsa.github.io/blfs-docs/libwebp.html): libtiff-4.7.1
+- [libwnck-43.3](https://maccalsa.github.io/blfs-docs/libwnck.html): Garcon-4.20.0
+- [libXau-1.0.12](https://maccalsa.github.io/blfs-docs/libXau.html): xorgproto-2025.1
+- [libxcb-1.17.0](https://maccalsa.github.io/blfs-docs/libxcb.html): xcb-proto-1.17.0
+- [libxcvt-0.1.3](https://maccalsa.github.io/blfs-docs/libxcvt.html): Xorg Libraries
+- [libXdmcp-1.1.5](https://maccalsa.github.io/blfs-docs/libXdmcp.html): libXau-1.0.12
+- [libxfce4ui-4.20.2](https://maccalsa.github.io/blfs-docs/libxfce4ui.html): Xfconf-4.20.0
+- [libxfce4util-4.20.1](https://maccalsa.github.io/blfs-docs/libxfce4util.html): Xfce Desktop
+- [libxfce4windowing-4.20.5](https://maccalsa.github.io/blfs-docs/libxfce4windowing.html): xfce4-dev-tools-4.20.0
+- [libxkbcommon-1.13.1](https://maccalsa.github.io/blfs-docs/libxkbcommon.html): libuv-1.52.0
+- [libxklavier-5.4](https://maccalsa.github.io/blfs-docs/libxklavier.html): libnotify-0.8.8
+- [libxml2-2.15.1](https://maccalsa.github.io/blfs-docs/libxml2.html): libxkbcommon-1.13.1
+- [libxmlb-0.3.25](https://maccalsa.github.io/blfs-docs/libxmlb.html): libxml2-2.15.1
+- [libxslt-1.1.45](https://maccalsa.github.io/blfs-docs/libxslt.html): libxmlb-0.3.25
+- [libyaml-0.2.5](https://maccalsa.github.io/blfs-docs/libyaml.html): libwacom-2.18.0
+- [lightdm-1.32.0](https://maccalsa.github.io/blfs-docs/lightdm.html): GDM-49.2
+- [Links-2.30](https://maccalsa.github.io/blfs-docs/links.html): Text Web Browsers
+- [Linux-PAM-1.7.2](https://maccalsa.github.io/blfs-docs/linux-pam.html): libcap-2.77 with PAM
+- [LLVM-21.1.8](https://maccalsa.github.io/blfs-docs/llvm.html): Guile-3.0.11
+- [lmdb-0.9.35](https://maccalsa.github.io/blfs-docs/lmdb.html): Important Notes About Upgrading Database Server Software
+- [lm-sensors-3-6-2](https://maccalsa.github.io/blfs-docs/lm-sensors.html): Hdparm-9.65
+- [Locale Related Issues](https://maccalsa.github.io/blfs-docs/locale-issues.html): Libraries: Static or shared?
+- [localsearch-3.10.2](https://maccalsa.github.io/blfs-docs/localsearch.html): tinysparql-3.10.1
+- [log4cplus-2.1.2](https://maccalsa.github.io/blfs-docs/log4cplus.html): libfyaml-0.9.4
+- [Customizing your Logon with /etc/issue](https://maccalsa.github.io/blfs-docs/logon.html): The /etc/vimrc and ~/.vimrc Files
+- [Logrotate-3.22.0](https://maccalsa.github.io/blfs-docs/logrotate.html): LSB-Tools-0.12
+- [Index](https://maccalsa.github.io/blfs-docs/longindex.html): Glossary
+- [Loupe-49.2](https://maccalsa.github.io/blfs-docs/loupe.html): Gucharmap-17.0.1
+- [LSB-Tools-0.12](https://maccalsa.github.io/blfs-docs/lsb-tools.html): hwdata-0.404
+- [lsof-4.99.5](https://maccalsa.github.io/blfs-docs/lsof.html): ISO Codes-4.20.1
+- [Lua-5.4.8](https://maccalsa.github.io/blfs-docs/lua.html): LLVM-21.1.8
+- [luajit-20260213](https://maccalsa.github.io/blfs-docs/luajit.html): Lua-5.4.8
+- [luit-20250912](https://maccalsa.github.io/blfs-docs/luit.html): Xorg Applications
+- [LVM2-2.03.38](https://maccalsa.github.io/blfs-docs/lvm2.html): jfsutils-1.1.15
+- [lxde-icon-theme-0.5.1](https://maccalsa.github.io/blfs-docs/lxde-icon-theme.html): icon-naming-utils-0.8.90
+- [lximage-qt-2.3.0](https://maccalsa.github.io/blfs-docs/lximage-qt.html): LXQt Applications
+- [lxqt-about-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-about.html): lxqt-admin-2.3.0
+- [lxqt-admin-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-admin.html): lxqt-themes-2.3.0
+- [Chapter&nbsp;38.&nbsp;LXQt Applications](https://maccalsa.github.io/blfs-docs/lxqt-apps.html): LXQt Desktop Final Instructions
+- [lxqt-archiver-1.3.0](https://maccalsa.github.io/blfs-docs/lxqt-archiver.html): lximage-qt-2.3.0
+- [lxqt-build-tools-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-build-tools.html): muparser-2.3.5
+- [lxqt-config-2.3.1](https://maccalsa.github.io/blfs-docs/lxqt-config.html): lxqt-about-2.3.0
+- [Chapter&nbsp;37.&nbsp;LXQt Desktop](https://maccalsa.github.io/blfs-docs/lxqt-desktop.html): LXQt
+- [lxqt-globalkeys-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-globalkeys.html): libfm-qt-2.3.1
+- [Part&nbsp;X.&nbsp;LXQt](https://maccalsa.github.io/blfs-docs/lxqt.html): xfce4-pulseaudio-plugin-0.5.1
+- [kconfig-6.23.0 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt-kconfig.html): kwindowsystem-6.23.0 for lxqt
+- [kidletime-6.23.0 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt-kidletime.html): solid-6.23.0 for lxqt
+- [kwayland-6.6.1 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt-kwayland.html): kidletime-6.23.0 for lxqt
+- [kwindowsystem-6.23.0 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt-kwindowsystem.html): LXQt Desktop Pre-Install Instructions
+- [layer-shell-qt-6.6.1 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt-layer-shell-qt.html): libkscreen-6.6.1 for lxqt
+- [libdbusmenu-lxqt-0.3.0](https://maccalsa.github.io/blfs-docs/lxqt/libdbusmenu-lxqt.html): lxqt-build-tools-2.3.0
+- [libfm-extra-1.3.2](https://maccalsa.github.io/blfs-docs/lxqt/libfm-extra.html): qtxdg-tools-4.3.0
+- [libfm-qt-2.3.1](https://maccalsa.github.io/blfs-docs/lxqt/libfm-qt.html): menu-cache-1.1.1
+- [libkscreen-6.6.1 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt-libkscreen.html): kwayland-6.6.1 for lxqt
+- [liblxqt-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/liblxqt.html): lxqt-menu-data-2.3.0
+- [libqtxdg-4.3.0](https://maccalsa.github.io/blfs-docs/lxqt/libqtxdg.html): libdbusmenu-lxqt-0.3.0
+- [libsysstat-1.1.0](https://maccalsa.github.io/blfs-docs/lxqt/libsysstat.html): liblxqt-2.3.0
+- [lximage-qt-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lximage-qt.html): LXQt Applications
+- [lxqt-about-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-about.html): lxqt-admin-2.3.0
+- [lxqt-admin-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-admin.html): lxqt-themes-2.3.0
+- [Chapter&nbsp;38.&nbsp;LXQt Applications](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-apps.html): LXQt Desktop Final Instructions
+- [lxqt-archiver-1.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-archiver.html): lximage-qt-2.3.0
+- [lxqt-build-tools-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-build-tools.html): muparser-2.3.5
+- [lxqt-config-2.3.1](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-config.html): lxqt-about-2.3.0
+- [Chapter&nbsp;37.&nbsp;LXQt Desktop](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-desktop.html): LXQt
+- [lxqt-globalkeys-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-globalkeys.html): libfm-qt-2.3.1
+- [Part&nbsp;X.&nbsp;LXQt](https://maccalsa.github.io/blfs-docs/lxqt/lxqt.html): xfce4-pulseaudio-plugin-0.5.1
+- [kconfig-6.23.0 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-kconfig.html): kwindowsystem-6.23.0 for lxqt
+- [kidletime-6.23.0 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-kidletime.html): solid-6.23.0 for lxqt
+- [kwayland-6.6.1 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-kwayland.html): kidletime-6.23.0 for lxqt
+- [kwindowsystem-6.23.0 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-kwindowsystem.html): LXQt Desktop Pre-Install Instructions
+- [layer-shell-qt-6.6.1 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-layer-shell-qt.html): libkscreen-6.6.1 for lxqt
+- [libkscreen-6.6.1 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-libkscreen.html): kwayland-6.6.1 for lxqt
+- [lxqt-menu-data-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-menu-data.html): libqtxdg-4.3.0
+- [lxqt-notificationd-2.3.1](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-notificationd.html): lxqt-archiver-1.3.0
+- [lxqt-openssh-askpass-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-openssh-askpass.html): lxqt-sudo-2.3.0
+- [lxqt-panel-2.3.2](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-panel.html): lxqt-qtplugin-2.3.0
+- [lxqt-policykit-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-policykit.html): lxqt-config-2.3.1
+- [lxqt-powermanagement-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-powermanagement.html): pcmanfm-qt-2.3.0
+- [lxqt-qtplugin-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-qtplugin.html): lxqt-globalkeys-2.3.0
+- [lxqt-runner-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-runner.html): lxqt-powermanagement-2.3.0
+- [lxqt-session-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-session.html): lxqt-openssh-askpass-2.3.0
+- [solid-6.23.0 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-solid.html): kconfig-6.23.0 for lxqt
+- [lxqt-sudo-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-sudo.html): lxqt-policykit-2.3.0
+- [lxqt-themes-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-themes.html): lxqt-runner-2.3.0
+- [lxqt-wayland-session-0.3.1](https://maccalsa.github.io/blfs-docs/lxqt/lxqt-wayland-session.html): lxqt-session-2.3.0
+- [menu-cache-1.1.1](https://maccalsa.github.io/blfs-docs/lxqt/menu-cache.html): libfm-extra-1.3.2
+- [lxqt-menu-data-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-menu-data.html): libqtxdg-4.3.0
+- [muparser-2.3.5](https://maccalsa.github.io/blfs-docs/lxqt/muparser.html): layer-shell-qt-6.6.1 for lxqt
+- [lxqt-notificationd-2.3.1](https://maccalsa.github.io/blfs-docs/lxqt-notificationd.html): lxqt-archiver-1.3.0
+- [obconf-qt-0.16.5](https://maccalsa.github.io/blfs-docs/lxqt/obconf-qt.html): xdg-desktop-portal-lxqt-1.3.0
+- [lxqt-openssh-askpass-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-openssh-askpass.html): lxqt-sudo-2.3.0
+- [lxqt-panel-2.3.2](https://maccalsa.github.io/blfs-docs/lxqt-panel.html): lxqt-qtplugin-2.3.0
+- [pavucontrol-qt-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/pavucontrol-qt.html): lxqt-notificationd-2.3.1
+- [pcmanfm-qt-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/pcmanfm-qt.html): lxqt-panel-2.3.2
+- [lxqt-policykit-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-policykit.html): lxqt-config-2.3.1
+- [LXQt Desktop Final Instructions](https://maccalsa.github.io/blfs-docs/lxqt/post-install.html): obconf-qt-0.16.5
+- [lxqt-powermanagement-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-powermanagement.html): pcmanfm-qt-2.3.0
+- [LXQt Desktop Pre-Install Instructions](https://maccalsa.github.io/blfs-docs/lxqt/pre-install.html): LXQt Desktop
+- [qps-2.12.0](https://maccalsa.github.io/blfs-docs/lxqt/qps.html): pavucontrol-qt-2.3.0
+- [qterminal-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/qterminal.html): qtermwidget-2.3.0
+- [qtermwidget-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt/qtermwidget.html): qps-2.12.0
+- [lxqt-qtplugin-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-qtplugin.html): lxqt-globalkeys-2.3.0
+- [qtxdg-tools-4.3.0](https://maccalsa.github.io/blfs-docs/lxqt/qtxdg-tools.html): libsysstat-1.1.0
+- [lxqt-runner-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-runner.html): lxqt-powermanagement-2.3.0
+- [screengrab-3.1.0](https://maccalsa.github.io/blfs-docs/lxqt/screengrab.html): qterminal-2.3.0
+- [lxqt-session-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-session.html): lxqt-openssh-askpass-2.3.0
+- [solid-6.23.0 for lxqt](https://maccalsa.github.io/blfs-docs/lxqt-solid.html): kconfig-6.23.0 for lxqt
+- [lxqt-sudo-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-sudo.html): lxqt-policykit-2.3.0
+- [lxqt-themes-2.3.0](https://maccalsa.github.io/blfs-docs/lxqt-themes.html): lxqt-runner-2.3.0
+- [lxqt-wayland-session-0.3.1](https://maccalsa.github.io/blfs-docs/lxqt-wayland-session.html): lxqt-session-2.3.0
+- [xdg-desktop-portal-lxqt-1.3.0](https://maccalsa.github.io/blfs-docs/lxqt/xdg-desktop-portal-lxqt.html): lxqt-wayland-session-0.3.1
+- [Lynx-2.9.2](https://maccalsa.github.io/blfs-docs/lynx.html): Links-2.30
+- [LZO-2.10](https://maccalsa.github.io/blfs-docs/lzo.html): log4cplus-2.1.2
+- [Chapter&nbsp;21.&nbsp;Mail Server Software](https://maccalsa.github.io/blfs-docs/mail.html): ProFTPD-1.3.9
+- [Mailing Lists](https://maccalsa.github.io/blfs-docs/maillists.html): Change Log
+- [Chapter&nbsp;19.&nbsp;Mail/News Clients](https://maccalsa.github.io/blfs-docs/mailnews.html): Lynx-2.9.2
+- [mailx-12.5](https://maccalsa.github.io/blfs-docs/mailx.html): Fetchmail-6.6.2
+- [Chapter&nbsp;20.&nbsp;Major Servers](https://maccalsa.github.io/blfs-docs/majorservers.html): Servers
+- [make-ca-1.16.1](https://maccalsa.github.io/blfs-docs/make-ca.html): Vulnerabilities
+- [MariaDB-11.8.6](https://maccalsa.github.io/blfs-docs/mariadb.html): lmdb-0.9.35
+- [MC-4.8.33](https://maccalsa.github.io/blfs-docs/mc.html): Logrotate-3.22.0
+- [mdadm-4.4](https://maccalsa.github.io/blfs-docs/mdadm.html): About RAID
+- [menu-cache-1.1.1](https://maccalsa.github.io/blfs-docs/menu-cache.html): libfm-extra-1.3.2
+- [Mercurial-7.2](https://maccalsa.github.io/blfs-docs/mercurial.html): luajit-20260213
+- [Mesa-25.3.5](https://maccalsa.github.io/blfs-docs/mesa.html): XCB Utilities
+- [Mirror Sites](https://maccalsa.github.io/blfs-docs/mirrors.html): Book Version
+- [Appendix&nbsp;B.&nbsp;The MIT License](https://maccalsa.github.io/blfs-docs/mit.html): Creative Commons License
+- [MIT Kerberos V5-1.22.2](https://maccalsa.github.io/blfs-docs/mitkrb.html): libpwquality-1.4.5
+- [MLT-7.36.1](https://maccalsa.github.io/blfs-docs/mlt.html): libvpx-1.16.0
+- [ModemManager-1.24.2](https://maccalsa.github.io/blfs-docs/ModemManager.html): MC-4.8.33
+- [mousepad-0.6.5](https://maccalsa.github.io/blfs-docs/mousepad.html): kate-25.12.2
+- [mpg123-1.33.4](https://maccalsa.github.io/blfs-docs/mpg123.html): LAME-3.100
+- [mpv-0.41.0](https://maccalsa.github.io/blfs-docs/mpv.html): FFmpeg-8.0.1
+- [mtdev-1.1.7](https://maccalsa.github.io/blfs-docs/mtdev.html): LZO-2.10
+- [alsa-firmware-1.2.4](https://maccalsa.github.io/blfs-docs/multimedia/alsa-firmware.html): alsa-tools-1.2.15
+- [ALSA](https://maccalsa.github.io/blfs-docs/multimedia/alsa.html): Multimedia Libraries and Drivers
+- [alsa-lib-1.2.15.3](https://maccalsa.github.io/blfs-docs/multimedia/alsa-lib.html): ALSA
+- [alsa-plugins-1.2.12](https://maccalsa.github.io/blfs-docs/multimedia/alsa-plugins.html): alsa-lib-1.2.15.3
+- [alsa-tools-1.2.15](https://maccalsa.github.io/blfs-docs/multimedia/alsa-tools.html): alsa-utils-1.2.15.2
+- [alsa-utils-1.2.15.2](https://maccalsa.github.io/blfs-docs/multimedia/alsa-utils.html): alsa-plugins-1.2.12
+- [Audacious-4.5.1](https://maccalsa.github.io/blfs-docs/multimedia/audacious.html): Audio Utilities
+- [AudioFile-0.3.6](https://maccalsa.github.io/blfs-docs/multimedia/audiofile.html): alsa-firmware-1.2.4
+- [Chapter&nbsp;43.&nbsp;Audio Utilities](https://maccalsa.github.io/blfs-docs/multimedia/audioutils.html): XviD-1.3.7
+- [CDParanoia-III-10.2](https://maccalsa.github.io/blfs-docs/multimedia/cdparanoia.html): Audacious-4.5.1
+- [Cdrdao-1.2.6](https://maccalsa.github.io/blfs-docs/multimedia/cdrdao.html): CD/DVD-Writing Utilities
+- [Cdrtools-3.02a09](https://maccalsa.github.io/blfs-docs/multimedia/cdrtools.html): Cdrdao-1.2.6
+- [Chapter&nbsp;45.&nbsp;CD/DVD-Writing Utilities](https://maccalsa.github.io/blfs-docs/multimedia/cdwriteutils.html): xine-ui-0.99.14
+- [dav1d-1.5.3](https://maccalsa.github.io/blfs-docs/multimedia/dav1d.html): AudioFile-0.3.6
+- [dvd+rw-tools-7.1](https://maccalsa.github.io/blfs-docs/multimedia/dvd-rw-tools.html): Cdrtools-3.02a09
+- [faac-1.31.1](https://maccalsa.github.io/blfs-docs/multimedia/faac.html): dav1d-1.5.3
+- [FAAD2-2.11.2](https://maccalsa.github.io/blfs-docs/multimedia/faad2.html): faac-1.31.1
+- [fdk-aac-2.0.3](https://maccalsa.github.io/blfs-docs/multimedia/fdk-aac.html): FAAD2-2.11.2
+- [FFmpeg-8.0.1](https://maccalsa.github.io/blfs-docs/multimedia/ffmpeg.html): Video Utilities
+- [FLAC-1.5.0](https://maccalsa.github.io/blfs-docs/multimedia/flac.html): fdk-aac-2.0.3
+- [frei0r-2.5.1](https://maccalsa.github.io/blfs-docs/multimedia/frei0r.html): FLAC-1.5.0
+- [gavl-1.4.0](https://maccalsa.github.io/blfs-docs/multimedia/gavl.html): frei0r-2.5.1
+- [gst-libav-1.28.1](https://maccalsa.github.io/blfs-docs/multimedia/gst10-libav.html): gst-plugins-rs-1.28.1
+- [gst-plugins-bad-1.28.1](https://maccalsa.github.io/blfs-docs/multimedia/gst10-plugins-bad.html): gst-plugins-good-1.28.1
+- [gst-plugins-base-1.28.1](https://maccalsa.github.io/blfs-docs/multimedia/gst10-plugins-base.html): gstreamer-1.28.1
+- [gst-plugins-good-1.28.1](https://maccalsa.github.io/blfs-docs/multimedia/gst10-plugins-good.html): gst-plugins-base-1.28.1
+- [gst-plugins-ugly-1.28.1](https://maccalsa.github.io/blfs-docs/multimedia/gst10-plugins-ugly.html): gst-plugins-bad-1.28.1
+- [gst-plugins-rs-1.28.1](https://maccalsa.github.io/blfs-docs/multimedia/gst-plugins-rs.html): gst-plugins-ugly-1.28.1
+- [gstreamer-1.28.1](https://maccalsa.github.io/blfs-docs/multimedia/gstreamer10.html): gavl-1.4.0
+- [Part&nbsp;XII.&nbsp;Multimedia](https://maccalsa.github.io/blfs-docs/multimedia.html): XScreenSaver-6.14
+- [id3lib-3.8.3](https://maccalsa.github.io/blfs-docs/multimedia/id3lib.html): gst-libav-1.28.1
+- [intel-media-driver-25.3.4](https://maccalsa.github.io/blfs-docs/multimedia/intel-media-driver.html): id3lib-3.8.3
+- [intel-vaapi-driver-2.4.1](https://maccalsa.github.io/blfs-docs/multimedia/intel-vaapi-driver.html): intel-media-driver-25.3.4
+- [kwave-25.12.2](https://maccalsa.github.io/blfs-docs/multimedia/kwave.html): CDParanoia-III-10.2
+- [LAME-3.100](https://maccalsa.github.io/blfs-docs/multimedia/lame.html): kwave-25.12.2
+- [Liba52-0.8.0](https://maccalsa.github.io/blfs-docs/multimedia/liba52.html): intel-vaapi-driver-2.4.1
+- [Libao-1.2.0](https://maccalsa.github.io/blfs-docs/multimedia/libao.html): Liba52-0.8.0
+- [libaom-3.13.1](https://maccalsa.github.io/blfs-docs/multimedia/libaom.html): Libao-1.2.0
+- [libass-0.17.4](https://maccalsa.github.io/blfs-docs/multimedia/libass.html): libaom-3.13.1
+- [libburn-1.5.6](https://maccalsa.github.io/blfs-docs/multimedia/libburn.html): dvd+rw-tools-7.1
+- [libcanberra-0.30](https://maccalsa.github.io/blfs-docs/multimedia/libcanberra.html): libass-0.17.4
+- [libcddb-1.3.2](https://maccalsa.github.io/blfs-docs/multimedia/libcddb.html): libcanberra-0.30
+- [libcdio-2.1.0](https://maccalsa.github.io/blfs-docs/multimedia/libcdio.html): libcddb-1.3.2
+- [libde265-1.0.16](https://maccalsa.github.io/blfs-docs/multimedia/libde265.html): libcdio-2.1.0
+- [Chapter&nbsp;42.&nbsp;Multimedia Libraries and Drivers](https://maccalsa.github.io/blfs-docs/multimedia/libdriv.html): Multimedia
+- [libdvdcss-1.5.0](https://maccalsa.github.io/blfs-docs/multimedia/libdvdcss.html): libde265-1.0.16
+- [libdvdnav-7.0.0](https://maccalsa.github.io/blfs-docs/multimedia/libdvdnav.html): libdvdread-7.0.1
+- [libdvdread-7.0.1](https://maccalsa.github.io/blfs-docs/multimedia/libdvdread.html): libdvdcss-1.5.0
+- [Libdv-1.0.0](https://maccalsa.github.io/blfs-docs/multimedia/libdv.html): libdvdnav-7.0.0
+- [libisoburn-1.5.6](https://maccalsa.github.io/blfs-docs/multimedia/libisoburn.html): libburn-1.5.6
+- [libisofs-1.5.6](https://maccalsa.github.io/blfs-docs/multimedia/libisofs.html): libisoburn-1.5.6
+- [libmad-0.15.1b](https://maccalsa.github.io/blfs-docs/multimedia/libmad.html): Libdv-1.0.0
+- [libmpeg2-0.5.1](https://maccalsa.github.io/blfs-docs/multimedia/libmpeg2.html): libmad-0.15.1b
+- [libmusicbrainz-5.1.0](https://maccalsa.github.io/blfs-docs/multimedia/libmusicbrainz5.html): libmpeg2-0.5.1
+- [libogg-1.3.6](https://maccalsa.github.io/blfs-docs/multimedia/libogg.html): libmusicbrainz-5.1.0
+- [libplacebo-7.360.0](https://maccalsa.github.io/blfs-docs/multimedia/libplacebo.html): libogg-1.3.6
+- [libsamplerate-0.2.2](https://maccalsa.github.io/blfs-docs/multimedia/libsamplerate.html): libplacebo-7.360.0
+- [libsndfile-1.2.2](https://maccalsa.github.io/blfs-docs/multimedia/libsndfile.html): libsamplerate-0.2.2
+- [libva-2.23.0](https://maccalsa.github.io/blfs-docs/multimedia/libva.html): libsndfile-1.2.2
+- [libvorbis-1.3.7](https://maccalsa.github.io/blfs-docs/multimedia/libvorbis.html): libva-2.23.0
+- [libvpx-1.16.0](https://maccalsa.github.io/blfs-docs/multimedia/libvpx.html): libvorbis-1.3.7
+- [MLT-7.36.1](https://maccalsa.github.io/blfs-docs/multimedia/mlt.html): libvpx-1.16.0
+- [mpg123-1.33.4](https://maccalsa.github.io/blfs-docs/multimedia/mpg123.html): LAME-3.100
+- [mpv-0.41.0](https://maccalsa.github.io/blfs-docs/multimedia/mpv.html): FFmpeg-8.0.1
+- [Part&nbsp;XII.&nbsp;Multimedia](https://maccalsa.github.io/blfs-docs/multimedia/multimedia.html): XScreenSaver-6.14
+- [Opus-1.6.1](https://maccalsa.github.io/blfs-docs/multimedia/opus.html): MLT-7.36.1
+- [pavucontrol-6.2](https://maccalsa.github.io/blfs-docs/multimedia/pavucontrol.html): mpg123-1.33.4
+- [Pipewire-1.6.0](https://maccalsa.github.io/blfs-docs/multimedia/pipewire.html): Opus-1.6.1
+- [pnmixer-0.7.2](https://maccalsa.github.io/blfs-docs/multimedia/pnmixer.html): pavucontrol-6.2
+- [PulseAudio-17.0](https://maccalsa.github.io/blfs-docs/multimedia/pulseaudio.html): Pipewire-1.6.0
+- [SBC-2.2](https://maccalsa.github.io/blfs-docs/multimedia/sbc.html): PulseAudio-17.0
+- [sdl2-compat-2.32.64](https://maccalsa.github.io/blfs-docs/multimedia/sdl2.html): SBC-2.2
+- [SDL3-3.4.0](https://maccalsa.github.io/blfs-docs/multimedia/sdl3.html): sdl2-compat-2.32.64
+- [sound-theme-freedesktop-0.8](https://maccalsa.github.io/blfs-docs/multimedia/sound-theme-freedesktop.html): SDL3-3.4.0
+- [SoundTouch-2.4.0](https://maccalsa.github.io/blfs-docs/multimedia/soundtouch.html): sound-theme-freedesktop-0.8
+- [Speex-1.2.1](https://maccalsa.github.io/blfs-docs/multimedia/speex.html): SoundTouch-2.4.0
+- [SVT-AV1-4.0.1](https://maccalsa.github.io/blfs-docs/multimedia/svt-av1.html): Speex-1.2.1
+- [Taglib-2.2](https://maccalsa.github.io/blfs-docs/multimedia/taglib.html): SVT-AV1-4.0.1
+- [v4l-utils-1.32.0](https://maccalsa.github.io/blfs-docs/multimedia/v4l-utils.html): Taglib-2.2
+- [Chapter&nbsp;44.&nbsp;Video Utilities](https://maccalsa.github.io/blfs-docs/multimedia/videoutils.html): vorbis-tools-1.4.3
+- [VLC-3.0.23](https://maccalsa.github.io/blfs-docs/multimedia/vlc.html): mpv-0.41.0
+- [vorbis-tools-1.4.3](https://maccalsa.github.io/blfs-docs/multimedia/vorbistools.html): pnmixer-0.7.2
+- [Wireplumber-0.5.13](https://maccalsa.github.io/blfs-docs/multimedia/wireplumber.html): v4l-utils-1.32.0
+- [x264-20250815](https://maccalsa.github.io/blfs-docs/multimedia/x264.html): Wireplumber-0.5.13
+- [x265-4.1](https://maccalsa.github.io/blfs-docs/multimedia/x265.html): x264-20250815
+- [xine-lib-1.2.13](https://maccalsa.github.io/blfs-docs/multimedia/xine-lib.html): x265-4.1
+- [xine-ui-0.99.14](https://maccalsa.github.io/blfs-docs/multimedia/xine-ui.html): VLC-3.0.23
+- [XviD-1.3.7](https://maccalsa.github.io/blfs-docs/multimedia/xvid.html): xine-lib-1.2.13
+- [muparser-2.3.5](https://maccalsa.github.io/blfs-docs/muparser.html): layer-shell-qt-6.6.1 for lxqt
+- [MuPDF-1.26.12](https://maccalsa.github.io/blfs-docs/mupdf.html): fop-2.11
+- [Mutter-49.4](https://maccalsa.github.io/blfs-docs/mutter.html): gnome-control-center-49.4
+- [Mutt-2.3.0](https://maccalsa.github.io/blfs-docs/mutt.html): mailx-12.5
+- [mypaint-brushes-1.3.1](https://maccalsa.github.io/blfs-docs/mypaint-brushes.html): libwebp-1.6.0
+- [Nano-8.7.1](https://maccalsa.github.io/blfs-docs/nano.html): mousepad-0.6.5
+- [NASM-3.01](https://maccalsa.github.io/blfs-docs/nasm.html): Mercurial-7.2
+- [Nautilus-49.3](https://maccalsa.github.io/blfs-docs/nautilus.html): gexiv2-0.14.6
+- [NcFTP-3.3.0](https://maccalsa.github.io/blfs-docs/ncftp.html): cifs-utils-7.5
+- [neon-0.36.0](https://maccalsa.github.io/blfs-docs/neon.html): libtirpc-1.3.7
+- [Chapter&nbsp;17.&nbsp;Networking Libraries](https://maccalsa.github.io/blfs-docs/netlibs.html): Wireshark-4.6.3
+- [Chapter&nbsp;15.&nbsp;Networking Programs](https://maccalsa.github.io/blfs-docs/netprogs.html): Advanced Network Setup
+- [Nettle-3.10.2](https://maccalsa.github.io/blfs-docs/nettle.html): MIT Kerberos V5-1.22.2
+- [Net-tools-2.10](https://maccalsa.github.io/blfs-docs/net-tools.html): NcFTP-3.3.0
+- [Chapter&nbsp;16.&nbsp;Networking Utilities](https://maccalsa.github.io/blfs-docs/netutils.html): wpa_supplicant-2.11
+- [network-manager-applet-1.34.0](https://maccalsa.github.io/blfs-docs/network-manager-applet.html): NetworkManager-1.56.0
+- [NetworkManager-1.56.0](https://maccalsa.github.io/blfs-docs/networkmanager.html): BIND Utilities-9.20.19
+- [newt-0.52.25](https://maccalsa.github.io/blfs-docs/newt.html): mypaint-brushes-1.3.1
+- [NFS-Utils-2.8.5](https://maccalsa.github.io/blfs-docs/nfs-utils.html): Net-tools-2.10
+- [nghttp2-1.68.0](https://maccalsa.github.io/blfs-docs/nghttp2.html): neon-0.36.0
+- [Nmap-7.98](https://maccalsa.github.io/blfs-docs/nmap.html): network-manager-applet-1.34.0
+- [Node.js-22.22.0](https://maccalsa.github.io/blfs-docs/nodejs.html): mtdev-1.1.7
+- [Notes on Building Software](https://maccalsa.github.io/blfs-docs/notes-on-building.html): Important Information
+- [notification-daemon-3.20.0](https://maccalsa.github.io/blfs-docs/notification-daemon.html): ModemManager-1.24.2
+- [npth-1.8](https://maccalsa.github.io/blfs-docs/npth.html): Node.js-22.22.0
+- [NSPR-4.38.2](https://maccalsa.github.io/blfs-docs/nspr.html): npth-1.8
+- [NSS-3.120.1](https://maccalsa.github.io/blfs-docs/nss.html): Nettle-3.10.2
+- [ntfs-3g-2022.10.3](https://maccalsa.github.io/blfs-docs/ntfs-3g.html): mdadm-4.4
+- [ntp-4.2.8p18](https://maccalsa.github.io/blfs-docs/ntp.html): NFS-Utils-2.8.5
+- [obconf-qt-0.16.5](https://maccalsa.github.io/blfs-docs/obconf-qt.html): xdg-desktop-portal-lxqt-1.3.0
+- [Chapter&nbsp;39.&nbsp;Office Programs](https://maccalsa.github.io/blfs-docs/office.html): X Software
+- [Configuring the Java environment](https://maccalsa.github.io/blfs-docs/ojdk-conf.html): OpenJDK-21.0.10
+- [okular-25.12.2](https://maccalsa.github.io/blfs-docs/okular.html): kio-extras-25.12.2
+- [openbox-3.6.1](https://maccalsa.github.io/blfs-docs/openbox.html): IceWM-4.0.0
+- [opencv-4.13.0](https://maccalsa.github.io/blfs-docs/opencv.html): newt-0.52.25
+- [OpenJade-1.3.2](https://maccalsa.github.io/blfs-docs/openjade.html): OpenSP-1.5.2
+- [OpenJDK-21.0.10](https://maccalsa.github.io/blfs-docs/openjdk.html): Java-21.0.10
+- [OpenJPEG-2.5.4](https://maccalsa.github.io/blfs-docs/openjpeg2.html): opencv-4.13.0
+- [OpenLDAP-2.6.12](https://maccalsa.github.io/blfs-docs/openldap.html): Other Server Software
+- [OpenSP-1.5.2](https://maccalsa.github.io/blfs-docs/opensp.html): docbook-4.5-dtd
+- [OpenSSH-10.2p1](https://maccalsa.github.io/blfs-docs/openssh.html): NSS-3.120.1
+- [Opus-1.6.1](https://maccalsa.github.io/blfs-docs/opus.html): MLT-7.36.1
+- [Organization](https://maccalsa.github.io/blfs-docs/organization.html): Who Would Want to Read this Book
+- [Chapter&nbsp;41.&nbsp;Other X-based Programs](https://maccalsa.github.io/blfs-docs/other.html): Seamonkey-2.53.23
+- [Other Mail and News Programs](https://maccalsa.github.io/blfs-docs/othermn.html): Procmail-3.24
+- [oxygen-icons-6.1.0](https://maccalsa.github.io/blfs-docs/oxygen-icons.html): lxde-icon-theme-0.5.1
+- [p11-kit-0.26.2](https://maccalsa.github.io/blfs-docs/p11-kit.html): OpenSSH-10.2p1
+- [Getting the Source Packages](https://maccalsa.github.io/blfs-docs/packages.html): Mirror Sites
+- [Pango-1.57.0](https://maccalsa.github.io/blfs-docs/pango.html): libxklavier-5.4
+- [Pangomm-2.56.1](https://maccalsa.github.io/blfs-docs/pangomm2.html): Pangomm-2.46.4
+- [Pangomm-2.46.4](https://maccalsa.github.io/blfs-docs/pangomm.html): Pango-1.57.0
+- [paps-0.8.0](https://maccalsa.github.io/blfs-docs/paps.html): MuPDF-1.26.12
+- [Parole-4.20.0](https://maccalsa.github.io/blfs-docs/parole.html): Xfce Applications
+- [parted-3.6](https://maccalsa.github.io/blfs-docs/parted.html): gptfdisk-1.0.10
+- [Patchelf-0.18.0](https://maccalsa.github.io/blfs-docs/patchelf.html): NASM-3.01
+- [Optional Patches](https://maccalsa.github.io/blfs-docs/patches.html): The /usr Versus /usr/local Debate
+- [pavucontrol-6.2](https://maccalsa.github.io/blfs-docs/pavucontrol.html): mpg123-1.33.4
+- [pavucontrol-qt-2.3.0](https://maccalsa.github.io/blfs-docs/pavucontrol-qt.html): lxqt-notificationd-2.3.1
+- [Pax-20240817](https://maccalsa.github.io/blfs-docs/pax.html): notification-daemon-3.20.0
+- [pciutils-3.14.0](https://maccalsa.github.io/blfs-docs/pciutils.html): lm-sensors-3-6-2
+- [pcmanfm-qt-2.3.0](https://maccalsa.github.io/blfs-docs/pcmanfm-qt.html): lxqt-panel-2.3.2
+- [Perl Module Dependencies](https://maccalsa.github.io/blfs-docs/perl-deps.html): Perl Modules
+- [Perl Modules](https://maccalsa.github.io/blfs-docs/perl-modules.html): Patchelf-0.18.0
+- [Phonon-backend-vlc-0.12.0](https://maccalsa.github.io/blfs-docs/phonon-backend-vlc.html): Phonon-4.12.0
+- [Phonon-4.12.0](https://maccalsa.github.io/blfs-docs/phonon.html): Extra-CMake-Modules-6.23.0
+- [PHP-8.5.3](https://maccalsa.github.io/blfs-docs/php.html): Perl Module Dependencies
+- [pinentry-1.3.2](https://maccalsa.github.io/blfs-docs/pinentry.html): lsof-4.99.5
+- [Pipewire-1.6.0](https://maccalsa.github.io/blfs-docs/pipewire.html): Opus-1.6.1
+- [Pixman-0.46.4](https://maccalsa.github.io/blfs-docs/pixman.html): OpenJPEG-2.5.4
+- [plasma-activities-6.6.1](https://maccalsa.github.io/blfs-docs/plasma-activities.html): libkexiv2-25.12.2
+- [plasma-activities-stats-6.6.1](https://maccalsa.github.io/blfs-docs/plasma-activities-stats.html): plasma-activities-6.6.1
+- [Building Plasma](https://maccalsa.github.io/blfs-docs/plasma-all.html): kquickimageeditor-0.6.0
+- [Chapter&nbsp;32.&nbsp;KDE Plasma](https://maccalsa.github.io/blfs-docs/plasma.html): Further KDE packages
+- [plasma-wayland-protocols-1.20.0](https://maccalsa.github.io/blfs-docs/plasma-wayland-protocols.html): Polkit-Qt-0.200.0
+- [pm-utils-1.4.1](https://maccalsa.github.io/blfs-docs/pm-utils.html): Pax-20240817
+- [pnmixer-0.7.2](https://maccalsa.github.io/blfs-docs/pnmixer.html): pavucontrol-6.2
+- [polkit-gnome-0.105](https://maccalsa.github.io/blfs-docs/polkit-gnome.html): Polkit-127
+- [Polkit-127](https://maccalsa.github.io/blfs-docs/polkit.html): p11-kit-0.26.2
+- [Polkit-Qt-0.200.0](https://maccalsa.github.io/blfs-docs/polkit-qt.html): Phonon-backend-vlc-0.12.0
+- [Poppler-26.02.0](https://maccalsa.github.io/blfs-docs/poppler.html): Pixman-0.46.4
+- [Popt-1.19](https://maccalsa.github.io/blfs-docs/popt.html): NSPR-4.38.2
+- [The /usr Versus /usr/local Debate](https://maccalsa.github.io/blfs-docs/position.html): Notes on Building Software
+- [Postfix-3.10.8](https://maccalsa.github.io/blfs-docs/postfix.html): Exim-4.99.1
+- [PostgreSQL-18.2](https://maccalsa.github.io/blfs-docs/postgresql.html): MariaDB-11.8.6
+- [LXQt Desktop Final Instructions](https://maccalsa.github.io/blfs-docs/post-install.html): obconf-qt-0.16.5
+- [About Logical Volume Management (LVM)](https://maccalsa.github.io/blfs-docs/postlfs/aboutlvm.html): LVM2-2.03.38
+- [Bluefish-2.4.0](https://maccalsa.github.io/blfs-docs/postlfs/bluefish.html): Text Editors
+- [Creating a Custom Boot Device](https://maccalsa.github.io/blfs-docs/postlfs/bootdisk.html): After LFS Configuration Issues
+- [btrfs-progs-6.17.1](https://maccalsa.github.io/blfs-docs/postlfs/btrfs-progs.html): About initramfs
+- [Chapter&nbsp;3.&nbsp;After LFS Configuration Issues](https://maccalsa.github.io/blfs-docs/postlfs/config.html): Post LFS Configuration and Extra Software
+- [About Console Fonts](https://maccalsa.github.io/blfs-docs/postlfs/console-fonts.html): Creating a Custom Boot Device
+- [CrackLib-2.10.3](https://maccalsa.github.io/blfs-docs/postlfs/cracklib.html): make-ca-1.16.1
+- [cryptsetup-2.8.4](https://maccalsa.github.io/blfs-docs/postlfs/cryptsetup.html): CrackLib-2.10.3
+- [Cyrus SASL-2.1.28](https://maccalsa.github.io/blfs-docs/postlfs/cyrus-sasl.html): cryptsetup-2.8.4
+- [Dash-0.5.13.1](https://maccalsa.github.io/blfs-docs/postlfs/dash.html): Shells
+- [About Devices](https://maccalsa.github.io/blfs-docs/postlfs/devices.html): About Firmware
+- [dosfstools-4.2](https://maccalsa.github.io/blfs-docs/postlfs/dosfstools.html): btrfs-progs-6.17.1
+- [Ed-1.22.5](https://maccalsa.github.io/blfs-docs/postlfs/ed.html): Bluefish-2.4.0
+- [Chapter&nbsp;6.&nbsp;Text Editors](https://maccalsa.github.io/blfs-docs/postlfs/editors.html): Using GRUB to Set Up the Boot Process with UEFI
+- [efibootmgr-18](https://maccalsa.github.io/blfs-docs/postlfs/efibootmgr.html): efivar-39
+- [efivar-39](https://maccalsa.github.io/blfs-docs/postlfs/efivar.html): xfsprogs-6.18.0
+- [Emacs-30.2](https://maccalsa.github.io/blfs-docs/postlfs/emacs.html): Ed-1.22.5
+- [Chapter&nbsp;5.&nbsp;File Systems and Disk Management](https://maccalsa.github.io/blfs-docs/postlfs/filesystems.html): Tripwire-2.4.3.7
+- [Setting Up a Network Firewall](https://maccalsa.github.io/blfs-docs/postlfs/firewall.html): iptables-1.8.12
+- [About Firmware](https://maccalsa.github.io/blfs-docs/postlfs/firmware.html): About Console Fonts
+- [Fuse-3.18.1](https://maccalsa.github.io/blfs-docs/postlfs/fuse.html): dosfstools-4.2
+- [Gedit-48.1](https://maccalsa.github.io/blfs-docs/postlfs/gedit.html): Emacs-30.2
+- [GnuPG-2.5.17](https://maccalsa.github.io/blfs-docs/postlfs/gnupg.html): Cyrus SASL-2.1.28
+- [GnuTLS-3.8.12](https://maccalsa.github.io/blfs-docs/postlfs/gnutls.html): GnuPG-2.5.17
+- [gpgme-2.0.1](https://maccalsa.github.io/blfs-docs/postlfs/gpgme.html): GnuTLS-3.8.12
+- [gpgmepp-2.0.0](https://maccalsa.github.io/blfs-docs/postlfs/gpgmepp.html): gpgme-2.0.1
+- [gptfdisk-1.0.10](https://maccalsa.github.io/blfs-docs/postlfs/gptfdisk.html): ntfs-3g-2022.10.3
+- [GRUB-2.14 for EFI](https://maccalsa.github.io/blfs-docs/postlfs/grub-efi.html): efibootmgr-18
+- [Using GRUB to Set Up the Boot Process with UEFI](https://maccalsa.github.io/blfs-docs/postlfs/grub-setup.html): GRUB-2.14 for EFI
+- [Part&nbsp;II.&nbsp;Post LFS Configuration and Extra Software](https://maccalsa.github.io/blfs-docs/postlfs.html): Going Beyond BLFS
+- [About initramfs](https://maccalsa.github.io/blfs-docs/postlfs/initramfs.html): File Systems and Disk Management
+- [iptables-1.8.12](https://maccalsa.github.io/blfs-docs/postlfs/iptables.html): gpgmepp-2.0.0
+- [jfsutils-1.1.15](https://maccalsa.github.io/blfs-docs/postlfs/jfsutils.html): Fuse-3.18.1
+- [JOE-4.6](https://maccalsa.github.io/blfs-docs/postlfs/joe.html): Gedit-48.1
+- [kate-25.12.2](https://maccalsa.github.io/blfs-docs/postlfs/kate.html): JOE-4.6
+- [libcap-2.77 with PAM](https://maccalsa.github.io/blfs-docs/postlfs/libcap.html): Setting Up a Network Firewall
+- [liboauth-1.0.3](https://maccalsa.github.io/blfs-docs/postlfs/liboauth.html): Linux-PAM-1.7.2
+- [libpwquality-1.4.5](https://maccalsa.github.io/blfs-docs/postlfs/libpwquality.html): liboauth-1.0.3
+- [Linux-PAM-1.7.2](https://maccalsa.github.io/blfs-docs/postlfs/linux-pam.html): libcap-2.77 with PAM
+- [Customizing your Logon with /etc/issue](https://maccalsa.github.io/blfs-docs/postlfs/logon.html): The /etc/vimrc and ~/.vimrc Files
+- [LVM2-2.03.38](https://maccalsa.github.io/blfs-docs/postlfs/lvm2.html): jfsutils-1.1.15
+- [make-ca-1.16.1](https://maccalsa.github.io/blfs-docs/postlfs/make-ca.html): Vulnerabilities
+- [mdadm-4.4](https://maccalsa.github.io/blfs-docs/postlfs/mdadm.html): About RAID
+- [MIT Kerberos V5-1.22.2](https://maccalsa.github.io/blfs-docs/postlfs/mitkrb.html): libpwquality-1.4.5
+- [mousepad-0.6.5](https://maccalsa.github.io/blfs-docs/postlfs/mousepad.html): kate-25.12.2
+- [Nano-8.7.1](https://maccalsa.github.io/blfs-docs/postlfs/nano.html): mousepad-0.6.5
+- [Nettle-3.10.2](https://maccalsa.github.io/blfs-docs/postlfs/nettle.html): MIT Kerberos V5-1.22.2
+- [NSS-3.120.1](https://maccalsa.github.io/blfs-docs/postlfs/nss.html): Nettle-3.10.2
+- [ntfs-3g-2022.10.3](https://maccalsa.github.io/blfs-docs/postlfs/ntfs-3g.html): mdadm-4.4
+- [OpenSSH-10.2p1](https://maccalsa.github.io/blfs-docs/postlfs/openssh.html): NSS-3.120.1
+- [p11-kit-0.26.2](https://maccalsa.github.io/blfs-docs/postlfs/p11-kit.html): OpenSSH-10.2p1
+- [parted-3.6](https://maccalsa.github.io/blfs-docs/postlfs/parted.html): gptfdisk-1.0.10
+- [polkit-gnome-0.105](https://maccalsa.github.io/blfs-docs/postlfs/polkit-gnome.html): Polkit-127
+- [Polkit-127](https://maccalsa.github.io/blfs-docs/postlfs/polkit.html): p11-kit-0.26.2
+- [Part&nbsp;II.&nbsp;Post LFS Configuration and Extra Software](https://maccalsa.github.io/blfs-docs/postlfs/postlfs.html): Going Beyond BLFS
+- [The Bash Shell Startup Files](https://maccalsa.github.io/blfs-docs/postlfs/profile.html): About System Users and Groups
+- [qemu-10.2.1](https://maccalsa.github.io/blfs-docs/postlfs/qemu.html): Virtualization
+- [About RAID](https://maccalsa.github.io/blfs-docs/postlfs/raid.html): About Logical Volume Management (LVM)
+- [Chapter&nbsp;4.&nbsp;Security](https://maccalsa.github.io/blfs-docs/postlfs/security.html): Customizing your Logon with /etc/issue
+- [Shadow-4.19.3](https://maccalsa.github.io/blfs-docs/postlfs/shadow.html): polkit-gnome-0.105
+- [Chapter&nbsp;7.&nbsp;Shells](https://maccalsa.github.io/blfs-docs/postlfs/shells.html): Vim-9.2.0078
+- [Configuring for Adding Users](https://maccalsa.github.io/blfs-docs/postlfs/skel.html): About Devices
+- [smartmontools-7.5](https://maccalsa.github.io/blfs-docs/postlfs/smartmontools.html): parted-3.6
+- [ssh-askpass-10.2p1](https://maccalsa.github.io/blfs-docs/postlfs/ssh-askpass.html): Shadow-4.19.3
+- [sshfs-3.7.5](https://maccalsa.github.io/blfs-docs/postlfs/sshfs.html): smartmontools-7.5
+- [stunnel-5.77](https://maccalsa.github.io/blfs-docs/postlfs/stunnel.html): ssh-askpass-10.2p1
+- [Sudo-1.9.17p2](https://maccalsa.github.io/blfs-docs/postlfs/sudo.html): stunnel-5.77
+- [Tcsh-6.24.16](https://maccalsa.github.io/blfs-docs/postlfs/tcsh.html): Dash-0.5.13.1
+- [Tripwire-2.4.3.7](https://maccalsa.github.io/blfs-docs/postlfs/tripwire.html): Sudo-1.9.17p2
+- [About System Users and Groups](https://maccalsa.github.io/blfs-docs/postlfs/users.html): Configuring for Adding Users
+- [Vim-9.2.0078](https://maccalsa.github.io/blfs-docs/postlfs/vim.html): Nano-8.7.1
+- [The /etc/vimrc and ~/.vimrc Files](https://maccalsa.github.io/blfs-docs/postlfs/vimrc.html): The Bash Shell Startup Files
+- [Chapter&nbsp;8.&nbsp;Virtualization](https://maccalsa.github.io/blfs-docs/postlfs/virtualization.html): zsh-5.9
+- [Vulnerabilities](https://maccalsa.github.io/blfs-docs/postlfs/vulnerabilities.html): Security
+- [xfsprogs-6.18.0](https://maccalsa.github.io/blfs-docs/postlfs/xfsprogs.html): sshfs-3.7.5
+- [zsh-5.9](https://maccalsa.github.io/blfs-docs/postlfs/zsh.html): Tcsh-6.24.16
+- [Potrace-1.16](https://maccalsa.github.io/blfs-docs/potrace.html): Poppler-26.02.0
+- [Power-profiles-daemon-0.30](https://maccalsa.github.io/blfs-docs/power-profiles-daemon.html): pm-utils-1.4.1
+- [Foreword](https://maccalsa.github.io/blfs-docs/preface/foreword.html): Preface
+- [Preface](https://maccalsa.github.io/blfs-docs/preface.html): Foreword
+- [Organization](https://maccalsa.github.io/blfs-docs/preface/organization.html): Who Would Want to Read this Book
+- [Preface](https://maccalsa.github.io/blfs-docs/preface/preface.html): Foreword
+- [Who Would Want to Read this Book](https://maccalsa.github.io/blfs-docs/preface/whoread.html): Foreword
+- [LXQt Desktop Pre-Install Instructions](https://maccalsa.github.io/blfs-docs/pre-install.html): LXQt Desktop
+- [Chapter&nbsp;46.&nbsp;Printing](https://maccalsa.github.io/blfs-docs/printing.html): Printing, Scanning and Typesetting
+- [Procmail-3.24](https://maccalsa.github.io/blfs-docs/procmail.html): Mutt-2.3.0
+- [The Bash Shell Startup Files](https://maccalsa.github.io/blfs-docs/profile.html): About System Users and Groups
+- [ProFTPD-1.3.9](https://maccalsa.github.io/blfs-docs/proftpd.html): Kea 3.0.2 DHCP Server
+- [Chapter&nbsp;13.&nbsp;Programming](https://maccalsa.github.io/blfs-docs/prog.html): usbutils-019
+- [Protobuf-c-1.5.2](https://maccalsa.github.io/blfs-docs/protobuf-c.html): Protobuf-33.5
+- [Protobuf-33.5](https://maccalsa.github.io/blfs-docs/protobuf.html): Popt-1.19
+- [Chapter&nbsp;50.&nbsp;PostScript](https://maccalsa.github.io/blfs-docs/ps.html): xmlto-0.0.29
+- [asymptote-3.09](https://maccalsa.github.io/blfs-docs/pst/asymptote.html): texlive-20250308-source
+- [biber-2.21](https://maccalsa.github.io/blfs-docs/pst/biber.html): asymptote-3.09
+- [cups-browsed-2.1.1](https://maccalsa.github.io/blfs-docs/pst/cups-browsed.html): Cups-2.4.16
+- [cups-filters-2.0.1](https://maccalsa.github.io/blfs-docs/pst/cups-filters.html): cups-browsed-2.1.1
+- [Cups-2.4.16](https://maccalsa.github.io/blfs-docs/pst/cups.html): Printing
+- [docbook-3.1-dtd](https://maccalsa.github.io/blfs-docs/pst/docbook-3.1-dtd.html): sgml-common-0.6.3
+- [docbook-4.5-dtd](https://maccalsa.github.io/blfs-docs/pst/docbook-4.5-dtd.html): docbook-3.1-dtd
+- [docbook-xml-5.0](https://maccalsa.github.io/blfs-docs/pst/docbook5.html): docbook-xml-4.5
+- [docbook-dsssl-1.79](https://maccalsa.github.io/blfs-docs/pst/docbook-dsssl.html): OpenJade-1.3.2
+- [docbook-xml-4.5](https://maccalsa.github.io/blfs-docs/pst/docbook.html): Extensible Markup Language (XML)
+- [DocBook-utils-0.6.14](https://maccalsa.github.io/blfs-docs/pst/docbook-utils.html): docbook-dsssl-1.79
+- [docbook-xsl-nons-1.79.2](https://maccalsa.github.io/blfs-docs/pst/docbook-xsl.html): docbook-xml-5.0
+- [docbook-xsl-ns-1.79.2](https://maccalsa.github.io/blfs-docs/pst/docbook-xsl-ns.html): docbook-xsl-nons-1.79.2
+- [dvisvgm-3.6](https://maccalsa.github.io/blfs-docs/pst/dvisvgm.html): biber-2.21
+- [Enscript-1.6.6](https://maccalsa.github.io/blfs-docs/pst/enscript.html): PostScript
+- [ePDFView-gtk3-20200814](https://maccalsa.github.io/blfs-docs/pst/epdfview.html): Enscript-1.6.6
+- [fop-2.11](https://maccalsa.github.io/blfs-docs/pst/fop.html): ePDFView-gtk3-20200814
+- [ghostscript-10.06.0](https://maccalsa.github.io/blfs-docs/pst/gs.html): cups-filters-2.0.1
+- [Gutenprint-5.3.5](https://maccalsa.github.io/blfs-docs/pst/gutenprint.html): ghostscript-10.06.0
+- [Part&nbsp;XIII.&nbsp;Printing, Scanning and Typesetting](https://maccalsa.github.io/blfs-docs/pst.html): libisofs-1.5.6
+- [itstool-2.0.7](https://maccalsa.github.io/blfs-docs/pst/itstool.html): docbook-xsl-ns-1.79.2
+- [libcupsfilters-2.1.1](https://maccalsa.github.io/blfs-docs/pst/libcupsfilters.html): Gutenprint-5.3.5
+- [libppd-2.1.1](https://maccalsa.github.io/blfs-docs/pst/libppd.html): libcupsfilters-2.1.1
+- [MuPDF-1.26.12](https://maccalsa.github.io/blfs-docs/pst/mupdf.html): fop-2.11
+- [OpenJade-1.3.2](https://maccalsa.github.io/blfs-docs/pst/openjade.html): OpenSP-1.5.2
+- [OpenSP-1.5.2](https://maccalsa.github.io/blfs-docs/pst/opensp.html): docbook-4.5-dtd
+- [paps-0.8.0](https://maccalsa.github.io/blfs-docs/pst/paps.html): MuPDF-1.26.12
+- [Chapter&nbsp;46.&nbsp;Printing](https://maccalsa.github.io/blfs-docs/pst/printing.html): Printing, Scanning and Typesetting
+- [Chapter&nbsp;50.&nbsp;PostScript](https://maccalsa.github.io/blfs-docs/pst/ps.html): xmlto-0.0.29
+- [Part&nbsp;XIII.&nbsp;Printing, Scanning and Typesetting](https://maccalsa.github.io/blfs-docs/pst/pst.html): libisofs-1.5.6
+- [SANE-1.4.0](https://maccalsa.github.io/blfs-docs/pst/sane.html): Scanning
+- [Chapter&nbsp;47.&nbsp;Scanning](https://maccalsa.github.io/blfs-docs/pst/scanning.html): libppd-2.1.1
+- [sgml-common-0.6.3](https://maccalsa.github.io/blfs-docs/pst/sgml-common.html): Standard Generalized Markup Language (SGML)
+- [Chapter&nbsp;48.&nbsp;Standard Generalized Markup Language (SGML)](https://maccalsa.github.io/blfs-docs/pst/sgml.html): Simple-scan-49.1
+- [Simple-scan-49.1](https://maccalsa.github.io/blfs-docs/pst/simple-scan.html): SANE-1.4.0
+- [texlive-20250308-source](https://maccalsa.github.io/blfs-docs/pst/texlive.html): install-tl-unx
+- [Setting the PATH for TeX Live](https://maccalsa.github.io/blfs-docs/pst/tex-path.html): Typesetting
+- [install-tl-unx](https://maccalsa.github.io/blfs-docs/pst/tl-installer.html): Setting the PATH for TeX Live
+- [Chapter&nbsp;51.&nbsp;Typesetting](https://maccalsa.github.io/blfs-docs/pst/typesetting.html): paps-0.8.0
+- [xindy-2.5.1](https://maccalsa.github.io/blfs-docs/pst/xindy.html): dvisvgm-3.6
+- [Chapter&nbsp;49.&nbsp;Extensible Markup Language (XML)](https://maccalsa.github.io/blfs-docs/pst/xml.html): DocBook-utils-0.6.14
+- [xmlto-0.0.29](https://maccalsa.github.io/blfs-docs/pst/xmlto.html): itstool-2.0.7
+- [PulseAudio-17.0](https://maccalsa.github.io/blfs-docs/pulseaudio.html): Pipewire-1.6.0
+- [pulseaudio-qt-1.7.0](https://maccalsa.github.io/blfs-docs/pulseaudio-qt.html): kirigami-addons-1.10.0
+- [Python-3.11.1](https://maccalsa.github.io/blfs-docs/python311.html): Python-3.14.3
+- [Python-3.14.3](https://maccalsa.github.io/blfs-docs/python3.html): PHP-8.5.3
+- [Python Dependencies](https://maccalsa.github.io/blfs-docs/python-dependencies.html): Python Modules
+- [Python Modules](https://maccalsa.github.io/blfs-docs/python-modules.html): Python-3.11.1
+- [Qca-2.3.10](https://maccalsa.github.io/blfs-docs/qca.html): Protobuf-c-1.5.2
+- [qcoro-0.13.0](https://maccalsa.github.io/blfs-docs/qcoro.html): Qca-2.3.10
+- [qemu-10.2.1](https://maccalsa.github.io/blfs-docs/qemu.html): Virtualization
+- [Qpdf-12.3.2](https://maccalsa.github.io/blfs-docs/qpdf.html): Potrace-1.16
+- [qps-2.12.0](https://maccalsa.github.io/blfs-docs/qps.html): pavucontrol-qt-2.3.0
+- [Qt-6.10.2](https://maccalsa.github.io/blfs-docs/qt6.html): Pangomm-2.56.1
+- [qterminal-2.3.0](https://maccalsa.github.io/blfs-docs/qterminal.html): qtermwidget-2.3.0
+- [qtermwidget-2.3.0](https://maccalsa.github.io/blfs-docs/qtermwidget.html): qps-2.12.0
+- [qtkeychain-0.15.0](https://maccalsa.github.io/blfs-docs/qtkeychain.html): pulseaudio-qt-1.7.0
+- [QtWebEngine-6.10.2](https://maccalsa.github.io/blfs-docs/qtwebengine.html): Qt-6.10.2
+- [qtxdg-tools-4.3.0](https://maccalsa.github.io/blfs-docs/qtxdg-tools.html): libsysstat-1.1.0
+- [About RAID](https://maccalsa.github.io/blfs-docs/raid.html): About Logical Volume Management (LVM)
+- [Raptor-2.0.16](https://maccalsa.github.io/blfs-docs/raptor.html): Power-profiles-daemon-0.30
+- [Rasqal-0.9.33](https://maccalsa.github.io/blfs-docs/rasqal.html): Raptor-2.0.16
+- [Redland-1.0.17](https://maccalsa.github.io/blfs-docs/redland.html): Rasqal-0.9.33
+- [ristretto-0.13.4](https://maccalsa.github.io/blfs-docs/ristretto.html): Xfburn-0.8.0
+- [rpcbind-1.2.8](https://maccalsa.github.io/blfs-docs/rpcbind.html): ntp-4.2.8p18
+- [rpcsvc-proto-1.4.4](https://maccalsa.github.io/blfs-docs/rpcsvc-proto.html): nghttp2-1.68.0
+- [rsync-3.4.1](https://maccalsa.github.io/blfs-docs/rsync.html): rpcbind-1.2.8
+- [Ruby-4.0.1](https://maccalsa.github.io/blfs-docs/ruby.html): Python Dependencies
+- [rust-bindgen-0.72.1](https://maccalsa.github.io/blfs-docs/rust-bindgen.html): Rustc-1.93.1
+- [Rustc-1.93.1](https://maccalsa.github.io/blfs-docs/rust.html): Ruby-4.0.1
+- [rxvt-unicode-9.31](https://maccalsa.github.io/blfs-docs/rxvt-unicode.html): Inkscape-1.4.3
+- [Samba-4.23.5](https://maccalsa.github.io/blfs-docs/samba.html): rsync-3.4.1
+- [SANE-1.4.0](https://maccalsa.github.io/blfs-docs/sane.html): Scanning
+- [sassc-3.6.2](https://maccalsa.github.io/blfs-docs/sassc.html): Qpdf-12.3.2
+- [SBC-2.2](https://maccalsa.github.io/blfs-docs/sbc.html): PulseAudio-17.0
+- [Chapter&nbsp;47.&nbsp;Scanning](https://maccalsa.github.io/blfs-docs/scanning.html): libppd-2.1.1
+- [SCons-4.10.1](https://maccalsa.github.io/blfs-docs/scons.html): rust-bindgen-0.72.1
+- [screengrab-3.1.0](https://maccalsa.github.io/blfs-docs/screengrab.html): qterminal-2.3.0
+- [Screen-5.0.1](https://maccalsa.github.io/blfs-docs/screen.html): pinentry-1.3.2
+- [sddm-0.21.0](https://maccalsa.github.io/blfs-docs/sddm.html): lightdm-1.32.0
+- [sdl2-compat-2.32.64](https://maccalsa.github.io/blfs-docs/sdl2.html): SBC-2.2
+- [SDL3-3.4.0](https://maccalsa.github.io/blfs-docs/sdl3.html): sdl2-compat-2.32.64
+- [Seahorse-47.0.1](https://maccalsa.github.io/blfs-docs/seahorse.html): Loupe-49.2
+- [Seamonkey-2.53.23](https://maccalsa.github.io/blfs-docs/seamonkey.html): Firefox-140.8.0esr
+- [Chapter&nbsp;4.&nbsp;Security](https://maccalsa.github.io/blfs-docs/security.html): Customizing your Logon with /etc/issue
+- [Serf-1.3.10](https://maccalsa.github.io/blfs-docs/serf.html): rpcsvc-proto-1.4.4
+- [Apache-2.4.66](https://maccalsa.github.io/blfs-docs/server/apache.html): Major Servers
+- [BIND-9.20.19](https://maccalsa.github.io/blfs-docs/server/bind.html): Apache-2.4.66
+- [Chapter&nbsp;22.&nbsp;Databases](https://maccalsa.github.io/blfs-docs/server/databases.html): Postfix-3.10.8
+- [Dovecot-2.4.2](https://maccalsa.github.io/blfs-docs/server/dovecot.html): Mail Server Software
+- [Exim-4.99.1](https://maccalsa.github.io/blfs-docs/server/exim.html): Dovecot-2.4.2
+- [Part&nbsp;V.&nbsp;Servers](https://maccalsa.github.io/blfs-docs/server.html): Other Mail and News Programs
+- [Kea 3.0.2 DHCP Server](https://maccalsa.github.io/blfs-docs/server/kea.html): BIND-9.20.19
+- [lmdb-0.9.35](https://maccalsa.github.io/blfs-docs/server/lmdb.html): Important Notes About Upgrading Database Server Software
+- [Chapter&nbsp;21.&nbsp;Mail Server Software](https://maccalsa.github.io/blfs-docs/server/mail.html): ProFTPD-1.3.9
+- [Chapter&nbsp;20.&nbsp;Major Servers](https://maccalsa.github.io/blfs-docs/server/majorservers.html): Servers
+- [MariaDB-11.8.6](https://maccalsa.github.io/blfs-docs/server/mariadb.html): lmdb-0.9.35
+- [OpenLDAP-2.6.12](https://maccalsa.github.io/blfs-docs/server/openldap.html): Other Server Software
+- [Chapter&nbsp;23.&nbsp;Other Server Software](https://maccalsa.github.io/blfs-docs/server/other.html): PostgreSQL-18.2
+- [Postfix-3.10.8](https://maccalsa.github.io/blfs-docs/server/postfix.html): Exim-4.99.1
+- [PostgreSQL-18.2](https://maccalsa.github.io/blfs-docs/server/postgresql.html): MariaDB-11.8.6
+- [ProFTPD-1.3.9](https://maccalsa.github.io/blfs-docs/server/proftpd.html): Kea 3.0.2 DHCP Server
+- [Part&nbsp;V.&nbsp;Servers](https://maccalsa.github.io/blfs-docs/server/server.html): Other Mail and News Programs
+- [Important Notes About Upgrading Database Server Software](https://maccalsa.github.io/blfs-docs/server/upgradedb.html): Databases
+- [sg3_utils-1.48](https://maccalsa.github.io/blfs-docs/sg3_utils.html): pciutils-3.14.0
+- [sgml-common-0.6.3](https://maccalsa.github.io/blfs-docs/sgml-common.html): Standard Generalized Markup Language (SGML)
+- [Chapter&nbsp;48.&nbsp;Standard Generalized Markup Language (SGML)](https://maccalsa.github.io/blfs-docs/sgml.html): Simple-scan-49.1
+- [Shadow-4.19.3](https://maccalsa.github.io/blfs-docs/shadow.html): polkit-gnome-0.105
+- [shared-mime-info-2.4](https://maccalsa.github.io/blfs-docs/shared-mime-info.html): Screen-5.0.1
+- [Sharutils-4.15.2](https://maccalsa.github.io/blfs-docs/sharutils.html): shared-mime-info-2.4
+- [Chapter&nbsp;7.&nbsp;Shells](https://maccalsa.github.io/blfs-docs/shells.html): Vim-9.2.0078
+- [Showtime-49.1](https://maccalsa.github.io/blfs-docs/showtime.html): Seahorse-47.0.1
+- [simdutf-8.0.0](https://maccalsa.github.io/blfs-docs/simdutf.html): qcoro-0.13.0
+- [Simple-scan-49.1](https://maccalsa.github.io/blfs-docs/simple-scan.html): SANE-1.4.0
+- [Configuring for Adding Users](https://maccalsa.github.io/blfs-docs/skel.html): About Devices
+- [slang-2.3.3](https://maccalsa.github.io/blfs-docs/slang.html): SCons-4.10.1
+- [smartmontools-7.5](https://maccalsa.github.io/blfs-docs/smartmontools.html): parted-3.6
+- [Snapshot-49.1](https://maccalsa.github.io/blfs-docs/snapshot.html): Showtime-49.1
+- [sound-theme-freedesktop-0.8](https://maccalsa.github.io/blfs-docs/sound-theme-freedesktop.html): SDL3-3.4.0
+- [SoundTouch-2.4.0](https://maccalsa.github.io/blfs-docs/soundtouch.html): sound-theme-freedesktop-0.8
+- [Speex-1.2.1](https://maccalsa.github.io/blfs-docs/speex.html): SoundTouch-2.4.0
+- [SpiderMonkey from firefox-140.8.0](https://maccalsa.github.io/blfs-docs/spidermonkey.html): simdutf-8.0.0
+- [SPIRV-Headers-1.4.341.0](https://maccalsa.github.io/blfs-docs/spirv-headers.html): SpiderMonkey from firefox-140.8.0
+- [SPIRV-LLVM-Translator-21.1.4](https://maccalsa.github.io/blfs-docs/spirv-llvm-translator.html): SPIRV-Tools-1.4.341.0
+- [SPIRV-Tools-1.4.341.0](https://maccalsa.github.io/blfs-docs/spirv-tools.html): SPIRV-Headers-1.4.341.0
+- [ssh-askpass-10.2p1](https://maccalsa.github.io/blfs-docs/ssh-askpass.html): Shadow-4.19.3
+- [sshfs-3.7.5](https://maccalsa.github.io/blfs-docs/sshfs.html): smartmontools-7.5
+- [startup-notification-0.12](https://maccalsa.github.io/blfs-docs/startup-notification.html): QtWebEngine-6.10.2
+- [stunnel-5.77](https://maccalsa.github.io/blfs-docs/stunnel.html): ssh-askpass-10.2p1
+- [Subversion-1.14.5](https://maccalsa.github.io/blfs-docs/subversion.html): slang-2.3.3
+- [Sudo-1.9.17p2](https://maccalsa.github.io/blfs-docs/sudo.html): stunnel-5.77
+- [Running a Subversion Server](https://maccalsa.github.io/blfs-docs/svnserver.html): Subversion-1.14.5
+- [SVT-AV1-4.0.1](https://maccalsa.github.io/blfs-docs/svt-av1.html): Speex-1.2.1
+- [SWIG-4.4.1](https://maccalsa.github.io/blfs-docs/swig.html): Running a Subversion Server
+- [sysmon3-3.0.1](https://maccalsa.github.io/blfs-docs/sysmon3.html): sysmond-1.0.0
+- [sysmond-1.0.0](https://maccalsa.github.io/blfs-docs/sysmond.html): sg3_utils-1.48
+- [Sysstat-12.7.9](https://maccalsa.github.io/blfs-docs/sysstat.html): Redland-1.0.17
+- [Systemd-259.1](https://maccalsa.github.io/blfs-docs/systemd.html): Sysstat-12.7.9
+- [BLFS Systemd Units](https://maccalsa.github.io/blfs-docs/systemd-units.html): Optional Patches
+- [Chapter&nbsp;12.&nbsp;System Utilities](https://maccalsa.github.io/blfs-docs/sysutils.html): Xdg-user-dirs-0.19
+- [Taglib-2.2](https://maccalsa.github.io/blfs-docs/taglib.html): SVT-AV1-4.0.1
+- [Talloc-2.4.4](https://maccalsa.github.io/blfs-docs/talloc.html): SPIRV-LLVM-Translator-21.1.4
+- [Tcsh-6.24.16](https://maccalsa.github.io/blfs-docs/tcsh.html): Dash-0.5.13.1
+- [Tecla-49.0](https://maccalsa.github.io/blfs-docs/tecla.html): gnome-settings-daemon-49.1
+- [texlive-20250308-source](https://maccalsa.github.io/blfs-docs/texlive.html): install-tl-unx
+- [Setting the PATH for TeX Live](https://maccalsa.github.io/blfs-docs/tex-path.html): Typesetting
+- [Chapter&nbsp;18.&nbsp;Text Web Browsers](https://maccalsa.github.io/blfs-docs/textweb.html): Serf-1.3.10
+- [thunar-4.20.7](https://maccalsa.github.io/blfs-docs/thunar.html): xfce4-panel-4.20.6
+- [thunar-volman-4.20.0](https://maccalsa.github.io/blfs-docs/thunar-volman.html): thunar-4.20.7
+- [Thunderbird-140.8.0esr](https://maccalsa.github.io/blfs-docs/thunderbird.html): rxvt-unicode-9.31
+- [tidy-html5-5.8.0](https://maccalsa.github.io/blfs-docs/tidy-html5.html): Sharutils-4.15.2
+- [Tigervnc-1.16.0](https://maccalsa.github.io/blfs-docs/tigervnc.html): Thunderbird-140.8.0esr
+- [Time-1.9](https://maccalsa.github.io/blfs-docs/time.html): tidy-html5-5.8.0
+- [tinysparql-3.10.1](https://maccalsa.github.io/blfs-docs/tinysparql.html): evolution-data-server-3.58.3
+- [Tk-8.6.17](https://maccalsa.github.io/blfs-docs/tk.html): SWIG-4.4.1
+- [install-tl-unx](https://maccalsa.github.io/blfs-docs/tl-installer.html): Setting the PATH for TeX Live
+- [totem-pl-parser-3.26.6](https://maccalsa.github.io/blfs-docs/totem-pl-parser.html): librest-0.10.2
+- [Traceroute-2.1.6](https://maccalsa.github.io/blfs-docs/traceroute.html): Nmap-7.98
+- [Transmission-4.1.1](https://maccalsa.github.io/blfs-docs/transmission.html): Tigervnc-1.16.0
+- [tree-2.3.1](https://maccalsa.github.io/blfs-docs/tree.html): Time-1.9
+- [Tripwire-2.4.3.7](https://maccalsa.github.io/blfs-docs/tripwire.html): Sudo-1.9.17p2
+- [TTF and OTF fonts](https://maccalsa.github.io/blfs-docs/TTF-and-OTF-fonts.html): Tuning Fontconfig
+- [tumbler-4.20.1](https://maccalsa.github.io/blfs-docs/tumbler.html): thunar-volman-4.20.0
+- [Tuning Fontconfig](https://maccalsa.github.io/blfs-docs/tuning-fontconfig.html): Xorg-7 Testing and Configuration
+- [twm-1.0.13.1](https://maccalsa.github.io/blfs-docs/twm.html): Xorg Input Drivers
+- [Chapter&nbsp;51.&nbsp;Typesetting](https://maccalsa.github.io/blfs-docs/typesetting.html): paps-0.8.0
+- [Uchardet-0.0.8](https://maccalsa.github.io/blfs-docs/uchardet.html): Talloc-2.4.4
+- [UDisks-2.11.1](https://maccalsa.github.io/blfs-docs/udisks2.html): Systemd-259.1
+- [Umockdev-0.19.4](https://maccalsa.github.io/blfs-docs/umockdev.html): Uchardet-0.0.8
+- [unifdef-2.12](https://maccalsa.github.io/blfs-docs/unifdef.html): Tk-8.6.17
+- [unixODBC-2.3.14](https://maccalsa.github.io/blfs-docs/unixodbc.html): tree-2.3.1
+- [UnRar-7.2.4](https://maccalsa.github.io/blfs-docs/unrar.html): UDisks-2.11.1
+- [Important Notes About Upgrading Database Server Software](https://maccalsa.github.io/blfs-docs/upgradedb.html): Databases
+- [UPower-1.91.1](https://maccalsa.github.io/blfs-docs/upower.html): UnRar-7.2.4
+- [usbutils-019](https://maccalsa.github.io/blfs-docs/usbutils.html): sysmon3-3.0.1
+- [About System Users and Groups](https://maccalsa.github.io/blfs-docs/users.html): Configuring for Adding Users
+- [utfcpp-4.0.9](https://maccalsa.github.io/blfs-docs/utfcpp.html): Umockdev-0.19.4
+- [util-macros-1.20.2](https://maccalsa.github.io/blfs-docs/util-macros.html): Introduction to Xorg-7
+- [v4l-utils-1.32.0](https://maccalsa.github.io/blfs-docs/v4l-utils.html): Taglib-2.2
+- [Vala-0.56.18](https://maccalsa.github.io/blfs-docs/vala.html): unifdef-2.12
+- [Valgrind-3.26.0](https://maccalsa.github.io/blfs-docs/valgrind.html): Vala-0.56.18
+- [Book Version](https://maccalsa.github.io/blfs-docs/version.html): Conventions Used in this Book
+- [Chapter&nbsp;44.&nbsp;Video Utilities](https://maccalsa.github.io/blfs-docs/videoutils.html): vorbis-tools-1.4.3
+- [Vim-9.2.0078](https://maccalsa.github.io/blfs-docs/vim.html): Nano-8.7.1
+- [The /etc/vimrc and ~/.vimrc Files](https://maccalsa.github.io/blfs-docs/vimrc.html): The Bash Shell Startup Files
+- [Chapter&nbsp;8.&nbsp;Virtualization](https://maccalsa.github.io/blfs-docs/virtualization.html): zsh-5.9
+- [VLC-3.0.23](https://maccalsa.github.io/blfs-docs/vlc.html): mpv-0.41.0
+- [vorbis-tools-1.4.3](https://maccalsa.github.io/blfs-docs/vorbistools.html): pnmixer-0.7.2
+- [VTE-0.82.3](https://maccalsa.github.io/blfs-docs/vte.html): totem-pl-parser-3.26.6
+- [Vulkan-Headers-1.4.341.0](https://maccalsa.github.io/blfs-docs/vulkan-headers.html): startup-notification-0.12
+- [Vulkan-Loader-1.4.341.0](https://maccalsa.github.io/blfs-docs/vulkan-loader.html): Vulkan-Headers-1.4.341.0
+- [Vulnerabilities](https://maccalsa.github.io/blfs-docs/vulnerabilities.html): Security
+- [Wayland-1.24.0](https://maccalsa.github.io/blfs-docs/wayland.html): utfcpp-4.0.9
+- [Wayland-Protocols-1.47](https://maccalsa.github.io/blfs-docs/wayland-protocols.html): Wayland-1.24.0
+- [WebKitGTK-2.50.5](https://maccalsa.github.io/blfs-docs/webkitgtk.html): Vulkan-Loader-1.4.341.0
+- [Chapter&nbsp;1.&nbsp;Welcome to BLFS](https://maccalsa.github.io/blfs-docs/welcome.html): Introduction
+- [Wget-1.25.0](https://maccalsa.github.io/blfs-docs/wget.html): Samba-4.23.5
+- [Which Sections of the Book Do I Want?](https://maccalsa.github.io/blfs-docs/which.html): Welcome to BLFS
+- [Whois-5.6.6](https://maccalsa.github.io/blfs-docs/whois.html): Traceroute-2.1.6
+- [Who Would Want to Read this Book](https://maccalsa.github.io/blfs-docs/whoread.html): Foreword
+- [Editor Notes](https://maccalsa.github.io/blfs-docs/wiki.html): Mailing Lists
+- [Configuring the Linux Kernel for Wireless](https://maccalsa.github.io/blfs-docs/wireless-kernel.html): Wget-1.25.0
+- [Wireless Tools-29](https://maccalsa.github.io/blfs-docs/wireless_tools.html): iw-6.17
+- [Wireplumber-0.5.13](https://maccalsa.github.io/blfs-docs/wireplumber.html): v4l-utils-1.32.0
+- [Wireshark-4.6.3](https://maccalsa.github.io/blfs-docs/wireshark.html): Whois-5.6.6
+- [Chapter&nbsp;27.&nbsp;Window Managers](https://maccalsa.github.io/blfs-docs/wm.html): sddm-0.21.0
+- [woff2-1.0.2](https://maccalsa.github.io/blfs-docs/woff2.html): sassc-3.6.2
+- [wpa_supplicant-2.11](https://maccalsa.github.io/blfs-docs/wpa_supplicant.html): Wireless Tools-29
+- [wv-1.2.9](https://maccalsa.github.io/blfs-docs/wv.html): Wayland-Protocols-1.47
+- [x264-20250815](https://maccalsa.github.io/blfs-docs/x264.html): Wireplumber-0.5.13
+- [x265-4.1](https://maccalsa.github.io/blfs-docs/x265.html): x264-20250815
+- [Xorg Applications](https://maccalsa.github.io/blfs-docs/x7app.html): xbitmaps-1.1.3
+- [Xorg Input Drivers](https://maccalsa.github.io/blfs-docs/x7driver.html): Xorg-Server-21.1.21
+- [Xorg Fonts](https://maccalsa.github.io/blfs-docs/x7font.html): xcursor-themes-1.0.7
+- [Xorg Legacy](https://maccalsa.github.io/blfs-docs/x7legacy.html): TTF and OTF fonts
+- [Xorg Libraries](https://maccalsa.github.io/blfs-docs/x7lib.html): libxcb-1.17.0
+- [adwaita-icon-theme-49.0](https://maccalsa.github.io/blfs-docs/x/adwaita-icon-theme.html): Icons
+- [Xapian-1.4.30](https://maccalsa.github.io/blfs-docs/xapian.html): wv-1.2.9
+- [xarchiver-0.5.4.26](https://maccalsa.github.io/blfs-docs/xarchiver.html): Transmission-4.1.1
+- [Atkmm-2.28.4](https://maccalsa.github.io/blfs-docs/x/atkmm.html): Graphical Environment Libraries
+- [at-spi2-core-2.58.3](https://maccalsa.github.io/blfs-docs/x/at-spi2-core.html): Atkmm-2.28.4
+- [xbitmaps-1.1.3](https://maccalsa.github.io/blfs-docs/xbitmaps.html): Mesa-25.3.5
+- [breeze-icons-6.23.0](https://maccalsa.github.io/blfs-docs/x/breeze-icons.html): adwaita-icon-theme-49.0
+- [Cairo-1.18.4](https://maccalsa.github.io/blfs-docs/x/cairo.html): at-spi2-core-2.58.3
+- [libcairomm-1.0 (cairomm-1.14.5)](https://maccalsa.github.io/blfs-docs/x/cairomm-1.0.html): Cairo-1.18.4
+- [libcairomm-1.16 (cairomm-1.18.0)](https://maccalsa.github.io/blfs-docs/x/cairomm-1.16.html): libcairomm-1.0 (cairomm-1.14.5)
+- [xcb-proto-1.17.0](https://maccalsa.github.io/blfs-docs/xcb-proto.html): libXdmcp-1.1.5
+- [xcb-util-0.4.1](https://maccalsa.github.io/blfs-docs/xcb-util.html): libxcvt-0.1.3
+- [XCB Utilities](https://maccalsa.github.io/blfs-docs/xcb-utilities.html): xcb-util-0.4.1
+- [xclock-1.1.1](https://maccalsa.github.io/blfs-docs/xclock.html): xterm-407
+- [colord-gtk-0.3.1](https://maccalsa.github.io/blfs-docs/x/colord-gtk.html): libcairomm-1.16 (cairomm-1.18.0)
+- [xcursor-themes-1.0.7](https://maccalsa.github.io/blfs-docs/xcursor-themes.html): luit-20250912
+- [xdg-dbus-proxy-0.1.6](https://maccalsa.github.io/blfs-docs/xdg-dbus-proxy.html): unixODBC-2.3.14
+- [xdg-desktop-portal-gnome-49.0](https://maccalsa.github.io/blfs-docs/xdg-desktop-portal-gnome.html): GSound-1.0.3
+- [xdg-desktop-portal-gtk-1.15.3](https://maccalsa.github.io/blfs-docs/xdg-desktop-portal-gtk.html): xdg-desktop-portal-1.20.3
+- [xdg-desktop-portal-1.20.3](https://maccalsa.github.io/blfs-docs/xdg-desktop-portal.html): WebKitGTK-2.50.5
+- [xdg-desktop-portal-lxqt-1.3.0](https://maccalsa.github.io/blfs-docs/xdg-desktop-portal-lxqt.html): lxqt-wayland-session-0.3.1
+- [Xdg-user-dirs-0.19](https://maccalsa.github.io/blfs-docs/xdg-user-dirs.html): xdg-dbus-proxy-0.1.6
+- [xdg-utils-1.2.1](https://maccalsa.github.io/blfs-docs/xdg-utils.html): xarchiver-0.5.4.26
+- [Chapter&nbsp;26.&nbsp;Display Managers](https://maccalsa.github.io/blfs-docs/x/dm.html): xdg-desktop-portal-gtk-1.15.3
+- [xdotool-4.20251130.1](https://maccalsa.github.io/blfs-docs/xdotool.html): Which-2.23 and Alternatives
+- [Xfburn-0.8.0](https://maccalsa.github.io/blfs-docs/xfburn.html): xfce4-terminal-1.1.5
+- [xfce4-appfinder-4.20.0](https://maccalsa.github.io/blfs-docs/xfce4-appfinder.html): tumbler-4.20.1
+- [xfce4-dev-tools-4.20.0](https://maccalsa.github.io/blfs-docs/xfce4-dev-tools.html): libwnck-43.3
+- [xfce4-notifyd-0.9.7](https://maccalsa.github.io/blfs-docs/xfce4-notifyd.html): ristretto-0.13.4
+- [xfce4-panel-4.20.6](https://maccalsa.github.io/blfs-docs/xfce4-panel.html): libxfce4windowing-4.20.5
+- [xfce4-power-manager-4.20.0](https://maccalsa.github.io/blfs-docs/xfce4-power-manager.html): xfce4-appfinder-4.20.0
+- [xfce4-pulseaudio-plugin-0.5.1](https://maccalsa.github.io/blfs-docs/xfce4-pulseaudio-plugin.html): xfce4-notifyd-0.9.7
+- [xfce4-session-4.20.3](https://maccalsa.github.io/blfs-docs/xfce4-session.html): Xfwm4-4.20.0
+- [xfce4-settings-4.20.3](https://maccalsa.github.io/blfs-docs/xfce4-settings.html): xfce4-power-manager-4.20.0
+- [xfce4-terminal-1.1.5](https://maccalsa.github.io/blfs-docs/xfce4-terminal.html): Parole-4.20.0
+- [Chapter&nbsp;36.&nbsp;Xfce Applications](https://maccalsa.github.io/blfs-docs/xfce-apps.html): xfce4-session-4.20.3
+- [Chapter&nbsp;35.&nbsp;Xfce Desktop](https://maccalsa.github.io/blfs-docs/xfce-core.html): Xfce
+- [Exo-4.20.0](https://maccalsa.github.io/blfs-docs/xfce/exo.html): libxfce4ui-4.20.2
+- [Garcon-4.20.0](https://maccalsa.github.io/blfs-docs/xfce/garcon.html): Exo-4.20.0
+- [Part&nbsp;IX.&nbsp;Xfce](https://maccalsa.github.io/blfs-docs/xfce.html): Snapshot-49.1
+- [libwnck-43.3](https://maccalsa.github.io/blfs-docs/xfce/libwnck.html): Garcon-4.20.0
+- [libxfce4ui-4.20.2](https://maccalsa.github.io/blfs-docs/xfce/libxfce4ui.html): Xfconf-4.20.0
+- [libxfce4util-4.20.1](https://maccalsa.github.io/blfs-docs/xfce/libxfce4util.html): Xfce Desktop
+- [libxfce4windowing-4.20.5](https://maccalsa.github.io/blfs-docs/xfce/libxfce4windowing.html): xfce4-dev-tools-4.20.0
+- [Parole-4.20.0](https://maccalsa.github.io/blfs-docs/xfce/parole.html): Xfce Applications
+- [ristretto-0.13.4](https://maccalsa.github.io/blfs-docs/xfce/ristretto.html): Xfburn-0.8.0
+- [thunar-4.20.7](https://maccalsa.github.io/blfs-docs/xfce/thunar.html): xfce4-panel-4.20.6
+- [thunar-volman-4.20.0](https://maccalsa.github.io/blfs-docs/xfce/thunar-volman.html): thunar-4.20.7
+- [tumbler-4.20.1](https://maccalsa.github.io/blfs-docs/xfce/tumbler.html): thunar-volman-4.20.0
+- [Xfburn-0.8.0](https://maccalsa.github.io/blfs-docs/xfce/xfburn.html): xfce4-terminal-1.1.5
+- [xfce4-appfinder-4.20.0](https://maccalsa.github.io/blfs-docs/xfce/xfce4-appfinder.html): tumbler-4.20.1
+- [xfce4-dev-tools-4.20.0](https://maccalsa.github.io/blfs-docs/xfce/xfce4-dev-tools.html): libwnck-43.3
+- [xfce4-notifyd-0.9.7](https://maccalsa.github.io/blfs-docs/xfce/xfce4-notifyd.html): ristretto-0.13.4
+- [xfce4-panel-4.20.6](https://maccalsa.github.io/blfs-docs/xfce/xfce4-panel.html): libxfce4windowing-4.20.5
+- [xfce4-power-manager-4.20.0](https://maccalsa.github.io/blfs-docs/xfce/xfce4-power-manager.html): xfce4-appfinder-4.20.0
+- [xfce4-pulseaudio-plugin-0.5.1](https://maccalsa.github.io/blfs-docs/xfce/xfce4-pulseaudio-plugin.html): xfce4-notifyd-0.9.7
+- [xfce4-session-4.20.3](https://maccalsa.github.io/blfs-docs/xfce/xfce4-session.html): Xfwm4-4.20.0
+- [xfce4-settings-4.20.3](https://maccalsa.github.io/blfs-docs/xfce/xfce4-settings.html): xfce4-power-manager-4.20.0
+- [xfce4-terminal-1.1.5](https://maccalsa.github.io/blfs-docs/xfce/xfce4-terminal.html): Parole-4.20.0
+- [Chapter&nbsp;36.&nbsp;Xfce Applications](https://maccalsa.github.io/blfs-docs/xfce/xfce-apps.html): xfce4-session-4.20.3
+- [Chapter&nbsp;35.&nbsp;Xfce Desktop](https://maccalsa.github.io/blfs-docs/xfce/xfce-core.html): Xfce
+- [Part&nbsp;IX.&nbsp;Xfce](https://maccalsa.github.io/blfs-docs/xfce/xfce.html): Snapshot-49.1
+- [Xfconf-4.20.0](https://maccalsa.github.io/blfs-docs/xfce/xfconf.html): libxfce4util-4.20.1
+- [Xfdesktop-4.20.1](https://maccalsa.github.io/blfs-docs/xfce/xfdesktop.html): xfce4-settings-4.20.3
+- [Xfwm4-4.20.0](https://maccalsa.github.io/blfs-docs/xfce/xfwm4.html): Xfdesktop-4.20.1
+- [Xfconf-4.20.0](https://maccalsa.github.io/blfs-docs/xfconf.html): libxfce4util-4.20.1
+- [Xfdesktop-4.20.1](https://maccalsa.github.io/blfs-docs/xfdesktop.html): xfce4-settings-4.20.3
+- [FLTK-1.4.4](https://maccalsa.github.io/blfs-docs/x/fltk.html): colord-gtk-0.3.1
+- [Fluxbox-1.3.7](https://maccalsa.github.io/blfs-docs/x/fluxbox.html): Window Managers
+- [Freeglut-3.8.0](https://maccalsa.github.io/blfs-docs/x/freeglut.html): FLTK-1.4.4
+- [xfsprogs-6.18.0](https://maccalsa.github.io/blfs-docs/xfsprogs.html): sshfs-3.7.5
+- [Xfwm4-4.20.0](https://maccalsa.github.io/blfs-docs/xfwm4.html): Xfdesktop-4.20.1
+- [gdk-pixbuf-2.44.5](https://maccalsa.github.io/blfs-docs/x/gdk-pixbuf.html): Freeglut-3.8.0
+- [GDM-49.2](https://maccalsa.github.io/blfs-docs/x/gdm.html): Display Managers
+- [GLEW-2.3.1](https://maccalsa.github.io/blfs-docs/x/glew.html): gdk-pixbuf-2.44.5
+- [glslang-16.2.0](https://maccalsa.github.io/blfs-docs/x/glslang.html): GLEW-2.3.1
+- [GLU-9.0.3](https://maccalsa.github.io/blfs-docs/x/glu.html): glslang-16.2.0
+- [gnome-icon-theme-extras-3.12.0](https://maccalsa.github.io/blfs-docs/x/gnome-icon-theme-extras.html): gnome-icon-theme-3.12.0
+- [gnome-icon-theme-3.12.0](https://maccalsa.github.io/blfs-docs/x/gnome-icon-theme.html): breeze-icons-6.23.0
+- [gnome-icon-theme-symbolic-3.12.0](https://maccalsa.github.io/blfs-docs/x/gnome-icon-theme-symbolic.html): gnome-icon-theme-extras-3.12.0
+- [gnome-themes-extra-3.28](https://maccalsa.github.io/blfs-docs/x/gnome-themes-extra.html): gnome-icon-theme-symbolic-3.12.0
+- [GOffice-0.10.60](https://maccalsa.github.io/blfs-docs/x/goffice010.html): GLU-9.0.3
+- [Graphene-1.10.8](https://maccalsa.github.io/blfs-docs/x/graphene.html): GOffice-0.10.60
+- [GTK-3.24.51](https://maccalsa.github.io/blfs-docs/x/gtk3.html): Graphene-1.10.8
+- [GTK-4.20.3](https://maccalsa.github.io/blfs-docs/x/gtk4.html): GTK-3.24.51
+- [Gtkmm-3.24.10](https://maccalsa.github.io/blfs-docs/x/gtkmm3.html): GTK-4.20.3
+- [Gtkmm-4.20.0](https://maccalsa.github.io/blfs-docs/x/gtkmm4.html): Gtkmm-3.24.10
+- [gtksourceview4-4.8.4](https://maccalsa.github.io/blfs-docs/x/gtksourceview4.html): gtksourceview-3.24.11
+- [gtksourceview5-5.18.0](https://maccalsa.github.io/blfs-docs/x/gtksourceview5.html): gtksourceview4-4.8.4
+- [gtksourceview-3.24.11](https://maccalsa.github.io/blfs-docs/x/gtksourceview.html): gtk-vnc-1.5.0
+- [gtk-vnc-1.5.0](https://maccalsa.github.io/blfs-docs/x/gtk-vnc.html): Gtkmm-4.20.0
+- [hicolor-icon-theme-0.18](https://maccalsa.github.io/blfs-docs/x/hicolor-icon-theme.html): gnome-themes-extra-3.28
+- [Part&nbsp;VI.&nbsp;Graphical Components](https://maccalsa.github.io/blfs-docs/x.html): OpenLDAP-2.6.12
+- [IceWM-4.0.0](https://maccalsa.github.io/blfs-docs/x/icewm.html): Fluxbox-1.3.7
+- [icon-naming-utils-0.8.90](https://maccalsa.github.io/blfs-docs/x/icon-naming-utils.html): hicolor-icon-theme-0.18
+- [Chapter&nbsp;28.&nbsp;Icons](https://maccalsa.github.io/blfs-docs/x/icons.html): openbox-3.6.1
+- [imlib2-1.12.6](https://maccalsa.github.io/blfs-docs/x/imlib2.html): gtksourceview5-5.18.0
+- [xindy-2.5.1](https://maccalsa.github.io/blfs-docs/xindy.html): dvisvgm-3.6
+- [xine-lib-1.2.13](https://maccalsa.github.io/blfs-docs/xine-lib.html): x265-4.1
+- [xine-ui-0.99.14](https://maccalsa.github.io/blfs-docs/xine-ui.html): VLC-3.0.23
+- [xinit-1.4.4](https://maccalsa.github.io/blfs-docs/xinit.html): xclock-1.1.1
+- [Chapter&nbsp;24.&nbsp;Graphical Environments](https://maccalsa.github.io/blfs-docs/x/installing.html): Graphical Components
+- [kColorPicker-0.3.1](https://maccalsa.github.io/blfs-docs/x/kcolorpicker.html): imlib2-1.12.6
+- [keybinder-3.0-0.3.2](https://maccalsa.github.io/blfs-docs/x/keybinder-3.html): kImageAnnotator-0.7.2
+- [XKeyboardConfig-2.46](https://maccalsa.github.io/blfs-docs/xkeyboard-config.html): Xorg Fonts
+- [kImageAnnotator-0.7.2](https://maccalsa.github.io/blfs-docs/x/kimageannotator.html): kColorPicker-0.3.1
+- [libadwaita-1.8.4](https://maccalsa.github.io/blfs-docs/x/libadwaita.html): keybinder-3.0-0.3.2
+- [Libdrm-2.4.131](https://maccalsa.github.io/blfs-docs/x/libdrm.html): libhandy-1.8.3
+- [libei-1.5.0](https://maccalsa.github.io/blfs-docs/x/libei.html): libadwaita-1.8.4
+- [libepoxy-1.5.10](https://maccalsa.github.io/blfs-docs/x/libepoxy.html): Libdrm-2.4.131
+- [libhandy-1.8.3](https://maccalsa.github.io/blfs-docs/x/libhandy1.html): libei-1.5.0
+- [Chapter&nbsp;25.&nbsp;Graphical Environment Libraries](https://maccalsa.github.io/blfs-docs/x/lib.html): Xorg Legacy
+- [libnotify-0.8.8](https://maccalsa.github.io/blfs-docs/x/libnotify.html): libepoxy-1.5.10
+- [libXau-1.0.12](https://maccalsa.github.io/blfs-docs/x/libXau.html): xorgproto-2025.1
+- [libxcb-1.17.0](https://maccalsa.github.io/blfs-docs/x/libxcb.html): xcb-proto-1.17.0
+- [libxcvt-0.1.3](https://maccalsa.github.io/blfs-docs/x/libxcvt.html): Xorg Libraries
+- [libXdmcp-1.1.5](https://maccalsa.github.io/blfs-docs/x/libXdmcp.html): libXau-1.0.12
+- [libxklavier-5.4](https://maccalsa.github.io/blfs-docs/x/libxklavier.html): libnotify-0.8.8
+- [lightdm-1.32.0](https://maccalsa.github.io/blfs-docs/x/lightdm.html): GDM-49.2
+- [luit-20250912](https://maccalsa.github.io/blfs-docs/x/luit.html): Xorg Applications
+- [lxde-icon-theme-0.5.1](https://maccalsa.github.io/blfs-docs/x/lxde-icon-theme.html): icon-naming-utils-0.8.90
+- [Mesa-25.3.5](https://maccalsa.github.io/blfs-docs/x/mesa.html): XCB Utilities
+- [Chapter&nbsp;49.&nbsp;Extensible Markup Language (XML)](https://maccalsa.github.io/blfs-docs/xml.html): DocBook-utils-0.6.14
+- [xmlto-0.0.29](https://maccalsa.github.io/blfs-docs/xmlto.html): itstool-2.0.7
+- [openbox-3.6.1](https://maccalsa.github.io/blfs-docs/x/openbox.html): IceWM-4.0.0
+- [Introduction to Xorg-7](https://maccalsa.github.io/blfs-docs/xorg7.html): Graphical Environments
+- [Xorg-7 Testing and Configuration](https://maccalsa.github.io/blfs-docs/xorg-config.html): xinit-1.4.4
+- [xorgproto-2025.1](https://maccalsa.github.io/blfs-docs/xorgproto.html): util-macros-1.20.2
+- [Xorg-Server-21.1.21](https://maccalsa.github.io/blfs-docs/xorg-server.html): Xwayland-24.1.9
+- [oxygen-icons-6.1.0](https://maccalsa.github.io/blfs-docs/x/oxygen-icons.html): lxde-icon-theme-0.5.1
+- [Pango-1.57.0](https://maccalsa.github.io/blfs-docs/x/pango.html): libxklavier-5.4
+- [Pangomm-2.56.1](https://maccalsa.github.io/blfs-docs/x/pangomm2.html): Pangomm-2.46.4
+- [Pangomm-2.46.4](https://maccalsa.github.io/blfs-docs/x/pangomm.html): Pango-1.57.0
+- [Qt-6.10.2](https://maccalsa.github.io/blfs-docs/x/qt6.html): Pangomm-2.56.1
+- [QtWebEngine-6.10.2](https://maccalsa.github.io/blfs-docs/x/qtwebengine.html): Qt-6.10.2
+- [XScreenSaver-6.14](https://maccalsa.github.io/blfs-docs/xscreensaver.html): xdg-utils-1.2.1
+- [sddm-0.21.0](https://maccalsa.github.io/blfs-docs/x/sddm.html): lightdm-1.32.0
+- [Balsa-2.6.5](https://maccalsa.github.io/blfs-docs/xsoft/balsa.html): Other X-based Programs
+- [Epiphany-49.2](https://maccalsa.github.io/blfs-docs/xsoft/epiphany.html): Graphical Web Browsers
+- [falkon-25.12.2](https://maccalsa.github.io/blfs-docs/xsoft/falkon.html): Epiphany-49.2
+- [feh-3.11.3](https://maccalsa.github.io/blfs-docs/xsoft/feh.html): Balsa-2.6.5
+- [Firefox-140.8.0esr](https://maccalsa.github.io/blfs-docs/xsoft/firefox.html): falkon-25.12.2
+- [FontForge-20251009](https://maccalsa.github.io/blfs-docs/xsoft/fontforge.html): feh-3.11.3
+- [FreeRDP-3.22.0](https://maccalsa.github.io/blfs-docs/xsoft/freerdp.html): FontForge-20251009
+- [Gimp-3.0.6](https://maccalsa.github.io/blfs-docs/xsoft/gimp.html): FreeRDP-3.22.0
+- [Gnumeric-1.12.60](https://maccalsa.github.io/blfs-docs/xsoft/gnumeric.html): Office Programs
+- [Gparted-1.8.0](https://maccalsa.github.io/blfs-docs/xsoft/gparted.html): Gimp-3.0.6
+- [Chapter&nbsp;40.&nbsp;Graphical Web Browsers](https://maccalsa.github.io/blfs-docs/xsoft/graphweb.html): LibreOffice-26.2.1
+- [Part&nbsp;XI.&nbsp;X Software](https://maccalsa.github.io/blfs-docs/xsoft.html): screengrab-3.1.0
+- [Inkscape-1.4.3](https://maccalsa.github.io/blfs-docs/xsoft/inkscape.html): Gparted-1.8.0
+- [LibreOffice-26.2.1](https://maccalsa.github.io/blfs-docs/xsoft/libreoffice.html): Gnumeric-1.12.60
+- [Chapter&nbsp;39.&nbsp;Office Programs](https://maccalsa.github.io/blfs-docs/xsoft/office.html): X Software
+- [Chapter&nbsp;41.&nbsp;Other X-based Programs](https://maccalsa.github.io/blfs-docs/xsoft/other.html): Seamonkey-2.53.23
+- [rxvt-unicode-9.31](https://maccalsa.github.io/blfs-docs/xsoft/rxvt-unicode.html): Inkscape-1.4.3
+- [Seamonkey-2.53.23](https://maccalsa.github.io/blfs-docs/xsoft/seamonkey.html): Firefox-140.8.0esr
+- [Thunderbird-140.8.0esr](https://maccalsa.github.io/blfs-docs/xsoft/thunderbird.html): rxvt-unicode-9.31
+- [Tigervnc-1.16.0](https://maccalsa.github.io/blfs-docs/xsoft/tigervnc.html): Thunderbird-140.8.0esr
+- [Transmission-4.1.1](https://maccalsa.github.io/blfs-docs/xsoft/transmission.html): Tigervnc-1.16.0
+- [xarchiver-0.5.4.26](https://maccalsa.github.io/blfs-docs/xsoft/xarchiver.html): Transmission-4.1.1
+- [xdg-utils-1.2.1](https://maccalsa.github.io/blfs-docs/xsoft/xdg-utils.html): xarchiver-0.5.4.26
+- [XScreenSaver-6.14](https://maccalsa.github.io/blfs-docs/xsoft/xscreensaver.html): xdg-utils-1.2.1
+- [Part&nbsp;XI.&nbsp;X Software](https://maccalsa.github.io/blfs-docs/xsoft/xsoft.html): screengrab-3.1.0
+- [startup-notification-0.12](https://maccalsa.github.io/blfs-docs/x/startup-notification.html): QtWebEngine-6.10.2
+- [xterm-407](https://maccalsa.github.io/blfs-docs/xterm.html): twm-1.0.13.1
+- [TTF and OTF fonts](https://maccalsa.github.io/blfs-docs/x/TTF-and-OTF-fonts.html): Tuning Fontconfig
+- [Tuning Fontconfig](https://maccalsa.github.io/blfs-docs/x/tuning-fontconfig.html): Xorg-7 Testing and Configuration
+- [twm-1.0.13.1](https://maccalsa.github.io/blfs-docs/x/twm.html): Xorg Input Drivers
+- [util-macros-1.20.2](https://maccalsa.github.io/blfs-docs/x/util-macros.html): Introduction to Xorg-7
+- [XviD-1.3.7](https://maccalsa.github.io/blfs-docs/xvid.html): xine-lib-1.2.13
+- [Vulkan-Headers-1.4.341.0](https://maccalsa.github.io/blfs-docs/x/vulkan-headers.html): startup-notification-0.12
+- [Vulkan-Loader-1.4.341.0](https://maccalsa.github.io/blfs-docs/x/vulkan-loader.html): Vulkan-Headers-1.4.341.0
+- [Xwayland-24.1.9](https://maccalsa.github.io/blfs-docs/xwayland.html): XKeyboardConfig-2.46
+- [WebKitGTK-2.50.5](https://maccalsa.github.io/blfs-docs/x/webkitgtk.html): Vulkan-Loader-1.4.341.0
+- [Chapter&nbsp;27.&nbsp;Window Managers](https://maccalsa.github.io/blfs-docs/x/wm.html): sddm-0.21.0
+- [Xorg Applications](https://maccalsa.github.io/blfs-docs/x/x7app.html): xbitmaps-1.1.3
+- [Xorg Input Drivers](https://maccalsa.github.io/blfs-docs/x/x7driver.html): Xorg-Server-21.1.21
+- [Xorg Fonts](https://maccalsa.github.io/blfs-docs/x/x7font.html): xcursor-themes-1.0.7
+- [Xorg Legacy](https://maccalsa.github.io/blfs-docs/x/x7legacy.html): TTF and OTF fonts
+- [Xorg Libraries](https://maccalsa.github.io/blfs-docs/x/x7lib.html): libxcb-1.17.0
+- [xbitmaps-1.1.3](https://maccalsa.github.io/blfs-docs/x/xbitmaps.html): Mesa-25.3.5
+- [xcb-proto-1.17.0](https://maccalsa.github.io/blfs-docs/x/xcb-proto.html): libXdmcp-1.1.5
+- [xcb-util-0.4.1](https://maccalsa.github.io/blfs-docs/x/xcb-util.html): libxcvt-0.1.3
+- [XCB Utilities](https://maccalsa.github.io/blfs-docs/x/xcb-utilities.html): xcb-util-0.4.1
+- [xclock-1.1.1](https://maccalsa.github.io/blfs-docs/x/xclock.html): xterm-407
+- [xcursor-themes-1.0.7](https://maccalsa.github.io/blfs-docs/x/xcursor-themes.html): luit-20250912
+- [xdg-desktop-portal-gtk-1.15.3](https://maccalsa.github.io/blfs-docs/x/xdg-desktop-portal-gtk.html): xdg-desktop-portal-1.20.3
+- [xdg-desktop-portal-1.20.3](https://maccalsa.github.io/blfs-docs/x/xdg-desktop-portal.html): WebKitGTK-2.50.5
+- [Part&nbsp;VI.&nbsp;Graphical Components](https://maccalsa.github.io/blfs-docs/x/x.html): OpenLDAP-2.6.12
+- [xinit-1.4.4](https://maccalsa.github.io/blfs-docs/x/xinit.html): xclock-1.1.1
+- [XKeyboardConfig-2.46](https://maccalsa.github.io/blfs-docs/x/xkeyboard-config.html): Xorg Fonts
+- [Introduction to Xorg-7](https://maccalsa.github.io/blfs-docs/x/xorg7.html): Graphical Environments
+- [Xorg-7 Testing and Configuration](https://maccalsa.github.io/blfs-docs/x/xorg-config.html): xinit-1.4.4
+- [xorgproto-2025.1](https://maccalsa.github.io/blfs-docs/x/xorgproto.html): util-macros-1.20.2
+- [Xorg-Server-21.1.21](https://maccalsa.github.io/blfs-docs/x/xorg-server.html): Xwayland-24.1.9
+- [xterm-407](https://maccalsa.github.io/blfs-docs/x/xterm.html): twm-1.0.13.1
+- [Xwayland-24.1.9](https://maccalsa.github.io/blfs-docs/x/xwayland.html): XKeyboardConfig-2.46
+- [yasm-1.3.0](https://maccalsa.github.io/blfs-docs/yasm.html): Valgrind-3.26.0
+- [Yelp-49.0](https://maccalsa.github.io/blfs-docs/yelp.html): gnome-user-docs-49.4
+- [yelp-xsl-49.0](https://maccalsa.github.io/blfs-docs/yelp-xsl.html): VTE-0.82.3
+- [Zip-3.0](https://maccalsa.github.io/blfs-docs/zip.html): xdotool-4.20251130.1
+- [zsh-5.9](https://maccalsa.github.io/blfs-docs/zsh.html): Tcsh-6.24.16
+- [zxing-cpp-3.0.2](https://maccalsa.github.io/blfs-docs/zxing-cpp.html): woff2-1.0.2
+
+## Notes
+
+- The site is static HTML.
+- Prefer the root index page as the starting point.
+- Sitemap available at: https://maccalsa.github.io/blfs-docs/sitemap.xml

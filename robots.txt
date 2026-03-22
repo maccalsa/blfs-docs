@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maccalsa.github.io/blfs-docs/sitemap.xml
